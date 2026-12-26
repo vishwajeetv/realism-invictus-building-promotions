@@ -5,8 +5,8 @@ A submod for Realism Invictus (Civilization IV: Beyond the Sword): buildings, wo
 and doctrines give units promotions, workers/settlers/missionaries get better at their jobs, and local resources
 combined with buildings train specialised units. No DLL changes; it runs on top of your Realism Invictus.
 
-UNOFFICIAL: this is a fan-made submod. It is not an official Realism Invictus mod, and it isn't made, endorsed or
-supported by the Realism Invictus team. Please don't send them bug reports about it. Report problems here:
+UNOFFICIAL: this is a fan-made submod. It is not an official Realism Invictus mod, and it isn't made
+by the Realism Invictus team. Please don't send them bug reports about it. Report problems here:
 https://github.com/vishwajeetv/realism-invictus-building-promotions/issues
 
 Which Realism Invictus

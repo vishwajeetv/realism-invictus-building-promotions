@@ -2,7 +2,7 @@
 
 [![RI Building Promotions: units rising from the buildings and wonders that trained them](docs/chronicle/cover.jpg)](https://vishwajeetv.github.io/realism-invictus-building-promotions/)
 
-> **Unofficial fan submod.** This is not an official Realism Invictus mod. It isn't made, endorsed or supported by
+> **Unofficial fan submod.** This is not an official Realism Invictus mod. It isn't made by
 > the Realism Invictus team, so please report problems [here](https://github.com/vishwajeetv/realism-invictus-building-promotions/issues),
 > not to them.
 

@@ -213,7 +213,7 @@ def main():
         f'<p>{e(text.COMBOS[c["n"]])}</p><p class="quiet">{e(fx(c["fx"]))}</p></div></article>' for c in D["combos"])
 
     body = f"""<header class="band weave hero">
-<p class="notice">Unofficial fan submod for Realism Invictus (Civilization IV: Beyond the Sword). Not made, endorsed or supported by the Realism Invictus team.</p>
+<p class="notice">Unofficial fan submod for Realism Invictus (Civilization IV: Beyond the Sword). Not made by the Realism Invictus team.</p>
 <div><h1>Cities make their soldiers</h1>
 <p class="lede">RI Building Promotions gives every barracks, forge, harbour and temple a hand in training your army. This is the thinking behind it, and the history behind every chain.</p>
 <div class="row"><a class="btn go" href="{GITHUB}/releases/latest">Download the submod</a></div></div>
