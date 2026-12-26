@@ -11,21 +11,24 @@ https://github.com/vishwajeetv/realism-invictus-building-promotions/issues
 
 Which Realism Invictus
 ----------------------
-This package is built for the Realism Invictus SVN revision named in FILES.txt. Some RI files are replaced with
-patched copies of that revision, so on a much older or newer RI version those files would undo RI's own changes.
-If your RI is a different version, wait for a matching package (or build one yourself: see the project README).
+This package is for Realism Invictus 4.0: the Full, Light and Unpacked installers, or the SVN version named in
+FILES.txt. Don't use it with any other version. It replaces a few RI files with patched copies of the 4.0 ones, so on
+an older or newer RI it would undo that version's own changes. If RI has been updated since, wait for a matching
+package (or build one yourself: see the project README).
 
 Install (one copy-paste)
 ------------------------
 1. Close Civilization IV.
-2. Find your Realism Invictus folder: the folder that contains Realism.ini, usually
-   ...\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Realism
+2. Find your Realism Invictus folder: the folder that contains Realism Invictus.ini, usually
+   ...\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods\Realism Invictus
+   (the SVN version's folder is called Realism)
 3. Optional, to uninstall later without reinstalling RI: copy the RI files listed under REPLACED in FILES.txt
-   somewhere safe (or make a copy of the whole Realism folder's Assets\XML and Assets\Python folders).
-4. From this package, copy the Assets folder and paste it into the Realism folder.
+   somewhere safe (or make a copy of the RI folder's whole Assets\XML and Assets\Python folders).
+4. From this package, copy the Assets folder and paste it into the Realism Invictus folder.
    Windows asks about files with the same names: choose "Replace the files in the destination".
 5. Clear the game's cache: delete everything inside
-   Documents\My Games\Beyond the Sword\cache
+   %LOCALAPPDATA%\My Games\Beyond the Sword\cache
+   (paste that into File Explorer's address bar)
 6. Start Civilization IV and load Realism Invictus as usual. The first start takes longer while the game rebuilds
    its cache.
 

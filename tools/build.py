@@ -5,10 +5,11 @@ and every new entry is cloned from a real RI entry so element order always match
 
     python tools/build.py              # full build
     python tools/build.py --skip-copy  # re-patch only (the files we patch are always restored from RI first)
-    python tools/build.py --package    # also make dist/RI-Building-Promotions-RI-r<rev>.zip for players
+    python tools/build.py --package    # also make dist/RI-Building-Promotions-RI-<version>.zip for players
 """
 import functools
 import json
+import os
 import re
 import shutil
 import sqlite3
@@ -24,6 +25,7 @@ REPO = Path(__file__).resolve().parents[1]
 RI = REPO.parent / "Realism"
 XML = REPO / "Assets" / "XML"
 MOD_NAME = "RI-mod"
+RI_VERSION = "4.0"  # the RI release this branch targets; names the player package
 BUTTON_DIR = "Art/Interface/Buttons/Promotions/RIMod"
 DESIGN = json.loads((REPO / "src" / "design.json").read_text(encoding="utf-8"))
 
@@ -248,7 +250,7 @@ def english(tag):
     """English text of a TXT_KEY: RI's text first, then the base game's (BTS, Warlords, vanilla) like the game does.
     Used for names only, so ASCII is all we rely on."""
     if not _english:
-        game = REPO.parents[2]
+        game = Path(os.environ.get("CIV4_DIR") or REPO.parents[2])  # set CIV4_DIR to build outside the game folder
         dirs = [XML / "Text", game / "Beyond the Sword/Assets/XML/Text", game / "Warlords/Assets/XML/Text", game / "Assets/XML/Text"]
         for f in [f for d in dirs for f in sorted(d.glob("*.xml"))]:
             for m in re.finditer(r"<Tag>([^<]+)</Tag>\s*<English>(?:\s*<Text>)?([^<]*)", f.read_bytes().decode("latin-1")):
@@ -855,14 +857,14 @@ def step_package():
         (out / rel).parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(REPO / rel, out / rel)
     guide = (REPO / "docs" / "INSTALL.md").read_text(encoding="utf-8")
-    files = [f"Built for Realism Invictus SVN revision {rev}.", "",
+    files = [f"Built for Realism Invictus {RI_VERSION} (SVN revision {rev}).", "",
              f"ADDED ({len(added) + len(buttons)} new files, RI has none of these):"] + [f"  {r}" for r in added] \
         + [f"  {Path(buttons[0]).parent.as_posix()}/  ({len(buttons)} promotion buttons)", "",
            f"REPLACED ({len(replaced)} RI files, back these up if you want to uninstall without reinstalling RI):"] \
         + [f"  {r}" for r in replaced] + [""]
     (out / "INSTALL.txt").write_bytes(guide.replace("\r\n", "\n").replace("\n", "\r\n").encode("utf-8"))  # Notepad-friendly
     (out / "FILES.txt").write_bytes("\r\n".join(files).encode("utf-8"))
-    zip_base = dist / f"{PACKAGE}-RI-r{rev}"
+    zip_base = dist / f"{PACKAGE}-RI-{RI_VERSION}"
     shutil.make_archive(str(zip_base), "zip", dist, PACKAGE)
     print(f"package: {zip_base.name}.zip ({len(added) + len(buttons)} added, {len(replaced)} replaced files)")
 

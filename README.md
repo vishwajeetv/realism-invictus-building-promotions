@@ -34,7 +34,7 @@ Inspired by the building promotions in **Caveman2Cosmos**, with its own promotio
 
 ## For players
 
-Download `RI-Building-Promotions-RI-r<revision>.zip` from this repository's **Releases** page, then paste its
+For **Realism Invictus 4.0**. Download `RI-Building-Promotions-RI-4.0.zip` from this repository's **Releases** page, then paste its
 `Assets` folder into your Realism Invictus folder and clear the game's cache. No tools, no scripts. Step by step:
 [`docs/INSTALL.md`](docs/INSTALL.md) (also in the zip as `INSTALL.txt`).
 
@@ -66,7 +66,7 @@ python tools\build.py
 This copies `Mods\Realism` into this folder (skipping `.svn`), writes our promotions, buildings, text and icons, and
 validates the result. Then pick **RI-mod** from Civilization IV's mod list. When RI updates, update its checkout and rebuild.
 
-To make the player package, add `--package`: it writes `dist/RI-Building-Promotions-RI-r<revision>.zip`. That holds only
+To make the player package, add `--package`: it writes `dist/RI-Building-Promotions-RI-<version>.zip`. That holds only
 the files players paste into their own RI folder: the new files plus the patched RI files, without this folder's
 RI-mod rename. Upload the zip to a GitHub release.
 

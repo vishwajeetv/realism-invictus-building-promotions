@@ -101,4 +101,4 @@ leaving RI's own scenarios as they are:
 
 - Rebuild (`python tools\build.py`) after any change to `src\design.json`.
 - If old content seems to stick, delete the game's XML cache folder
-  (`Documents\My Games\Beyond the Sword\cache`) and reload the mod.
+  (`%LOCALAPPDATA%\My Games\Beyond the Sword\cache`) and reload the mod.
