@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design system</title>
+<meta name="description" content="The design system of the RI Building Promotions pages.">
+<meta property="og:title" content="Design system"><meta property="og:description" content="The design system of the RI Building Promotions pages.">
+<meta property="og:image" content="https://vishwajeetv.github.io/realism-invictus-building-promotions/docs/chronicle/cover.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;700&family=Grenze:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="system.css">
+<style>.sw{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:24px;margin-top:24px}.sw span{display:block;height:96px;border-radius:10px;margin-bottom:10px;box-shadow:inset 0 0 0 1px #0003}
+.type{display:grid;gap:14px;margin-top:24px}.rules{display:grid;gap:12px;margin-top:24px}.rules li{padding-left:20px;position:relative}.rules li::before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;background:var(--steel-2);rotate:45deg}</style>
+</head>
+<body>
+<header class="band weave"><p><a href="./">Back to the chronicle</a></p><h1 style="margin-top:24px">Design system</h1>
+<p class="lede" style="margin-top:16px">One idea holds it together: the page is made of the mod's own promotion button. Crimson weave, silver bevel, gold emblem.</p></header>
+<section class="band steel"><h2>Colour</h2><ul class="sw"><li><span style="background:var(--crimson)"></span><b>Crimson</b><p class="quiet">The tile's enamel. Main ground.</p></li><li><span style="background:var(--crimson-deep)"></span><b>Deep crimson</b><p class="quiet">Quiet sections and the footer.</p></li><li><span style="background:var(--steel)"></span><b>Steel</b><p class="quiet">The tile's frame. Ground for long reading.</p></li><li><span style="background:var(--gold)"></span><b>Gold</b><p class="quiet">What a building gives free, and the one main action.</p></li><li><span style="background:var(--teal)"></span><b>Teal</b><p class="quiet">Single-building tiles.</p></li><li><span style="background:var(--amber)"></span><b>Amber</b><p class="quiet">Combination tiles.</p></li><li><span style="background:var(--green)"></span><b>Green</b><p class="quiet">Wonder tiles.</p></li></ul></section>
+<section class="band deep"><h2>Type</h2><div class="type"><p style="font:600 var(--t-hero)/1.05 var(--display)">Grenze for titles</p><p class="quiet">Part roman, part blackletter. It sounds historical and stays readable. Used large, never for paragraphs.</p>
+<p class="lede">Alegreya Sans for reading</p><p class="quiet">Body text is 18px, with lines under 64 characters. Nothing on the page goes below 13px.</p></div></section>
+<section class="band weave"><h2>The tile</h2><p>The same colours mean the same things in the game: crimson for chains, teal for single buildings, amber for combinations, green for wonders.</p>
+<div class="row" style="margin-top:24px;gap:20px"><span class="tile "><img src="emblems/rampart.webp" alt="" loading="lazy" width="300" height="300"></span><span class="tile single"><img src="emblems/trackers.webp" alt="" loading="lazy" width="300" height="300"></span><span class="tile combo"><img src="emblems/marines.webp" alt="" loading="lazy" width="300" height="300"></span><span class="tile wonder"><img src="emblems/pharos_navigators.webp" alt="" loading="lazy" width="300" height="300"></span><span class="tile " style="--size:64px"><img src="emblems/rampart.webp" alt="" loading="lazy" width="300" height="300"></span></div></section>
+<section class="band steel"><h2>Stage and tiers</h2><p>A filled gold row is free from the building. An outlined row is bought with experience. A chain link joins one stage to the next.</p>
+<ol class="chain" style="margin-top:24px"><li class="stage"><span class="tile "><img src="emblems/bronze_arms.webp" alt="" loading="lazy" width="300" height="300"></span><div><h4>Bronze Arms</h4><p class="gate"><b>Bronze Smith</b></p><ul class="tiers"><li class="tier free"><b>Bronze Arms I</b><span>+10% vs. melee (free from the building)</span></li><li class="tier"><b>Bronze Arms II</b><span>+1 first-strike chance</span></li></ul></div></li><li class="stage"><span class="tile "><img src="emblems/forged_arms.webp" alt="" loading="lazy" width="300" height="300"></span><div><h4>Forged Arms</h4><p class="gate"><b>Forge</b></p><ul class="tiers"><li class="tier free"><b>Forged Arms I</b><span>+15% vs. melee (free from the building)</span></li><li class="tier"><b>Forged Arms II</b><span>+15% vs. mounted</span></li></ul></div></li></ol></section>
+<section class="band deep"><h2>Buttons</h2><div class="row" style="margin-top:24px"><a class="btn go" href="#">Main action</a><button class="btn">Other action</button><button class="btn" aria-pressed="true">Chosen</button><button class="btn" disabled>Unavailable</button></div></section>
+<section class="band weave"><h2>Rules</h2><ul class="rules"><li>Gold is a signal. If it isn't free or isn't the main action, it isn't gold.</li><li>Emblems always sit on a tile.</li><li>Long reading goes on steel or a flat dark ground, and the weave is for openings.</li><li>Headings make a point. Labels name a thing.</li><li>Everything is visible without scrolling effects, and works with a keyboard.</li></ul></section>
+
+</body>
+</html>

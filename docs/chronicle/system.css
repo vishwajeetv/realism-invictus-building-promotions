@@ -1,0 +1,126 @@
+/* RI Building Promotions: design system.
+   One idea: the page is made of the mod's own promotion button. Crimson weave, silver bevel, gold emblem.
+   See design-system.html for the parts and the rules. */
+
+:root {
+  color-scheme: dark;
+
+  /* colour: the tile's enamel */
+  --crimson: #5c1220;
+  --crimson-deep: #3a0a14;
+  --crimson-lit: #7f2030;
+  --teal: #125550;
+  --amber: #8a4a12;
+  --green: #17603a;
+  /* colour: the tile's frame */
+  --steel: #dfe1e8;
+  --steel-2: #c6c9d4;
+  --iron: #6b6f7c;
+  /* colour: the emblem. Only for what a building gives free, and for the one action on screen */
+  --gold: #f0c75e;
+  --gold-dark: #7a5510;
+  /* text */
+  --on-dark: #f6eeee;
+  --on-dark-2: #dcc3c6;
+  --on-light: #2a0a11;
+  --on-light-2: #5d3a41;
+
+  /* type */
+  --display: "Grenze", "Palatino Linotype", Georgia, serif;
+  --text: "Alegreya Sans", "Segoe UI", system-ui, sans-serif;
+  --t-hero: clamp(2.5rem, 6.2vw, 4.6rem);
+  --t-title: clamp(2rem, 4vw, 3.1rem);
+  --t-chapter: clamp(1.75rem, 3vw, 2.4rem);
+  --t-stage: 1.5rem;
+  --t-body: 1.125rem;
+  --t-small: 0.98rem;
+
+  /* space: steps of 8 */
+  --s1: 8px; --s2: 16px; --s3: 24px; --s4: 40px; --s5: 64px; --s6: clamp(56px, 8vw, 112px);
+  --gutter: max(5vw, 18px);
+  --measure: 64ch;
+}
+
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-padding-top: 76px; scroll-behavior: smooth; }
+body { margin: 0; background: var(--crimson); color: var(--on-dark); font: 400 var(--t-body)/1.55 var(--text); overflow-x: clip; }
+img { max-width: 100%; display: block; }
+h1, h2, h3, h4, p, ol, ul, dl, dd { margin: 0; padding: 0; }
+ol, ul { list-style: none; }
+h1, h2, h3, h4 { font-family: var(--display); font-weight: 600; line-height: 1.05; text-wrap: balance; }
+h1 { font-size: var(--t-hero); }
+h2 { font-size: var(--t-title); }
+p { max-width: var(--measure); text-wrap: pretty; }
+a { color: inherit; text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
+
+/* ---- band: a full-width field of one colour */
+.band { --ink: var(--on-dark); --ink-2: var(--on-dark-2); --rule: #ffffff2e; color: var(--ink);
+  padding: var(--s6) var(--gutter); }
+.band > * { width: 100%; max-width: 1240px; margin-inline: auto; }
+.band > p, .band > .grouphead > p { max-width: 1240px; }
+.weave { background: repeating-linear-gradient(90deg, #ffffff08 0 3px, #0000000f 3px 6px), linear-gradient(160deg, var(--crimson-lit), var(--crimson) 45%, var(--crimson-deep)); }
+.deep { background: var(--crimson-deep); }
+.steel { background: var(--steel); --ink: var(--on-light); --ink-2: var(--on-light-2); --rule: #2a0a1133; }
+.lede { font-size: 1.3rem; line-height: 1.45; color: var(--ink-2); }
+.quiet { color: var(--ink-2); font-size: var(--t-small); }
+
+/* ---- tile: the promotion button, at any size */
+.tile { --face: var(--crimson); width: var(--size, 112px); aspect-ratio: 1; flex: none; display: grid; place-items: center; position: relative;
+  border-radius: 15%;
+  background: repeating-linear-gradient(90deg, #ffffff12 0 2px, #0000001c 2px 4px), var(--face);
+  border: var(--bevel, 4px) solid; border-color: #f2f3f7 #a5a9b6 #82869a #d3d6df;
+  box-shadow: 0 0 0 1px #1c050a, inset 0 0 0 1px #1c050a80, 0 6px 0 -1px #0000004d; }
+.tile img { position: absolute; inset: 12%; width: 76%; height: 76%; object-fit: contain; filter: drop-shadow(0 2px 1px #00000080); }
+.tile.single { --face: var(--teal); } .tile.combo { --face: var(--amber); } .tile.wonder { --face: var(--green); }
+
+/* ---- tier: one step of a stage. Gold = given by the building, silver outline = bought with XP */
+.tiers { display: grid; gap: 6px; margin-top: var(--s2); }
+.tier { display: grid; grid-template-columns: 9.6em 1fr; gap: 2px 14px; align-items: baseline; padding: 7px 12px; border-radius: 6px;
+  border: 1.5px solid var(--rule); font-size: var(--t-small); line-height: 1.35; }
+.tier b { font-weight: 700; }
+.tier.free { background: var(--gold); border-color: var(--gold); color: #2a0a11; }
+
+/* ---- stage: one link of a chain */
+.chain { display: grid; }
+.stage { display: grid; grid-template-columns: 112px 1fr; gap: 0 var(--s3); padding-bottom: var(--s4); position: relative; }
+.stage:not(:last-child)::before { content: ""; position: absolute; left: 51px; top: 118px; bottom: 2px; width: 10px;
+  background: repeating-linear-gradient(180deg, #0000 0 3px, var(--iron) 3px 5px, var(--steel-2) 5px 17px, var(--iron) 17px 19px, #0000 19px 22px); border-radius: 5px; }
+.stage:last-child { padding-bottom: 0; }
+.stage h4 { font-size: var(--t-stage); }
+.stage .when { font-family: var(--display); font-size: 1.15rem; color: var(--ink-2); line-height: 1.2; }
+.stage p { margin-top: var(--s1); }
+.gate { font-size: var(--t-small); color: var(--ink-2); }
+
+/* ---- chapter: one chain of buildings */
+.chapter { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--s4) var(--s5); padding-top: var(--s5); }
+.chapter + .chapter { margin-top: var(--s5); border-top: 1px solid var(--rule); }
+.chapter .side { position: sticky; top: 88px; align-self: start; display: grid; gap: var(--s2); }
+.chapter h3 { font-size: var(--t-chapter); }
+.chapter .name { font-weight: 700; }
+.cap { display: grid; grid-template-columns: 72px 1fr; gap: var(--s2); margin-top: var(--s1); padding-top: var(--s2); border-top: 1px solid var(--rule); font-size: var(--t-small); line-height: 1.45; }
+
+/* ---- controls */
+.btn { font: 700 1.05rem/1.2 var(--text); min-height: 46px; padding: 10px 18px; border-radius: 8px; border: 1.5px solid currentColor; background: none; color: inherit; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; }
+.btn.go { background: var(--gold); border-color: var(--gold); color: #2a0a11; }
+.btn[aria-pressed="true"] { background: var(--steel); border-color: var(--steel); color: var(--on-light); }
+.btn:disabled { opacity: .5; cursor: default; }
+.row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+
+/* ---- index: the row of chapter links that stays in reach */
+.index { position: sticky; top: 0; z-index: 5; background: #22060c; color: var(--on-dark); display: flex; gap: 4px; overflow-x: auto; padding: 6px var(--gutter); scrollbar-width: thin; scrollbar-color: var(--iron) #22060c; }
+.index a { flex: none; padding: 11px 12px; font-size: var(--t-small); text-decoration: none; border-radius: 6px; }
+.index a:hover { background: var(--crimson); }
+
+@media (max-width: 860px) {
+  .chapter { grid-template-columns: minmax(0, 1fr); }
+  .chapter .side { position: static; }
+}
+@media (max-width: 560px) {
+  :root { --t-body: 1.06rem; }
+  .stage { grid-template-columns: 64px 1fr; gap: 0 var(--s2); }
+  .stage .tile { --size: 64px; }
+  .stage:not(:last-child)::before { left: 27px; top: 70px; }
+  .tier { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }

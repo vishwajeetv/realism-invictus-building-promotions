@@ -1,10 +1,13 @@
 # RI Building Promotions
 
+![RI Building Promotions: cities make their soldiers](docs/chronicle/cover.jpg)
+
 > **Unofficial fan submod.** This is not an official Realism Invictus mod. It isn't made, endorsed or supported by
 > the Realism Invictus team, so please report problems [here](https://github.com/vishwajeetv/realism-invictus-building-promotions/issues),
 > not to them.
 
-**[Browse every promotion](https://vishwajeetv.github.io/realism-invictus-building-promotions/)** ·
+**[The philosophy and the history](https://vishwajeetv.github.io/realism-invictus-building-promotions/docs/chronicle/)** ·
+**[Browse every promotion](https://vishwajeetv.github.io/realism-invictus-building-promotions/docs/plan/)** ·
 **[Download](https://github.com/vishwajeetv/realism-invictus-building-promotions/releases)** ·
 **[Install guide](docs/INSTALL.md)**
 
