@@ -253,7 +253,7 @@ def main():
 </main>
 <footer class="band deep"><p>Built with <a href="https://claude.com/claude-code">Claude Code</a>, based on ideas from Vishwajeet (<a href="https://github.com/vishwajeetv">@vishwajeetv</a>). Inspired by the building promotions in Caveman2Cosmos.</p>
 <p>Realism Invictus belongs to its own team. You need <a href="https://www.moddb.com/mods/realism-invictus">Realism Invictus</a> to play this submod. Please report problems with the submod <a href="{GITHUB}/issues">on GitHub</a>, not to them.</p>
-<p class="quiet">The gold emblems were painted with an AI image model. <a href="../plan/">Full list of promotions</a>, <a href="{GITHUB}">source code</a>, <a href="design-system.html">design system</a>.</p></footer>"""
+<p class="quiet">The gold emblems and the cover were painted with an AI image model. <a href="../plan/">Full list of promotions</a>, <a href="{GITHUB}">source code</a>, <a href="design-system.html">design system</a>.</p></footer>"""
     if len(singles) != 19 or len(D["combos"]) != 5:
         raise SystemExit("update the counts in the headings")
     (OUT / "index.html").write_bytes(page("Cities make their soldiers", "The philosophy of RI Building Promotions, an unofficial Realism Invictus submod, and the history behind every building chain.",
@@ -278,15 +278,12 @@ def main():
     dcss = """.sw{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:24px;margin-top:24px}.sw span{display:block;height:96px;border-radius:10px;margin-bottom:10px;box-shadow:inset 0 0 0 1px #0003}
 .type{display:grid;gap:14px;margin-top:24px}.rules{display:grid;gap:12px;margin-top:24px}.rules li{padding-left:20px;position:relative}.rules li::before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;background:var(--steel-2);rotate:45deg}"""
     (OUT / "design-system.html").write_bytes(page("Design system", "The design system of the RI Building Promotions pages.", ds, dcss).encode("utf-8"))
-    # ---- cover image: the chain growing toward the viewer
-    spots = [(3, 63, 150), (13.5, 52, 215), (28, 38, 300), (45, 20, 410), (68, -2, 540)]
-    art = "".join(f'<div style="position:absolute;left:{x}%;top:{y}%;--bevel:{max(5, z // 36)}px">{tile(s["name"], "", z)}</div>'
-                  for (x, y, z), s in zip(spots, fams["BASTION"]["stages"]))
-    ccss = """body{width:1600px;height:900px;overflow:hidden;position:relative}.weave{position:absolute;inset:0}.weave>*{width:auto;max-width:none;margin:0}
-.tile{box-shadow:0 0 0 2px #1c050a,inset 0 0 0 2px #1c050a80,-18px 22px 0 -4px #0005}h1{position:absolute;left:64px;top:64px;font-size:112px;font-weight:700;line-height:.95}
-.sub{position:absolute;left:68px;top:300px;font-size:32px;color:var(--on-dark-2)}.by{position:absolute;right:64px;bottom:52px;font-size:30px;text-align:right}"""
-    cover = page("Cover", "Cover image", f'''<div class="weave">{art}<h1>RI Building<br>Promotions</h1><p class="sub">Cities make their soldiers</p>
-<p class="by">Unofficial submod for Realism Invictus<br>Civilization IV: Beyond the Sword</p></div>''', ccss).replace(' loading="lazy"', "")
+    # ---- cover image: the painting (cover-art.jpg) with the title
+    ccss = """body{width:1600px;height:900px;overflow:hidden;position:relative}.art{position:absolute;inset:0;width:1600px;height:900px;object-fit:cover}
+h1{position:absolute;left:36px;top:8px;font-size:66px;font-weight:700;color:var(--crimson-deep);white-space:nowrap}
+.by{position:absolute;left:680px;top:14px;font-size:25px;line-height:1.2;font-weight:700;color:var(--crimson-deep);max-width:none}"""
+    cover = page("Cover", "Cover image", '''<img class="art" src="cover-art.jpg" alt=""><h1>RI Building Promotions</h1>
+<p class="by">Unofficial submod for Realism Invictus (Civilization IV)</p>''', ccss)
     (OUT / "cover.html").write_bytes(cover.encode("utf-8"))
     print(f"chronicle: {len(fams)} chains, {n_stage} stages, {len(singles)} single buildings, {len(D['combos'])} combinations")
 

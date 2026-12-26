@@ -1,6 +1,6 @@
 # RI Building Promotions
 
-![RI Building Promotions: cities make their soldiers](docs/chronicle/cover.jpg)
+[![RI Building Promotions: units rising from the buildings and wonders that trained them](docs/chronicle/cover.jpg)](https://vishwajeetv.github.io/realism-invictus-building-promotions/)
 
 > **Unofficial fan submod.** This is not an official Realism Invictus mod. It isn't made, endorsed or supported by
 > the Realism Invictus team, so please report problems [here](https://github.com/vishwajeetv/realism-invictus-building-promotions/issues),
