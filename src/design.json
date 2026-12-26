@@ -1,0 +1,6755 @@
+{
+ "families": [
+  {
+   "id": "BASTION",
+   "name": "Fortification",
+   "role": "Hold the walls",
+   "units": [
+    "ARCHER",
+    "MELEE",
+    "GUN",
+    "SIEGE"
+   ],
+   "idea": "Every fortification a city builds trains a better garrison. Identity: city defense, first strikes from the walls, shelter from bombardment and, at the top, helping neighbours dig in.",
+   "stages": [
+    {
+     "b": [
+      "PALISSADES"
+     ],
+     "name": "Stockade",
+     "promos": [
+      {
+       "n": "Stockade I",
+       "fx": [
+        "+5% city defense"
+       ]
+      },
+      {
+       "n": "Stockade II",
+       "fx": [
+        "+5% city defense",
+        "+5% hills defense"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "WALLS"
+     ],
+     "name": "Rampart",
+     "promos": [
+      {
+       "n": "Rampart I",
+       "fx": [
+        "+10% city defense"
+       ]
+      },
+      {
+       "n": "Rampart II",
+       "fx": [
+        "+10% city defense",
+        "+1 first-strike chance"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "CASTLE"
+     ],
+     "name": "Castellan",
+     "promos": [
+      {
+       "n": "Castellan I",
+       "fx": [
+        "+15% city defense"
+       ]
+      },
+      {
+       "n": "Castellan II",
+       "fx": [
+        "+15% city defense",
+        "+1 first-strike chance"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "FORTIFICATION"
+     ],
+     "name": "Bastion",
+     "promos": [
+      {
+       "n": "Bastion I",
+       "fx": [
+        "+15% city defense",
+        "+15% collateral protection"
+       ]
+      },
+      {
+       "n": "Bastion II",
+       "fx": [
+        "+20% city defense",
+        "+15% collateral protection"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "BUNKER"
+     ],
+     "name": "Bunker",
+     "promos": [
+      {
+       "n": "Bunker I",
+       "fx": [
+        "+20% city defense",
+        "+20% collateral protection"
+       ]
+      },
+      {
+       "n": "Bunker II",
+       "fx": [
+        "+20% city defense",
+        "+25% collateral protection"
+       ]
+      },
+      {
+       "n": "Bunker III",
+       "fx": [
+        "aura: helps adjacent units dig in (RI Fort aid)",
+        "+1 first strike"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ARMS",
+   "name": "Cold Steel",
+   "role": "Win the melee",
+   "units": [
+    "MELEE",
+    "MOUNTED",
+    "MOUNTED_LIGHT"
+   ],
+   "idea": "Better blades, from bronze to crucible steel. Identity: winning specific match-ups and striking first; flat strength only at the very top.",
+   "stages": [
+    {
+     "b": [
+      "BRONZEFORGE"
+     ],
+     "name": "Bronze Arms",
+     "promos": [
+      {
+       "n": "Bronze Arms I",
+       "fx": [
+        "+10% vs. melee"
+       ]
+      },
+      {
+       "n": "Bronze Arms II",
+       "fx": [
+        "+1 first-strike chance"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "FORGE"
+     ],
+     "name": "Forged Arms",
+     "promos": [
+      {
+       "n": "Forged Arms I",
+       "fx": [
+        "+15% vs. melee"
+       ]
+      },
+      {
+       "n": "Forged Arms II",
+       "fx": [
+        "+15% vs. mounted"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "BLAST"
+     ],
+     "name": "Wootz Steel",
+     "promos": [
+      {
+       "n": "Wootz Steel I",
+       "fx": [
+        "+1 first strike",
+        "+15% vs. melee"
+       ]
+      },
+      {
+       "n": "Wootz Steel II",
+       "fx": [
+        "+20% vs. mounted"
+       ]
+      },
+      {
+       "n": "Wootz Steel III",
+       "fx": [
+        "+15% strength"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ARMOUR",
+   "name": "Armour & Gear",
+   "role": "Survive",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "GUN",
+    "MOUNTED",
+    "MOUNTED_LIGHT"
+   ],
+   "idea": "Armour is protection: defensive bonuses only. Identity: soaking up arrows and splash damage, ignoring opening volleys, holding ground.",
+   "stages": [
+    {
+     "b": [
+      "TAILOR"
+     ],
+     "name": "Quilted Armour",
+     "promos": [
+      {
+       "n": "Quilted Armour I",
+       "fx": [
+        "+10% collateral protection"
+       ]
+      },
+      {
+       "n": "Quilted Armour II",
+       "fx": [
+        "+10% collateral protection",
+        "+5% city defense"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "GHALL",
+      "WORKSHOP"
+     ],
+     "name": "Guild Armour",
+     "promos": [
+      {
+       "n": "Guild Armour I",
+       "fx": [
+        "+15% collateral protection",
+        "+10% city defense"
+       ]
+      },
+      {
+       "n": "Guild Armour II",
+       "fx": [
+        "+15% collateral protection",
+        "+10% hills defense",
+        "+10% city defense"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "MANUFACTORY"
+     ],
+     "name": "Proofed Armour",
+     "promos": [
+      {
+       "n": "Proofed Armour I",
+       "fx": [
+        "immune to first strikes",
+        "+15% collateral protection"
+       ]
+      },
+      {
+       "n": "Proofed Armour II",
+       "fx": [
+        "+20% collateral protection",
+        "+15% city defense"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "CLOTHING"
+     ],
+     "name": "Field Kit",
+     "promos": [
+      {
+       "n": "Field Kit I",
+       "fx": [
+        "+20% collateral protection",
+        "+20% defense on tundra & snow"
+       ]
+      },
+      {
+       "n": "Field Kit II",
+       "fx": [
+        "+25% collateral protection",
+        "+15% hills defense"
+       ]
+      },
+      {
+       "n": "Field Kit III",
+       "fx": [
+        "+25% collateral protection",
+        "+20% city defense"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "REGIMENT",
+   "name": "Regiment",
+   "role": "Discipline",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "GUN"
+   ],
+   "idea": "Drill and professionalism. Identity: volley discipline (first strikes), holding formation under fire, learning, and supporting neighbouring units.",
+   "stages": [
+    {
+     "b": [
+      "BARRACKS"
+     ],
+     "name": "Drilled",
+     "promos": [
+      {
+       "n": "Drilled I",
+       "fx": [
+        "+1 first-strike chance"
+       ]
+      },
+      {
+       "n": "Drilled II",
+       "fx": [
+        "+1 first-strike chance",
+        "+10% collateral protection"
+       ]
+      },
+      {
+       "n": "Drilled III",
+       "fx": [
+        "+1 first strike",
+        "+10% withdrawal"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "MILITARY_ACADEMY"
+     ],
+     "name": "Regulars",
+     "promos": [
+      {
+       "n": "Regulars I",
+       "fx": [
+        "+15% XP gain",
+        "+1 sight"
+       ]
+      },
+      {
+       "n": "Regulars II",
+       "fx": [
+        "aura: combined-arms support to adjacent units (RI aid)"
+       ]
+      },
+      {
+       "n": "Regulars III",
+       "fx": [
+        "+10% strength",
+        "+15% withdrawal"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "HORSE",
+   "name": "Horsemanship",
+   "role": "Mobility & shock",
+   "units": [
+    "MOUNTED",
+    "MOUNTED_LIGHT"
+   ],
+   "idea": "Identity: speed over open ground, getting away, and at the top the knightly charge that rides through and keeps attacking.",
+   "stages": [
+    {
+     "b": [
+      "STABLE"
+     ],
+     "name": "Bloodlines",
+     "promos": [
+      {
+       "n": "Bloodlines I",
+       "fx": [
+        "+10% withdrawal"
+       ]
+      },
+      {
+       "n": "Bloodlines II",
+       "fx": [
+        "double move on grassland & plains"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "MANOR"
+     ],
+     "name": "Knightly Lances",
+     "promos": [
+      {
+       "n": "Knightly Lances I",
+       "fx": [
+        "+15% vs. melee",
+        "+10% withdrawal"
+       ]
+      },
+      {
+       "n": "Knightly Lances II",
+       "fx": [
+        "+20% vs. mounted",
+        "+10% withdrawal"
+       ]
+      },
+      {
+       "n": "Knightly Lances III",
+       "fx": [
+        "can attack more than once per turn (blitz)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SIEGE",
+   "name": "Siegecraft (artillery)",
+   "role": "Firepower",
+   "units": [
+    "SIEGE"
+   ],
+   "idea": "Firing the guns. Identity: wall-breaking rate, splash damage, more targets per shot, spotting.",
+   "stages": [
+    {
+     "b": [
+      "SIEGE_WORKSHOP"
+     ],
+     "name": "Engine Crews",
+     "promos": [
+      {
+       "n": "Engine Crews I",
+       "fx": [
+        "+10% bombard"
+       ]
+      },
+      {
+       "n": "Engine Crews II",
+       "fx": [
+        "+10% bombard",
+        "+5% collateral damage"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "ARSENAL",
+      "POWDER_MILL"
+     ],
+     "name": "Bombardiers",
+     "promos": [
+      {
+       "n": "Bombardiers I",
+       "fx": [
+        "+15% bombard",
+        "+10% city attack"
+       ]
+      },
+      {
+       "n": "Bombardiers II",
+       "fx": [
+        "+10% collateral damage",
+        "+15% bombard"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "ARTILLERY_YARD",
+      "IRON_WORKS"
+     ],
+     "name": "Gunnery",
+     "promos": [
+      {
+       "n": "Gunnery I",
+       "fx": [
+        "+15% collateral damage",
+        "+1 sight"
+       ]
+      },
+      {
+       "n": "Gunnery II",
+       "fx": [
+        "+1 collateral target",
+        "+15% collateral damage"
+       ]
+      },
+      {
+       "n": "Gunnery III",
+       "fx": [
+        "+1 collateral target",
+        "+20% bombard"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENGINEERS",
+   "name": "Military Engineering",
+   "role": "Breach & build",
+   "units": [
+    "SIEGE",
+    "MELEE",
+    "GUN"
+   ],
+   "idea": "Sappers dig, mine, bridge and breach. Identity: breaching cities, crossing rivers and coasts, digging in, and helping neighbours fortify.",
+   "stages": [
+    {
+     "b": [
+      "STONECUTTER"
+     ],
+     "name": "Sappers",
+     "promos": [
+      {
+       "n": "Sappers I",
+       "fx": [
+        "+10% city attack"
+       ]
+      },
+      {
+       "n": "Sappers II",
+       "fx": [
+        "+10% city attack",
+        "ignores river penalty"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "BRICKWORK",
+      "LEVEE"
+     ],
+     "name": "Pioneers",
+     "promos": [
+      {
+       "n": "Pioneers I",
+       "fx": [
+        "+15% city attack",
+        "+10% collateral protection"
+       ]
+      },
+      {
+       "n": "Pioneers II",
+       "fx": [
+        "double move in forest",
+        "+15% collateral protection"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "CEMENT"
+     ],
+     "name": "Combat Engineers",
+     "promos": [
+      {
+       "n": "Combat Engineers I",
+       "fx": [
+        "+20% city attack",
+        "+15% collateral protection"
+       ]
+      },
+      {
+       "n": "Combat Engineers II",
+       "fx": [
+        "amphibious (no penalty attacking from ships)",
+        "+20% city attack"
+       ]
+      },
+      {
+       "n": "Combat Engineers III",
+       "fx": [
+        "aura: helps adjacent units dig in (RI Fort aid)",
+        "+25% city attack"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "FIREARMS",
+   "name": "Firearms",
+   "role": "Fire control",
+   "units": [
+    "GUN"
+   ],
+   "idea": "What each era's weapons changed: aimed rifle fire, machine guns that stop charges and terrify, and optics.",
+   "stages": [
+    {
+     "b": [
+      "FIREARMS_FACTORY"
+     ],
+     "name": "Rifled Arms",
+     "promos": [
+      {
+       "n": "Rifled Arms I",
+       "fx": [
+        "+1 first-strike chance"
+       ]
+      },
+      {
+       "n": "Rifled Arms II",
+       "fx": [
+        "+1 first-strike chance",
+        "+10% vs. mounted"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "FIREARMS_FACTORY2"
+     ],
+     "name": "Machine Guns",
+     "promos": [
+      {
+       "n": "Machine Guns I",
+       "fx": [
+        "+1 first strike",
+        "+15% vs. mounted"
+       ]
+      },
+      {
+       "n": "Machine Guns II",
+       "fx": [
+        "terrifies enemies within 2 tiles (fear)",
+        "+15% vs. melee"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "FIREARMS_FACTORY3"
+     ],
+     "name": "Precision Arms",
+     "promos": [
+      {
+       "n": "Precision Arms I",
+       "fx": [
+        "+1 sight",
+        "+1 first strike"
+       ]
+      },
+      {
+       "n": "Precision Arms II",
+       "fx": [
+        "+15% vs. gun",
+        "+10% withdrawal"
+       ]
+      },
+      {
+       "n": "Precision Arms III",
+       "fx": [
+        "+20% vs. gun",
+        "+1 sight"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "NAVY",
+   "name": "Harbour Crews",
+   "role": "Seamanship",
+   "units": [
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "idea": "Each step of a port city. Identity: seeing further, reading coasts and reefs, carrying more, staying at sea, and at the top steel warships that suppress the shore.",
+   "stages": [
+    {
+     "b": [
+      "DOCK"
+     ],
+     "name": "Fisher Crews",
+     "promos": [
+      {
+       "n": "Fisher Crews I",
+       "fx": [
+        "+1 sight"
+       ]
+      },
+      {
+       "n": "Fisher Crews II",
+       "fx": [
+        "immune to reef damage"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "LIGHTHOUSE"
+     ],
+     "name": "Coastal Pilots",
+     "promos": [
+      {
+       "n": "Coastal Pilots I",
+       "fx": [
+        "+10% defense on coast tiles"
+       ]
+      },
+      {
+       "n": "Coastal Pilots II",
+       "fx": [
+        "double move in coastal waters"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "HARBOR"
+     ],
+     "name": "Harbour Crews",
+     "promos": [
+      {
+       "n": "Harbour Crews I",
+       "fx": [
+        "+10 heal in friendly territory"
+       ]
+      },
+      {
+       "n": "Harbour Crews II",
+       "fx": [
+        "+1 cargo"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "NAVAL_WORKSHOP"
+     ],
+     "name": "Naval Gunners",
+     "promos": [
+      {
+       "n": "Naval Gunners I",
+       "fx": [
+        "+10% bombard"
+       ]
+      },
+      {
+       "n": "Naval Gunners II",
+       "fx": [
+        "+10% vs. naval",
+        "+10% bombard"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "SHIPYARD"
+     ],
+     "name": "Shipwrights",
+     "promos": [
+      {
+       "n": "Shipwrights I",
+       "fx": [
+        "+10% withdrawal",
+        "+15% collateral protection"
+       ]
+      },
+      {
+       "n": "Shipwrights II",
+       "fx": [
+        "+1 cargo",
+        "+10% withdrawal"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "DRYDOCK"
+     ],
+     "name": "Copper-Bottomed",
+     "promos": [
+      {
+       "n": "Copper-Bottomed I",
+       "fx": [
+        "+10 heal in neutral territory",
+        "+10% withdrawal"
+       ]
+      },
+      {
+       "n": "Copper-Bottomed II",
+       "fx": [
+        "+15% vs. naval",
+        "+10 heal in neutral territory"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "INDUSTRIAL_SHIPYARD"
+     ],
+     "name": "Steel Hulls",
+     "promos": [
+      {
+       "n": "Steel Hulls I",
+       "fx": [
+        "+25% collateral protection",
+        "+15% vs. naval"
+       ]
+      },
+      {
+       "n": "Steel Hulls II",
+       "fx": [
+        "+15% strength"
+       ]
+      },
+      {
+       "n": "Steel Hulls III",
+       "fx": [
+        "suppresses enemy units on the shore (RI shore bombardment)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "AIR",
+   "name": "Air Wing",
+   "role": "Air power",
+   "units": [
+    "AIR",
+    "HELICOPTER"
+   ],
+   "idea": "Identity: survival (evasion), defence (intercept), reach (range).",
+   "stages": [
+    {
+     "b": [
+      "AIRPORT"
+     ],
+     "name": "Barnstormers",
+     "promos": [
+      {
+       "n": "Barnstormers I",
+       "fx": [
+        "+10% evasion"
+       ]
+      },
+      {
+       "n": "Barnstormers II",
+       "fx": [
+        "+1 air range"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "MILITARY_AIRPORT"
+     ],
+     "name": "Ground Crews",
+     "promos": [
+      {
+       "n": "Ground Crews I",
+       "fx": [
+        "+15% intercept",
+        "+10% evasion"
+       ]
+      },
+      {
+       "n": "Ground Crews II",
+       "fx": [
+        "+1 air range",
+        "+15% intercept"
+       ]
+      },
+      {
+       "n": "Ground Crews III",
+       "fx": [
+        "+20% evasion",
+        "+10 heal everywhere"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MEDICINE",
+   "name": "Field Medicine",
+   "role": "Recovery",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "idea": "Identity: healing in ever harsher places, then healing others, then never stopping to heal.",
+   "stages": [
+    {
+     "b": [
+      "BATH"
+     ],
+     "name": "Hygiene",
+     "promos": [
+      {
+       "n": "Hygiene I",
+       "fx": [
+        "+5 heal in friendly territory"
+       ]
+      },
+      {
+       "n": "Hygiene II",
+       "fx": [
+        "+5 heal in friendly territory",
+        "+5 heal in neutral territory"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "CLINIC"
+     ],
+     "name": "Barber-Surgeons",
+     "promos": [
+      {
+       "n": "Barber-Surgeons I",
+       "fx": [
+        "+10 heal in neutral territory"
+       ]
+      },
+      {
+       "n": "Barber-Surgeons II",
+       "fx": [
+        "+10 heal in enemy territory"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "HOSPITAL"
+     ],
+     "name": "Field Hospital",
+     "promos": [
+      {
+       "n": "Field Hospital I",
+       "fx": [
+        "+10 heal in enemy territory",
+        "+5 heal to adjacent units"
+       ]
+      },
+      {
+       "n": "Field Hospital II",
+       "fx": [
+        "+10 heal to adjacent units"
+       ]
+      },
+      {
+       "n": "Field Hospital III",
+       "fx": [
+        "always heals, even after moving"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "RATIONS",
+   "name": "Rations",
+   "role": "Endurance & logistics",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "idea": "Identity: staying in the field: foraging, recovering on campaign, marching along supply roads.",
+   "stages": [
+    {
+     "b": [
+      "GRANARY"
+     ],
+     "name": "Grain Dole",
+     "promos": [
+      {
+       "n": "Grain Dole I",
+       "fx": [
+        "+5 heal in neutral territory"
+       ]
+      },
+      {
+       "n": "Grain Dole II",
+       "fx": [
+        "+10% pillage gold"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "SMOKEHOUSE"
+     ],
+     "name": "Salt Rations",
+     "promos": [
+      {
+       "n": "Salt Rations I",
+       "fx": [
+        "+10 heal in neutral territory"
+       ]
+      },
+      {
+       "n": "Salt Rations II",
+       "fx": [
+        "+10 heal in enemy territory"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "CANNED_FOOD_FACTORY",
+      "CANNED_FOOD_FACTORY2",
+      "CANNED_FOOD_FACTORY3",
+      "CANNED_FOOD_FACTORY4"
+     ],
+     "name": "Tinned Rations",
+     "promos": [
+      {
+       "n": "Tinned Rations I",
+       "fx": [
+        "+10 heal in enemy territory",
+        "+10 heal in neutral territory"
+       ]
+      },
+      {
+       "n": "Tinned Rations II",
+       "fx": [
+        "uses enemy roads"
+       ]
+      },
+      {
+       "n": "Tinned Rations III",
+       "fx": [
+        "+15 heal in enemy territory",
+        "+10% withdrawal"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SCHOOLED",
+   "name": "Education",
+   "role": "Knowledge",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "HELICOPTER",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "idea": "Education changes everything: literacy, mathematics, medicine, officer theory, technical training.",
+   "stages": [
+    {
+     "b": [
+      "LIBRARY"
+     ],
+     "name": "Lettered",
+     "promos": [
+      {
+       "n": "Lettered I",
+       "fx": [
+        "+10% XP gain"
+       ]
+      },
+      {
+       "n": "Lettered II",
+       "fx": [
+        "+10% XP gain",
+        "+5% withdrawal"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "SCHOOL"
+     ],
+     "name": "Schooled",
+     "promos": [
+      {
+       "n": "Schooled I",
+       "fx": [
+        "+15% XP gain",
+        "+10% bombard"
+       ]
+      },
+      {
+       "n": "Schooled II",
+       "fx": [
+        "+15% XP gain",
+        "+1 sight"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "UNIVERSITY"
+     ],
+     "name": "Learned",
+     "promos": [
+      {
+       "n": "Learned I",
+       "fx": [
+        "+20% XP gain",
+        "+10 heal in friendly territory"
+       ]
+      },
+      {
+       "n": "Learned II",
+       "fx": [
+        "+20% XP gain",
+        "+10% withdrawal"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "LABORATORY"
+     ],
+     "name": "Scientific",
+     "promos": [
+      {
+       "n": "Scientific I",
+       "fx": [
+        "+25% XP gain",
+        "−15% upgrade cost"
+       ]
+      },
+      {
+       "n": "Scientific II",
+       "fx": [
+        "+25% XP gain",
+        "aura: spots for adjacent units (RI Recon aid)"
+       ]
+      },
+      {
+       "n": "Scientific III",
+       "fx": [
+        "+30% XP gain",
+        "−15% upgrade cost"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MORALE",
+   "name": "Public Spirit (morale)",
+   "role": "Morale",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "HELICOPTER",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "idea": "Morale, not strength: steady under fire, orderly retreat, loyalty and, at the top, inspiring neighbours.",
+   "stages": [
+    {
+     "b": [
+      "OBELISK"
+     ],
+     "name": "Victory Stele",
+     "promos": [
+      {
+       "n": "Victory Stele I",
+       "fx": [
+        "+10% vs. barbarians"
+       ]
+      },
+      {
+       "n": "Victory Stele II",
+       "fx": [
+        "+10% vs. barbarians",
+        "+5% withdrawal"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "CITYSQUARE"
+     ],
+     "name": "Parade Ground",
+     "promos": [
+      {
+       "n": "Parade Ground I",
+       "fx": [
+        "+10% revolt protection",
+        "+5% withdrawal"
+       ]
+      },
+      {
+       "n": "Parade Ground II",
+       "fx": [
+        "+15% revolt protection",
+        "+5% collateral protection"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "NEWSPAPER",
+      "CINEMA"
+     ],
+     "name": "Home Front",
+     "promos": [
+      {
+       "n": "Home Front I",
+       "fx": [
+        "+10% collateral protection",
+        "+5% withdrawal"
+       ]
+      },
+      {
+       "n": "Home Front II",
+       "fx": [
+        "+15% collateral protection",
+        "+10% revolt protection"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "BROADCAST_TOWER",
+      "PROPAGANDA"
+     ],
+     "name": "War Broadcasts",
+     "promos": [
+      {
+       "n": "War Broadcasts I",
+       "fx": [
+        "+15% collateral protection",
+        "+10% withdrawal"
+       ]
+      },
+      {
+       "n": "War Broadcasts II",
+       "fx": [
+        "+20% collateral protection",
+        "+20% revolt protection"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "TVSTATION"
+     ],
+     "name": "Televised Heroes",
+     "promos": [
+      {
+       "n": "Televised Heroes I",
+       "fx": [
+        "+20% collateral protection",
+        "+10% withdrawal"
+       ]
+      },
+      {
+       "n": "Televised Heroes II",
+       "fx": [
+        "+25% collateral protection",
+        "+25% revolt protection"
+       ]
+      },
+      {
+       "n": "Televised Heroes III",
+       "fx": [
+        "aura: inspires adjacent units (+5% morale)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "FAITH",
+   "name": "Faith (divine)",
+   "role": "Divine",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "GUN",
+    "MOUNTED",
+    "MOUNTED_LIGHT"
+   ],
+   "idea": "From the old gods to organised religion, the same for every civ (civ-specific temple versions give the same promotion). Divine themes: protection from outsiders, blessed standards, chaplains, holy relics, divine grace.",
+   "stages": [
+    {
+     "b": [
+      "PAGAN_TEMPLE"
+     ],
+     "name": "Old Gods",
+     "promos": [
+      {
+       "n": "Old Gods I",
+       "fx": [
+        "+10% vs. barbarians"
+       ]
+      },
+      {
+       "n": "Old Gods II",
+       "fx": [
+        "+10 max XP from barbarians",
+        "+5 heal in friendly territory"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "*_TEMPLE"
+     ],
+     "name": "Blessed Banners",
+     "gate": "MONOTHEISM",
+     "promos": [
+      {
+       "n": "Blessed Banners I",
+       "fx": [
+        "+15% vs. barbarians",
+        "+10% revolt protection"
+       ]
+      },
+      {
+       "n": "Blessed Banners II",
+       "fx": [
+        "+5 heal on same tile",
+        "+15% revolt protection"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "*_MONASTERY",
+      "DIOCESE"
+     ],
+     "name": "Chaplains",
+     "gate": "THEOLOGY",
+     "promos": [
+      {
+       "n": "Chaplains I",
+       "fx": [
+        "+5 heal to adjacent units",
+        "+5 heal on same tile"
+       ]
+      },
+      {
+       "n": "Chaplains II",
+       "fx": [
+        "+10 heal to adjacent units"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "*_CATHEDRAL"
+     ],
+     "name": "Holy Relics",
+     "gate": "CHURCH_ARCHITECTURE",
+     "promos": [
+      {
+       "n": "Holy Relics I",
+       "fx": [
+        "aura: inspires adjacent units (+5% morale)"
+       ]
+      },
+      {
+       "n": "Holy Relics II",
+       "fx": [
+        "immune to first strikes",
+        "+10 heal to adjacent units"
+       ]
+      },
+      {
+       "n": "Divine Grace",
+       "fx": [
+        "always heals, even after moving"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ARENA",
+   "name": "Athletics",
+   "role": "Fitness & agility",
+   "units": [
+    "MELEE",
+    "RECON",
+    "GUN"
+   ],
+   "idea": "Blood sports, then modern physical training (civ-specific arena versions give the same promotion). Identity: close-combat skill, then agility: hills, retreat, recovery.",
+   "stages": [
+    {
+     "b": [
+      "COLOSSEUM"
+     ],
+     "name": "Arena Veterans",
+     "promos": [
+      {
+       "n": "Arena Veterans I",
+       "fx": [
+        "+10% vs. melee"
+       ]
+      },
+      {
+       "n": "Arena Veterans II",
+       "fx": [
+        "immune to first strikes"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "STADIUM"
+     ],
+     "name": "Athletes",
+     "promos": [
+      {
+       "n": "Athletes I",
+       "fx": [
+        "double move on hills"
+       ]
+      },
+      {
+       "n": "Athletes II",
+       "fx": [
+        "+15% withdrawal"
+       ]
+      },
+      {
+       "n": "Athletes III",
+       "fx": [
+        "+10 heal everywhere",
+        "+10% withdrawal"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ORDER",
+   "name": "Order & Intelligence",
+   "role": "Control & information",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "HELICOPTER"
+   ],
+   "idea": "Identity: loyalty in occupied land, catching enemy scouts, seeing first, slipping away.",
+   "stages": [
+    {
+     "b": [
+      "COURTHOUSE"
+     ],
+     "name": "Military Justice",
+     "promos": [
+      {
+       "n": "Military Justice I",
+       "fx": [
+        "+15% revolt protection"
+       ]
+      },
+      {
+       "n": "Military Justice II",
+       "fx": [
+        "+20% revolt protection"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "JAIL"
+     ],
+     "name": "Provost Corps",
+     "promos": [
+      {
+       "n": "Provost Corps I",
+       "fx": [
+        "+25% revolt protection",
+        "+10% vs. recon"
+       ]
+      },
+      {
+       "n": "Provost Corps II",
+       "fx": [
+        "+25% revolt protection",
+        "+15% vs. recon"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "INTELLIGENCE_AGENCY"
+     ],
+     "name": "Field Intelligence",
+     "promos": [
+      {
+       "n": "Field Intelligence I",
+       "fx": [
+        "+1 sight",
+        "+10% withdrawal"
+       ]
+      },
+      {
+       "n": "Field Intelligence II",
+       "fx": [
+        "aura: spots for adjacent units (RI Recon aid)"
+       ]
+      }
+     ]
+    },
+    {
+     "b": [
+      "NATIONAL_SECURITY"
+     ],
+     "name": "Counter-Intelligence",
+     "promos": [
+      {
+       "n": "Counter-Intelligence I",
+       "fx": [
+        "+1 sight",
+        "+20% vs. recon"
+       ]
+      },
+      {
+       "n": "Counter-Intelligence II",
+       "fx": [
+        "+15% withdrawal",
+        "+50% revolt protection"
+       ]
+      },
+      {
+       "n": "Counter-Intelligence III",
+       "fx": [
+        "+1 sight",
+        "+15% withdrawal"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "singles": [
+  {
+   "b": [
+    "ARCHERY_RANGE"
+   ],
+   "units": [
+    "ARCHER",
+    "MOUNTED_LIGHT"
+   ],
+   "promos": [
+    {
+     "n": "Range Practice",
+     "fx": [
+      "+1 first-strike chance"
+     ]
+    },
+    {
+     "n": "Volley I",
+     "fx": [
+      "+15% hills defense",
+      "+10% city defense"
+     ]
+    },
+    {
+     "n": "Volley II",
+     "fx": [
+      "+1 first strike",
+      "+10% vs. melee"
+     ]
+    }
+   ]
+  },
+  {
+   "b": [
+    "ELEPHANT_STABLE"
+   ],
+   "units": [
+    "MOUNTED"
+   ],
+   "promos": [
+    {
+     "n": "Mahouts I",
+     "fx": [
+      "terrifies enemy horses within 2 tiles (RI elephant fear)"
+     ]
+    },
+    {
+     "n": "Mahouts II",
+     "fx": [
+      "+15% city attack",
+      "+10% vs. melee"
+     ]
+    }
+   ]
+  },
+  {
+   "b": [
+    "CARAVANHOUSE"
+   ],
+   "units": [
+    "MOUNTED_LIGHT",
+    "RECON"
+   ],
+   "promos": [
+    {
+     "n": "Caravan Escort I",
+     "fx": [
+      "+1 sight"
+     ]
+    },
+    {
+     "n": "Caravan Escort II",
+     "fx": [
+      "+15% desert defense",
+      "double move in desert"
+     ]
+    }
+   ]
+  },
+  {
+   "b": [
+    "HUNTER"
+   ],
+   "units": [
+    "RECON",
+    "ARCHER"
+   ],
+   "promos": [
+    {
+     "n": "Trackers I",
+     "fx": [
+      "+15% forest & jungle defense"
+     ]
+    },
+    {
+     "n": "Trackers II",
+     "fx": [
+      "+20% forest & jungle attack"
+     ]
+    },
+    {
+     "n": "Trackers III",
+     "fx": [
+      "double move in forest & jungle"
+     ]
+    }
+   ]
+  },
+  {
+   "b": [
+    "TRADING_POST"
+   ],
+   "units": [
+    "RECON",
+    "MOUNTED_LIGHT"
+   ],
+   "promos": [
+    {
+     "n": "Frontiersmen I",
+     "fx": [
+      "double move in forest"
+     ]
+    },
+    {
+     "n": "Frontiersmen II",
+     "fx": [
+      "+10 max XP from barbarians",
+      "+10% vs. barbarians"
+     ]
+    }
+   ]
+  },
+  {
+   "b": [
+    "CARPENTER"
+   ],
+   "units": [
+    "ARCHER",
+    "SIEGE"
+   ],
+   "promos": [
+    {
+     "n": "Bowyers I",
+     "fx": [
+      "+1 first-strike chance"
+     ]
+    },
+    {
+     "n": "Bowyers II",
+     "fx": [
+      "+10% bombard",
+      "+1 first-strike chance"
+     ]
+    }
+   ]
+  },
+  {
+   "b": [
+    "SAWMILL"
+   ],
+   "units": [
+    "NAVAL_SAILING_SHIP",
+    "SIEGE"
+   ],
+   "note": "Industry, not woodland: seasoned timber for hulls and siege engines.",
+   "promos": [
+    {
+     "n": "Seasoned Timber I",
+     "fx": [
+      "+15% collateral protection"
+     ]
+    },
+    {
+     "n": "Seasoned Timber II",
+     "fx": [
+      "+1 cargo",
+      "+10% collateral protection"
+     ]
+    }
+   ]
+  },
+  {
+   "b": [
+    "TAVERN"
+   ],
+   "units": [
+    "MELEE",
+    "RECON"
+   ],
+   "promos": [
+    {
+     "n": "Tavern Brawlers I",
+     "fx": [
+      "+15% pillage gold"
+     ]
+    },
+    {
+     "n": "Tavern Brawlers II",
+     "fx": [
+      "+25% pillage gold",
+      "+10% vs. barbarians"
+     ]
+    }
+   ]
+  },
+  {
+   "b": [
+    "IMPERIAL_CULT"
+   ],
+   "units": [
+    "MELEE",
+    "ARCHER",
+    "MOUNTED"
+   ],
+   "promos": [
+    {
+     "n": "Divine Mandate I",
+     "fx": [
+      "+15% revolt protection"
+     ]
+    },
+    {
+     "n": "Divine Mandate II",
+     "fx": [
+      "+20% revolt protection",
+      "+5% city defense"
+     ]
+    }
+   ]
+  },
+  {
+   "b": [
+    "RIVER_PORT"
+   ],
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "GUN",
+    "MOUNTED"
+   ],
+   "promos": [
+    {
+     "n": "River Crossing",
+     "fx": [
+      "ignores river penalty"
+     ]
+    },
+    {
+     "n": "River Raiders",
+     "fx": [
+      "+20% pillage gold",
+      "+10% withdrawal"
+     ]
+    }
+   ]
+  },
+  {
+   "b": [
+    "CUSTOM_HOUSE"
+   ],
+   "units": [
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "promos": [
+    {
+     "n": "Revenue Cutters I",
+     "fx": [
+      "+10% vs. naval"
+     ]
+    },
+    {
+     "n": "Revenue Cutters II",
+     "fx": [
+      "+1 sight",
+      "+15% vs. naval"
+     ]
+    }
+   ]
+  },
+  {
+   "b": [
+    "OBSERVATORY"
+   ],
+   "units": [
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "promos": [
+    {
+     "n": "Celestial Navigation I",
+     "fx": [
+      "+1 sight"
+     ]
+    },
+    {
+     "n": "Celestial Navigation II",
+     "fx": [
+      "immune to reef damage",
+      "+10% withdrawal"
+     ]
+    }
+   ]
+  },
+  {
+   "b": [
+    "TANK_FACTORY"
+   ],
+   "units": [
+    "ARMOR"
+   ],
+   "promos": [
+    {
+     "n": "Factory Tuned I",
+     "fx": [
+      "+10% withdrawal"
+     ]
+    },
+    {
+     "n": "Factory Tuned II",
+     "fx": [
+      "+10 heal in friendly territory"
+     ]
+    },
+    {
+     "n": "Factory Tuned III",
+     "fx": [
+      "+1 move"
+     ]
+    }
+   ]
+  },
+  {
+   "b": [
+    "STEELWORK"
+   ],
+   "units": [
+    "ARMOR",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "promos": [
+    {
+     "n": "Rolled Steel I",
+     "fx": [
+      "+15% collateral protection"
+     ]
+    },
+    {
+     "n": "Rolled Steel II",
+     "fx": [
+      "immune to first strikes"
+     ]
+    }
+   ]
+  },
+  {
+   "b": [
+    "OIL_REFINERY"
+   ],
+   "units": [
+    "ARMOR",
+    "HELICOPTER",
+    "AIR"
+   ],
+   "promos": [
+    {
+     "n": "Fuel Reserves I",
+     "fx": [
+      "+1 air range"
+     ]
+    },
+    {
+     "n": "Fuel Reserves II",
+     "fx": [
+      "uses enemy roads",
+      "+10% withdrawal"
+     ]
+    }
+   ]
+  },
+  {
+   "b": [
+    "ELECTRONICS_FACILITY"
+   ],
+   "units": [
+    "ARMOR",
+    "HELICOPTER",
+    "AIR",
+    "GUN",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "promos": [
+    {
+     "n": "Signals Corps I",
+     "fx": [
+      "+1 sight"
+     ]
+    },
+    {
+     "n": "Signals Corps II",
+     "fx": [
+      "aura: spots for adjacent units (RI Recon aid)"
+     ]
+    }
+   ]
+  },
+  {
+   "b": [
+    "ALUM"
+   ],
+   "units": [
+    "AIR",
+    "HELICOPTER"
+   ],
+   "promos": [
+    {
+     "n": "Alloy Airframes I",
+     "fx": [
+      "+10% evasion"
+     ]
+    },
+    {
+     "n": "Alloy Airframes II",
+     "fx": [
+      "+15% evasion",
+      "+1 air range"
+     ]
+    }
+   ]
+  },
+  {
+   "b": [
+    "ROCKET_ASSEMBLY_PLANT"
+   ],
+   "units": [
+    "SIEGE",
+    "AIR"
+   ],
+   "promos": [
+    {
+     "n": "Rocketry I",
+     "fx": [
+      "+10% bombard"
+     ]
+    },
+    {
+     "n": "Rocketry II",
+     "fx": [
+      "+1 collateral target",
+      "+10% collateral damage"
+     ]
+    }
+   ]
+  },
+  {
+   "b": [
+    "BOMB_SHELTER"
+   ],
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "promos": [
+    {
+     "n": "Civil Defence I",
+     "fx": [
+      "+25% collateral protection"
+     ]
+    },
+    {
+     "n": "Civil Defence II",
+     "fx": [
+      "immune to fallout damage"
+     ]
+    }
+   ]
+  }
+ ],
+ "combos": [
+  {
+   "n": "Combined Arms",
+   "needs": [
+    "Drilled II",
+    "Regulars I"
+   ],
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "GUN"
+   ],
+   "fx": [
+    "aura: combined-arms support to adjacent units (RI aid)",
+    "+10% withdrawal"
+   ]
+  },
+  {
+   "n": "Shock Cavalry",
+   "needs": [
+    "Bloodlines II",
+    "Forged Arms I"
+   ],
+   "units": [
+    "MOUNTED",
+    "MOUNTED_LIGHT"
+   ],
+   "fx": [
+    "+15% vs. melee",
+    "immune to first strikes"
+   ]
+  },
+  {
+   "n": "Garrison Engineers",
+   "needs": [
+    "Sappers II",
+    "Castellan I"
+   ],
+   "units": [
+    "SIEGE"
+   ],
+   "fx": [
+    "+25% city defense",
+    "aura: helps adjacent units dig in (RI Fort aid)"
+   ]
+  },
+  {
+   "n": "Marines",
+   "needs": [
+    "River Crossing",
+    "Drilled I"
+   ],
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "GUN"
+   ],
+   "fx": [
+    "amphibious (no penalty attacking from ships)"
+   ]
+  },
+  {
+   "n": "Armoured Knights",
+   "needs": [
+    "Knightly Lances I",
+    "Guild Armour I"
+   ],
+   "units": [
+    "MOUNTED"
+   ],
+   "fx": [
+    "immune to first strikes",
+    "+15% collateral protection"
+   ]
+  }
+ ],
+ "wonders": [
+  {
+   "w": "ORACLE",
+   "kind": "world",
+   "era": "ANC",
+   "name": "Oracle's Foresight",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+1 sight",
+    "+1 first-strike chance"
+   ]
+  },
+  {
+   "w": "NAZCA_LINES",
+   "kind": "world",
+   "era": "ANC",
+   "name": "Sky Watchers",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+2 sight"
+   ]
+  },
+  {
+   "w": "PYRAMID",
+   "kind": "world",
+   "era": "ANC",
+   "name": "Pharaoh's Host",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "GUN"
+   ],
+   "fx": [
+    "+15% vs. melee",
+    "+15% vs. archer"
+   ]
+  },
+  {
+   "w": "STONEHENGE",
+   "kind": "world",
+   "era": "ANC",
+   "name": "Druidic Rites",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+10 heal everywhere"
+   ]
+  },
+  {
+   "w": "STATUE_OF_ZEUS",
+   "kind": "world",
+   "era": "ANC",
+   "name": "Wrath of Zeus",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "terrifies enemies within 2 tiles (fear)",
+    "+10% city attack"
+   ]
+  },
+  {
+   "w": "MOHENJO_DARO",
+   "kind": "world",
+   "era": "ANC",
+   "name": "Ritual Purity",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "always heals, even after moving"
+   ],
+   "cap": "MEDICINE"
+  },
+  {
+   "w": "ARTEMIS",
+   "kind": "world",
+   "era": "ANC",
+   "name": "Artemis' Aim",
+   "units": [
+    "ARCHER",
+    "RECON"
+   ],
+   "fx": [
+    "+2 first-strike chances",
+    "+20% forest attack"
+   ]
+  },
+  {
+   "w": "MOAI_STATUES",
+   "kind": "world",
+   "era": "ANC",
+   "name": "Ancestral Watch",
+   "units": [
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+25% defense on coast tiles",
+    "+1 sight"
+   ]
+  },
+  {
+   "w": "ISHTAR",
+   "kind": "world",
+   "era": "ANC",
+   "name": "Gate Guard",
+   "units": [
+    "ARCHER",
+    "MELEE"
+   ],
+   "fx": [
+    "+25% city defense",
+    "+10% vs. mounted"
+   ]
+  },
+  {
+   "w": "GREAT_WALL",
+   "kind": "world",
+   "era": "CLA",
+   "name": "Wall Legions",
+   "units": [
+    "ARCHER",
+    "MELEE",
+    "GUN",
+    "SIEGE"
+   ],
+   "fx": [
+    "+25% vs. barbarians",
+    "+10 max XP from barbarians",
+    "+15% city defense"
+   ],
+   "cap": "BASTION"
+  },
+  {
+   "w": "HANGING_GARDEN",
+   "kind": "world",
+   "era": "CLA",
+   "name": "Well-Fed Host",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+10 heal in neutral territory",
+    "+10 heal in enemy territory"
+   ],
+   "cap": "RATIONS"
+  },
+  {
+   "w": "GREAT_LIBRARY",
+   "kind": "world",
+   "era": "CLA",
+   "name": "Alexandrian Tactics",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "HELICOPTER",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+25% XP gain"
+   ],
+   "cap": "SCHOOLED"
+  },
+  {
+   "w": "GREAT_LIGHTHOUSE",
+   "kind": "world",
+   "era": "CLA",
+   "name": "Pharos Navigators",
+   "units": [
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+1 sight",
+    "double move in coastal waters"
+   ],
+   "cap": "NAVY"
+  },
+  {
+   "w": "SHWEDAGON_PAYA",
+   "kind": "world",
+   "era": "CLA",
+   "name": "Golden Wardens",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "GUN"
+   ],
+   "fx": [
+    "+10 heal to adjacent units"
+   ]
+  },
+  {
+   "w": "THEATRE_OF_DIONYSUS",
+   "kind": "world",
+   "era": "CLA",
+   "name": "Dionysian Frenzy",
+   "units": [
+    "MELEE",
+    "RECON"
+   ],
+   "fx": [
+    "immune to first strikes",
+    "+10% city attack"
+   ]
+  },
+  {
+   "w": "MAUSOLEUM",
+   "kind": "world",
+   "era": "CLA",
+   "name": "Honoured Dead",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+20% city defense",
+    "+25% revolt protection"
+   ]
+  },
+  {
+   "w": "PARTHENON",
+   "kind": "world",
+   "era": "CLA",
+   "name": "Athenian Hoplites",
+   "units": [
+    "MELEE"
+   ],
+   "fx": [
+    "+20% vs. mounted",
+    "+10% city defense"
+   ]
+  },
+  {
+   "w": "COLOSSEUM1",
+   "kind": "world",
+   "era": "CLA",
+   "name": "Gladiators",
+   "units": [
+    "MELEE",
+    "RECON"
+   ],
+   "fx": [
+    "+15% vs. melee",
+    "+10% withdrawal"
+   ],
+   "cap": "ARENA"
+  },
+  {
+   "w": "COLOSSUS",
+   "kind": "world",
+   "era": "CLA",
+   "name": "Colossus Crews",
+   "units": [
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+1 cargo",
+    "+10% vs. naval"
+   ]
+  },
+  {
+   "w": "ARGEBAM",
+   "kind": "world",
+   "era": "CLA",
+   "name": "Desert Citadel",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+25% city defense",
+    "+25% desert defense"
+   ]
+  },
+  {
+   "w": "CHEOMSEONDAE",
+   "kind": "world",
+   "era": "CLA",
+   "name": "Star Gazers",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "HELICOPTER",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+1 sight",
+    "+10% withdrawal"
+   ]
+  },
+  {
+   "w": "GONDESHAPUR",
+   "kind": "world",
+   "era": "CLA",
+   "name": "Academy Surgeons",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+15 heal in friendly territory",
+    "+10 heal to adjacent units"
+   ]
+  },
+  {
+   "w": "GRAND_ARSENAL",
+   "kind": "world",
+   "era": "MED",
+   "name": "Arsenalotti",
+   "units": [
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "−25% upgrade cost",
+    "+1 cargo"
+   ]
+  },
+  {
+   "w": "HIMEJI",
+   "kind": "world",
+   "era": "MED",
+   "name": "Castle Samurai",
+   "units": [
+    "MELEE",
+    "ARCHER"
+   ],
+   "fx": [
+    "+25% city defense",
+    "+1 first strike"
+   ]
+  },
+  {
+   "w": "SANKORE",
+   "kind": "world",
+   "era": "MED",
+   "name": "Scholar Officers",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "HELICOPTER",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+20% XP gain"
+   ]
+  },
+  {
+   "w": "NOTRE_DAME",
+   "kind": "world",
+   "era": "MED",
+   "name": "Defenders of the Faith",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "GUN",
+    "MOUNTED",
+    "MOUNTED_LIGHT"
+   ],
+   "fx": [
+    "aura: inspires adjacent units (+5% morale)",
+    "+25% revolt protection"
+   ],
+   "cap": "FAITH"
+  },
+  {
+   "w": "KREMLIN",
+   "kind": "world",
+   "era": "MED",
+   "name": "Streltsy",
+   "units": [
+    "GUN",
+    "MELEE"
+   ],
+   "fx": [
+    "+20% city defense",
+    "+1 first-strike chance"
+   ]
+  },
+  {
+   "w": "APOSTOLIC_PALACE",
+   "kind": "world",
+   "era": "MED",
+   "name": "Papal Guard",
+   "units": [
+    "MELEE",
+    "GUN"
+   ],
+   "fx": [
+    "+25% city defense",
+    "immune to first strikes"
+   ]
+  },
+  {
+   "w": "ANGKOR_WAT",
+   "kind": "world",
+   "era": "MED",
+   "name": "Elephant Corps",
+   "units": [
+    "MOUNTED"
+   ],
+   "fx": [
+    "terrifies enemy horses within 2 tiles (RI elephant fear)",
+    "+10% vs. melee"
+   ]
+  },
+  {
+   "w": "CHICHEN_ITZA",
+   "kind": "world",
+   "era": "MED",
+   "name": "Jaguar Warriors",
+   "units": [
+    "MELEE",
+    "RECON"
+   ],
+   "fx": [
+    "+25% jungle & forest attack",
+    "double move in jungle"
+   ]
+  },
+  {
+   "w": "TAJ_MAHAL",
+   "kind": "world",
+   "era": "REN",
+   "name": "Mughal Lancers",
+   "units": [
+    "MOUNTED",
+    "MOUNTED_LIGHT"
+   ],
+   "fx": [
+    "+15% withdrawal",
+    "+15% vs. melee"
+   ],
+   "cap": "HORSE"
+  },
+  {
+   "w": "LEONARDO",
+   "kind": "world",
+   "era": "REN",
+   "name": "Ballistics Tables",
+   "units": [
+    "SIEGE"
+   ],
+   "fx": [
+    "+20% bombard",
+    "+1 collateral target"
+   ],
+   "cap": "SIEGE"
+  },
+  {
+   "w": "VERSAILLES",
+   "kind": "world",
+   "era": "REN",
+   "name": "Maison du Roi",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+15% strength"
+   ]
+  },
+  {
+   "w": "URANIBORG",
+   "kind": "world",
+   "era": "REN",
+   "name": "Precise Charts",
+   "units": [
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+1 sight",
+    "immune to reef damage"
+   ]
+  },
+  {
+   "w": "GREENWICH",
+   "kind": "world",
+   "era": "REN",
+   "name": "Chronometers",
+   "units": [
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+1 move"
+   ]
+  },
+  {
+   "w": "FUGGEREI",
+   "kind": "world",
+   "era": "REN",
+   "name": "Landsknechte",
+   "units": [
+    "MELEE",
+    "GUN"
+   ],
+   "fx": [
+    "+15% vs. mounted",
+    "+15% pillage gold"
+   ],
+   "cap": "ARMOUR"
+  },
+  {
+   "w": "FORD",
+   "kind": "world",
+   "era": "IND",
+   "name": "Motor Pool",
+   "units": [
+    "ARMOR",
+    "GUN"
+   ],
+   "fx": [
+    "uses enemy roads",
+    "+15% withdrawal"
+   ]
+  },
+  {
+   "w": "HOLLYWOOD",
+   "kind": "world",
+   "era": "IND",
+   "name": "Hero Films",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "HELICOPTER",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "aura: inspires adjacent units (+5% morale)",
+    "+10% XP gain"
+   ],
+   "cap": "MORALE"
+  },
+  {
+   "w": "EIFFEL_TOWER",
+   "kind": "world",
+   "era": "IND",
+   "name": "Wireless Telegraphy",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "HELICOPTER",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "aura: spots for adjacent units (RI Recon aid)",
+    "+1 sight"
+   ]
+  },
+  {
+   "w": "KOMINTERN",
+   "kind": "world",
+   "era": "IND",
+   "name": "International Brigades",
+   "units": [
+    "GUN"
+   ],
+   "fx": [
+    "+50% revolt protection",
+    "+15% vs. gun"
+   ]
+  },
+  {
+   "w": "STATUE_OF_LIBERTY",
+   "kind": "world",
+   "era": "IND",
+   "name": "Liberty Volunteers",
+   "units": [
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "aura: inspires adjacent units (+5% morale)",
+    "+10% city defense"
+   ]
+  },
+  {
+   "w": "SYNTHETIC_OIL_PLANT",
+   "kind": "world",
+   "era": "IND",
+   "name": "Synthetic Fuel",
+   "units": [
+    "ARMOR",
+    "HELICOPTER",
+    "AIR"
+   ],
+   "fx": [
+    "uses enemy roads",
+    "+2 air range"
+   ]
+  },
+  {
+   "w": "PENTAGON",
+   "kind": "world",
+   "era": "IND",
+   "name": "Joint Command",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "HELICOPTER",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "aura: combined-arms support to adjacent units (RI aid)",
+    "+10% XP gain"
+   ],
+   "cap": "REGIMENT"
+  },
+  {
+   "w": "BLETCHLEY_PARK",
+   "kind": "world",
+   "era": "IND",
+   "name": "Ultra Intelligence",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "HELICOPTER",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+1 sight",
+    "+15% withdrawal"
+   ],
+   "cap": "ORDER"
+  },
+  {
+   "w": "BAYER",
+   "kind": "world",
+   "era": "IND",
+   "name": "Field Pharmaceuticals",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+15 heal everywhere"
+   ]
+  },
+  {
+   "w": "CRYSTAL_PALACE",
+   "kind": "world",
+   "era": "IND",
+   "name": "Exhibition Arms",
+   "units": [
+    "GUN"
+   ],
+   "fx": [
+    "+1 first strike",
+    "+1 first-strike chance",
+    "+15% vs. mounted"
+   ],
+   "cap": "FIREARMS"
+  },
+  {
+   "w": "KGB",
+   "kind": "world",
+   "era": "MOD",
+   "name": "Commissars",
+   "units": [
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+50% revolt protection",
+    "+15% city defense"
+   ]
+  },
+  {
+   "w": "HUMAN_GENOME",
+   "kind": "world",
+   "era": "MOD",
+   "name": "Enhanced Soldiers",
+   "units": [
+    "GUN",
+    "RECON"
+   ],
+   "fx": [
+    "+10 heal everywhere",
+    "immune to fallout damage"
+   ]
+  },
+  {
+   "w": "UNITED_NATIONS",
+   "kind": "world",
+   "era": "MOD",
+   "name": "Peacekeepers",
+   "units": [
+    "GUN",
+    "ARMOR",
+    "HELICOPTER"
+   ],
+   "fx": [
+    "+50% revolt protection",
+    "+15% city defense"
+   ]
+  },
+  {
+   "w": "THE_MOTHERLAND_CALLS",
+   "kind": "world",
+   "era": "MOD",
+   "name": "Not One Step Back",
+   "units": [
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+25% city defense",
+    "immune to first strikes"
+   ]
+  },
+  {
+   "w": "SPACE_ELEVATOR",
+   "kind": "world",
+   "era": "MOD",
+   "name": "Satellite Recon",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "HELICOPTER",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+2 sight"
+   ],
+   "cap": "AIR"
+  },
+  {
+   "w": "GAZPROM",
+   "kind": "world",
+   "era": "MOD",
+   "name": "Strategic Reserves",
+   "units": [
+    "ARMOR",
+    "HELICOPTER",
+    "AIR"
+   ],
+   "fx": [
+    "+2 air range",
+    "+10% withdrawal"
+   ]
+  },
+  {
+   "nw": 1,
+   "w": "BIGBEN",
+   "kind": "world",
+   "era": "IND",
+   "name": "Parliamentary Army",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+25% revolt protection",
+    "+10% XP gain"
+   ]
+  },
+  {
+   "nw": 1,
+   "w": "BROADWAY",
+   "kind": "world",
+   "era": "IND",
+   "name": "Front-Line Shows",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "HELICOPTER",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+10 heal in friendly territory",
+    "+10% withdrawal"
+   ]
+  },
+  {
+   "nw": 1,
+   "w": "CRISTO_REDENTOR",
+   "kind": "world",
+   "era": "IND",
+   "name": "Redeemer's Protection",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+10 heal everywhere",
+    "+25% revolt protection"
+   ]
+  },
+  {
+   "nw": 1,
+   "w": "MANH",
+   "kind": "world",
+   "era": "IND",
+   "name": "Atomic Drills",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+50% collateral protection",
+    "immune to fallout damage"
+   ]
+  },
+  {
+   "nw": 1,
+   "w": "EIRIC",
+   "kind": "world",
+   "era": "MOD",
+   "name": "Offshore Logistics",
+   "units": [
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+1 cargo",
+    "+1 sight"
+   ]
+  },
+  {
+   "nw": 1,
+   "w": "FUSIONPLANT",
+   "kind": "world",
+   "era": "MOD",
+   "name": "Plasma Research",
+   "units": [
+    "ARMOR",
+    "HELICOPTER",
+    "AIR"
+   ],
+   "fx": [
+    "+15% evasion",
+    "+15% intercept"
+   ]
+  },
+  {
+   "nw": 1,
+   "w": "GREAT_DAM",
+   "kind": "world",
+   "era": "MOD",
+   "name": "River Engineers",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "GUN",
+    "SIEGE"
+   ],
+   "fx": [
+    "ignores river penalty",
+    "+15% city attack"
+   ],
+   "cap": "ENGINEERS"
+  },
+  {
+   "nw": 1,
+   "w": "ROCKNROLL",
+   "kind": "world",
+   "era": "MOD",
+   "name": "Rebel Spirit",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "HELICOPTER",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+15% withdrawal",
+    "+25% revolt protection"
+   ]
+  },
+  {
+   "nw": 1,
+   "w": "GLOBE_THEATRE",
+   "kind": "world",
+   "era": "REN",
+   "name": "Once More unto the Breach",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "aura: inspires adjacent units (+5% morale)",
+    "+10% city attack"
+   ]
+  },
+  {
+   "nw": 1,
+   "w": "SISTINE_CHAPEL",
+   "kind": "world",
+   "era": "REN",
+   "name": "Sacred Art",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "GUN",
+    "MOUNTED",
+    "MOUNTED_LIGHT"
+   ],
+   "fx": [
+    "aura: inspires adjacent units (+5% morale)",
+    "+25% revolt protection"
+   ]
+  },
+  {
+   "nw": 1,
+   "w": "TSUKIJI",
+   "kind": "world",
+   "era": "REN",
+   "name": "Fleet Provisioning",
+   "units": [
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+15 heal in neutral territory",
+    "+10 heal in friendly territory"
+   ]
+  },
+  {
+   "w": "PALACE",
+   "kind": "national",
+   "era": "",
+   "name": "Royal Guard",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "GUN",
+    "MOUNTED",
+    "MOUNTED_LIGHT"
+   ],
+   "fx": [
+    "+25% city defense",
+    "immune to first strikes"
+   ]
+  },
+  {
+   "w": "COURT",
+   "kind": "national",
+   "era": "",
+   "name": "Court Retinue",
+   "units": [
+    "MOUNTED",
+    "MOUNTED_LIGHT"
+   ],
+   "fx": [
+    "+15% withdrawal",
+    "+1 sight"
+   ]
+  },
+  {
+   "w": "GREAT_PALACE",
+   "kind": "national",
+   "era": "",
+   "name": "Viceroy's Guard",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "GUN",
+    "MOUNTED",
+    "MOUNTED_LIGHT"
+   ],
+   "fx": [
+    "+20% city defense",
+    "+25% revolt protection"
+   ]
+  },
+  {
+   "w": "HEROIC_EPIC",
+   "kind": "national",
+   "era": "CLA",
+   "name": "Heroic Legacy",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+15% strength"
+   ]
+  },
+  {
+   "w": "NATIONAL_EPIC",
+   "kind": "national",
+   "era": "CLA",
+   "name": "National Saga",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "HELICOPTER",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+15% XP gain"
+   ]
+  },
+  {
+   "w": "STORYTELLER",
+   "kind": "national",
+   "era": "ANC",
+   "name": "Heroic Tales",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+10% XP gain"
+   ]
+  },
+  {
+   "w": "SENATE",
+   "kind": "national",
+   "era": "CLA",
+   "name": "Senate's Legions",
+   "units": [
+    "MELEE"
+   ],
+   "fx": [
+    "+10% city attack",
+    "+25% revolt protection"
+   ]
+  },
+  {
+   "w": "LOCAL_BRONZE",
+   "kind": "national",
+   "era": "ANC",
+   "name": "Bronze Masters",
+   "units": [
+    "MELEE"
+   ],
+   "fx": [
+    "+15% vs. melee"
+   ],
+   "cap": "ARMS"
+  },
+  {
+   "w": "LOCAL_IRON",
+   "kind": "national",
+   "era": "CLA",
+   "name": "Iron Armour",
+   "units": [
+    "MELEE",
+    "MOUNTED"
+   ],
+   "fx": [
+    "immune to first strikes",
+    "+15% collateral protection"
+   ]
+  },
+  {
+   "w": "LOCAL_HORSES",
+   "kind": "national",
+   "era": "CLA",
+   "name": "Remounts",
+   "units": [
+    "MOUNTED",
+    "MOUNTED_LIGHT"
+   ],
+   "fx": [
+    "+15% withdrawal",
+    "+5 heal everywhere"
+   ]
+  },
+  {
+   "w": "LOCAL_SULFUR",
+   "kind": "national",
+   "era": "MED",
+   "name": "Black Powder Reserve",
+   "units": [
+    "GUN",
+    "SIEGE"
+   ],
+   "fx": [
+    "+15% bombard",
+    "+10% collateral damage"
+   ]
+  },
+  {
+   "w": "LOCAL_COAL",
+   "kind": "national",
+   "era": "REN",
+   "name": "Coal Bunkers",
+   "units": [
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+10 heal in neutral territory",
+    "+10% withdrawal"
+   ]
+  },
+  {
+   "w": "SACERDOTAL_PALACE",
+   "kind": "national",
+   "era": "MED",
+   "name": "Temple Guard",
+   "units": [
+    "MELEE",
+    "ARCHER"
+   ],
+   "fx": [
+    "+20% city defense",
+    "+10% vs. barbarians"
+   ]
+  },
+  {
+   "w": "OXFORD_UNIVERSITY",
+   "kind": "national",
+   "era": "MED",
+   "name": "Officer Cadets",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "HELICOPTER",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+15% XP gain"
+   ]
+  },
+  {
+   "w": "FEUDAL_MONARCHY",
+   "kind": "national",
+   "era": "MED",
+   "name": "Royal Knights",
+   "units": [
+    "MOUNTED"
+   ],
+   "fx": [
+    "immune to first strikes",
+    "+10% vs. melee"
+   ]
+  },
+  {
+   "w": "FEUDAL1",
+   "kind": "national",
+   "era": "",
+   "name": "Paragons of Chivalry",
+   "units": [
+    "MOUNTED",
+    "MELEE"
+   ],
+   "fx": [
+    "aura: inspires adjacent units (+5% morale)"
+   ]
+  },
+  {
+   "w": "FEUDAL3",
+   "kind": "national",
+   "era": "",
+   "name": "Peerless Riders",
+   "units": [
+    "MOUNTED",
+    "MOUNTED_LIGHT"
+   ],
+   "fx": [
+    "+15% withdrawal",
+    "double move on grassland & plains"
+   ]
+  },
+  {
+   "w": "FEUDAL4",
+   "kind": "national",
+   "era": "",
+   "name": "Masterminds' Pupils",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "GUN"
+   ],
+   "fx": [
+    "+10% XP gain",
+    "+10% withdrawal"
+   ]
+  },
+  {
+   "w": "FEUDAL5",
+   "kind": "national",
+   "era": "",
+   "name": "Intrigue Agents",
+   "units": [
+    "RECON"
+   ],
+   "fx": [
+    "+1 sight",
+    "+20% withdrawal"
+   ]
+  },
+  {
+   "w": "TRADING_COMPANY",
+   "kind": "national",
+   "era": "REN",
+   "name": "Company Troops",
+   "units": [
+    "GUN",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+15% vs. barbarians",
+    "+10 max XP from barbarians"
+   ]
+  },
+  {
+   "w": "SCOTLAND_YARD",
+   "kind": "national",
+   "era": "REN",
+   "name": "Gendarmerie",
+   "units": [
+    "GUN",
+    "MOUNTED_LIGHT"
+   ],
+   "fx": [
+    "+50% revolt protection"
+   ]
+  },
+  {
+   "w": "ENLIGHTENED_ABSOLUTISM",
+   "kind": "national",
+   "era": "REN",
+   "name": "Prussian Drill",
+   "units": [
+    "GUN"
+   ],
+   "fx": [
+    "+1 first-strike chance",
+    "+10% withdrawal"
+   ]
+  },
+  {
+   "w": "CONSTITUTIONAL_MONARCHY",
+   "kind": "national",
+   "era": "REN",
+   "name": "Citizen Soldiers",
+   "units": [
+    "GUN"
+   ],
+   "fx": [
+    "+25% revolt protection",
+    "+10% XP gain"
+   ]
+  },
+  {
+   "w": "MINADMIRALTY",
+   "kind": "national",
+   "era": "REN",
+   "name": "Admiralty Commission",
+   "units": [
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+1 sight",
+    "+10% vs. naval"
+   ]
+  },
+  {
+   "w": "MINHEALTHCARE",
+   "kind": "national",
+   "era": "REN",
+   "name": "Army Medical Corps",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+10 heal everywhere"
+   ]
+  },
+  {
+   "w": "MINDEFENCE",
+   "kind": "national",
+   "era": "IND",
+   "name": "General Staff",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "HELICOPTER",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "aura: combined-arms support to adjacent units (RI aid)",
+    "+10% XP gain"
+   ]
+  },
+  {
+   "w": "MINEDUCATION",
+   "kind": "national",
+   "era": "IND",
+   "name": "Military Schooling",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "HELICOPTER",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+20% XP gain"
+   ]
+  },
+  {
+   "w": "MINJUSTICE",
+   "kind": "national",
+   "era": "IND",
+   "name": "Courts-Martial",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+50% revolt protection"
+   ]
+  },
+  {
+   "w": "PARLIAMENT",
+   "kind": "national",
+   "era": "IND",
+   "name": "National Army",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+15% city defense",
+    "+10% XP gain"
+   ]
+  },
+  {
+   "w": "FEDERAL_PARLIAMENT",
+   "kind": "national",
+   "era": "IND",
+   "name": "Federal Army",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+15% withdrawal",
+    "+10% XP gain"
+   ]
+  },
+  {
+   "w": "PATENT_BUREAU",
+   "kind": "national",
+   "era": "IND",
+   "name": "Military Patents",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER",
+    "AIR"
+   ],
+   "fx": [
+    "−30% upgrade cost"
+   ]
+  },
+  {
+   "w": "MT_RUSHMORE",
+   "kind": "national",
+   "era": "IND",
+   "name": "National Heroes",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "HELICOPTER",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "aura: inspires adjacent units (+5% morale)"
+   ]
+  },
+  {
+   "w": "NATIONAL_PARK",
+   "kind": "national",
+   "era": "IND",
+   "name": "Rangers",
+   "units": [
+    "RECON"
+   ],
+   "fx": [
+    "+25% forest & hills defense",
+    "double move in forest"
+   ]
+  },
+  {
+   "w": "SOCIAL_GUARANTEES",
+   "kind": "national",
+   "era": "IND",
+   "name": "Veterans' Benefits",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "HELICOPTER",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+15% XP gain"
+   ]
+  },
+  {
+   "w": "WEST_POINT",
+   "kind": "national",
+   "era": "IND",
+   "name": "West Point Graduates",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+25% XP gain",
+    "+10% strength"
+   ]
+  },
+  {
+   "w": "WOMAN",
+   "kind": "national",
+   "era": "IND",
+   "name": "Women's Auxiliary",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+10 heal to adjacent units"
+   ]
+  },
+  {
+   "w": "MINMETRIC",
+   "kind": "national",
+   "era": "IND",
+   "name": "Standardised Ordnance",
+   "units": [
+    "SIEGE",
+    "GUN"
+   ],
+   "fx": [
+    "+15% bombard",
+    "−15% upgrade cost"
+   ]
+  },
+  {
+   "w": "5_YEARS_PLAN",
+   "kind": "national",
+   "era": "IND",
+   "name": "Stakhanovite Output",
+   "units": [
+    "ARMOR",
+    "GUN",
+    "SIEGE"
+   ],
+   "fx": [
+    "−30% upgrade cost"
+   ]
+  },
+  {
+   "w": "CDC",
+   "kind": "national",
+   "era": "MOD",
+   "name": "NBC Protection",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+50% collateral protection",
+    "immune to fallout damage"
+   ]
+  },
+  {
+   "w": "HEALTH_RESORT",
+   "kind": "national",
+   "era": "MOD",
+   "name": "Convalescence",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "HELICOPTER",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+15 heal in friendly territory"
+   ]
+  },
+  {
+   "nw": 1,
+   "w": "POTTERY_SHOP",
+   "kind": "national",
+   "era": "ANC",
+   "name": "Amphora Supplies",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+5 heal in neutral territory",
+    "+5 heal in enemy territory"
+   ]
+  },
+  {
+   "nw": 1,
+   "w": "WEAVER",
+   "kind": "national",
+   "era": "ANC",
+   "name": "Woollen Cloaks",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+20% defense on tundra & snow",
+    "+5 heal in friendly territory"
+   ]
+  },
+  {
+   "nw": 1,
+   "w": "AGRICULTURAL_SUBSIDIES",
+   "kind": "national",
+   "era": "IND",
+   "name": "Collective Rations",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+10 heal in friendly territory",
+    "+5 heal in neutral territory"
+   ]
+  },
+  {
+   "nw": 1,
+   "w": "DESAL",
+   "kind": "national",
+   "era": "IND",
+   "name": "Water Purification",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+10 heal in neutral territory",
+    "+15% desert defense"
+   ]
+  },
+  {
+   "nw": 1,
+   "w": "MINCULTURE",
+   "kind": "national",
+   "era": "IND",
+   "name": "War Artists",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+25% revolt protection",
+    "+10% XP gain"
+   ]
+  },
+  {
+   "nw": 1,
+   "w": "MINFINANCE",
+   "kind": "national",
+   "era": "IND",
+   "name": "War Bonds",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "HELICOPTER",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "−20% upgrade cost"
+   ]
+  },
+  {
+   "nw": 1,
+   "w": "MINLABOR",
+   "kind": "national",
+   "era": "IND",
+   "name": "Labour Battalions",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "GUN"
+   ],
+   "fx": [
+    "double move in forest",
+    "double move on hills"
+   ]
+  },
+  {
+   "nw": 1,
+   "w": "SCIENTIFIC_MANAGEMENT",
+   "kind": "national",
+   "era": "IND",
+   "name": "Arms Contracts",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "−15% upgrade cost",
+    "+5% withdrawal"
+   ]
+  },
+  {
+   "nw": 1,
+   "w": "TRADE_FAIR",
+   "kind": "national",
+   "era": "MED",
+   "name": "Horse Fair",
+   "units": [
+    "MOUNTED",
+    "MOUNTED_LIGHT"
+   ],
+   "fx": [
+    "+10% withdrawal",
+    "+5 heal everywhere"
+   ]
+  },
+  {
+   "nw": 1,
+   "w": "CENTRAL_BUREAUCRACY",
+   "kind": "national",
+   "era": "REN",
+   "name": "Muster Rolls",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+10% XP gain",
+    "+10% revolt protection"
+   ]
+  },
+  {
+   "nw": 1,
+   "w": "HERMITAGE",
+   "kind": "national",
+   "era": "REN",
+   "name": "Regimental Colours",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "GUN",
+    "MOUNTED",
+    "MOUNTED_LIGHT"
+   ],
+   "fx": [
+    "aura: inspires adjacent units (+5% morale)"
+   ]
+  },
+  {
+   "nw": 1,
+   "w": "MINAGRICULTURE",
+   "kind": "national",
+   "era": "REN",
+   "name": "Army Commissariat",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+10 heal in neutral territory",
+    "+10 heal in enemy territory"
+   ]
+  },
+  {
+   "nw": 1,
+   "w": "MINSCIENCES",
+   "kind": "national",
+   "era": "REN",
+   "name": "Military Research",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "HELICOPTER",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+15% XP gain"
+   ]
+  },
+  {
+   "nw": 1,
+   "w": "MINTRADE",
+   "kind": "national",
+   "era": "REN",
+   "name": "Merchant Escorts",
+   "units": [
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+10% vs. naval",
+    "+1 cargo"
+   ]
+  },
+  {
+   "nw": 1,
+   "w": "MIN_PUBLIC_FINANCE",
+   "kind": "national",
+   "era": "REN",
+   "name": "Paymasters",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+10% withdrawal",
+    "+25% revolt protection"
+   ]
+  },
+  {
+   "nw": 1,
+   "w": "NATIONAL_STOCK_EXCHANGE",
+   "kind": "national",
+   "era": "REN",
+   "name": "Chartered Fleets",
+   "units": [
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "−20% upgrade cost",
+    "+1 cargo"
+   ]
+  }
+ ],
+ "traditions": [
+  {
+   "name": "Seafaring People",
+   "tech": "SHIPBUILDING",
+   "obsolete": "ALL_STEEL_HULL",
+   "why": "RI has no naval tradition.",
+   "promo": {
+    "name": "Born Sailors",
+    "units": [
+     "NAVAL",
+     "NAVAL_SAILING_SHIP"
+    ],
+    "fx": [
+     "+1 sight",
+     "immune to reef damage"
+    ]
+   }
+  },
+  {
+   "name": "Steel Navy",
+   "tech": "ALL_STEEL_HULL",
+   "obsolete": "",
+   "why": "Carries the naval tradition into the steel era.",
+   "promo": {
+    "name": "Fleet in Being",
+    "units": [
+     "NAVAL_TORPEDO_BOAT",
+     "NAVAL_DESTROYER",
+     "NAVAL_CRUISER",
+     "NAVAL_CAPITAL_SHIP",
+     "NAVAL_SUBMARINE",
+     "NAVAL_CARRIER"
+    ],
+    "fx": [
+     "+15% collateral protection",
+     "+10% vs. naval"
+    ]
+   }
+  },
+  {
+   "name": "Aviation Pioneers",
+   "tech": "FLIGHT",
+   "obsolete": "",
+   "why": "RI has no air tradition.",
+   "promo": {
+    "name": "Pilot Training",
+    "units": [
+     "AIR",
+     "HELICOPTER"
+    ],
+    "fx": [
+     "+10% evasion",
+     "+10% intercept"
+    ]
+   }
+  }
+ ],
+ "doctrines": [
+  {
+   "name": "Shield Wall",
+   "tech": "BRONZE_WORKING",
+   "obsolete": "FEUDAL_CONTRACT",
+   "units": [
+    "MELEE"
+   ],
+   "why": "No ancient melee doctrine.",
+   "gateway": "Shield Wall",
+   "line": [
+    {
+     "n": "Phalanx I",
+     "fx": [
+      "+10% vs. mounted"
+     ]
+    },
+    {
+     "n": "Phalanx II",
+     "fx": [
+      "+15% vs. mounted",
+      "+10% city defense"
+     ]
+    },
+    {
+     "n": "Phalanx III",
+     "fx": [
+      "+20% vs. mounted",
+      "immune to first strikes"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Steppe Horse Archers",
+   "tech": "HORSEBACK_RIDING",
+   "obsolete": "ARQUEBUS",
+   "units": [
+    "MOUNTED_LIGHT"
+   ],
+   "why": "Feigned retreat and mounted archery; War of Attrition is about raiding instead.",
+   "gateway": "Feigned Retreat",
+   "line": [
+    {
+     "n": "Steppe Rider I",
+     "fx": [
+      "+15% withdrawal"
+     ]
+    },
+    {
+     "n": "Steppe Rider II",
+     "fx": [
+      "+1 first-strike chance",
+      "double move on grassland & plains"
+     ]
+    },
+    {
+     "n": "Steppe Rider III",
+     "fx": [
+      "+1 first strike",
+      "+15% withdrawal"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "War Elephants",
+   "tech": "ELEPHANT_TAMING",
+   "obsolete": "BLACK_POWDER",
+   "units": [
+    "MOUNTED"
+   ],
+   "why": "RI has elephants (and elephant fear) but no elephant doctrine.",
+   "gateway": "Elephant Warfare",
+   "line": [
+    {
+     "n": "Tusker I",
+     "fx": [
+      "terrifies enemy horses within 2 tiles (RI elephant fear)"
+     ]
+    },
+    {
+     "n": "Tusker II",
+     "fx": [
+      "+15% vs. melee",
+      "+10% vs. mounted"
+     ]
+    },
+    {
+     "n": "Tusker III",
+     "fx": [
+      "+20% city attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Legion Reforms",
+   "tech": "CIVIL_ENGINEERING",
+   "obsolete": "FEUDAL_CONTRACT",
+   "units": [
+    "MELEE",
+    "SIEGE"
+   ],
+   "why": "Roman-style professional infantry who build as they march.",
+   "gateway": "Marian Reforms",
+   "line": [
+    {
+     "n": "Legionary I",
+     "fx": [
+      "+10% city attack"
+     ]
+    },
+    {
+     "n": "Legionary II",
+     "fx": [
+      "uses enemy roads",
+      "+10% defense on grassland & plains"
+     ]
+    },
+    {
+     "n": "Legionary III",
+     "fx": [
+      "aura: helps adjacent units dig in (RI Fort aid)",
+      "+15% city attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Siege Trains",
+   "tech": "MILITARY_ENGINEERING",
+   "obsolete": "BLACK_POWDER",
+   "units": [
+    "SIEGE",
+    "MELEE"
+   ],
+   "why": "Medieval sieges; Engineer Corps only starts at Gunpowder.",
+   "gateway": "Siege Train",
+   "line": [
+    {
+     "n": "Siege Train I",
+     "fx": [
+      "+10% city attack"
+     ]
+    },
+    {
+     "n": "Siege Train II",
+     "fx": [
+      "+15% bombard",
+      "+10% city attack"
+     ]
+    },
+    {
+     "n": "Siege Train III",
+     "fx": [
+      "+1 collateral target",
+      "+15% collateral damage"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pike and Shot",
+   "tech": "ABSOLUTISM",
+   "obsolete": "NATIONALISM",
+   "units": [
+    "MELEE",
+    "GUN"
+   ],
+   "why": "Needs Absolutism, in the mid-to-late Renaissance, and lasts until Nationalism.",
+   "gateway": "Tercio Drill",
+   "line": [
+    {
+     "n": "Tercio I",
+     "fx": [
+      "+10% vs. mounted",
+      "+1 first-strike chance"
+     ]
+    },
+    {
+     "n": "Tercio II",
+     "fx": [
+      "+15% vs. mounted",
+      "+10% city defense"
+     ]
+    },
+    {
+     "n": "Tercio III",
+     "fx": [
+      "+20% vs. mounted",
+      "+15% collateral protection"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Hussar Charge",
+   "tech": "CAVALRY_TACTICS",
+   "obsolete": "ARMORED_VEHICLES",
+   "units": [
+    "MOUNTED",
+    "MOUNTED_LIGHT"
+   ],
+   "why": "Cavalry Tactics obsoletes Chivalry; nothing replaces it.",
+   "gateway": "Shock Cavalry Drill",
+   "line": [
+    {
+     "n": "Sabre I",
+     "fx": [
+      "+15% vs. siege",
+      "+10% withdrawal"
+     ]
+    },
+    {
+     "n": "Sabre II",
+     "fx": [
+      "uses enemy roads",
+      "+10% withdrawal"
+     ]
+    },
+    {
+     "n": "Sabre III",
+     "fx": [
+      "can attack more than once per turn (blitz)"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Colonial Warfare",
+   "tech": "IMPERIALISM",
+   "obsolete": "COMPUTERS",
+   "units": [
+    "GUN",
+    "MOUNTED_LIGHT",
+    "RECON"
+   ],
+   "why": "Fighting far from home in hostile terrain.",
+   "gateway": "Colonial Service",
+   "line": [
+    {
+     "n": "Colonial I",
+     "fx": [
+      "+15% vs. barbarians",
+      "+10 max XP from barbarians"
+     ]
+    },
+    {
+     "n": "Colonial II",
+     "fx": [
+      "+10 heal in enemy territory",
+      "+15% jungle & desert defense"
+     ]
+    },
+    {
+     "n": "Colonial III",
+     "fx": [
+      "double move in jungle",
+      "+20% jungle & desert attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mountain Troops",
+   "tech": "BREECH_LOADED_RIFLE",
+   "obsolete": "",
+   "units": [
+    "GUN",
+    "RECON"
+   ],
+   "why": "Alpini and Gebirgsjäger: there is no mountain doctrine.",
+   "gateway": "Mountain School",
+   "line": [
+    {
+     "n": "Alpine I",
+     "fx": [
+      "+15% hills defense"
+     ]
+    },
+    {
+     "n": "Alpine II",
+     "fx": [
+      "double move on hills",
+      "+10% hills attack"
+     ]
+    },
+    {
+     "n": "Alpine III",
+     "fx": [
+      "+20% defense on tundra & snow",
+      "+15% hills attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mission Command",
+   "tech": "MILITARY_SCIENCE",
+   "obsolete": "",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "why": "Auftragstaktik: initiative at every level, so units learn and adapt faster.",
+   "gateway": "Auftragstaktik",
+   "line": [
+    {
+     "n": "Initiative I",
+     "fx": [
+      "+10% XP gain"
+     ]
+    },
+    {
+     "n": "Initiative II",
+     "fx": [
+      "+10% withdrawal",
+      "+10% XP gain"
+     ]
+    },
+    {
+     "n": "Initiative III",
+     "fx": [
+      "aura: combined-arms support to adjacent units (RI aid)"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Levée en Masse",
+   "tech": "MASS_CONSCRIPTION",
+   "obsolete": "COMPUTERS",
+   "units": [
+    "GUN"
+   ],
+   "why": "A nation in arms: masses of conscripts, high morale.",
+   "gateway": "Nation in Arms",
+   "line": [
+    {
+     "n": "Conscript Spirit I",
+     "fx": [
+      "+10% city defense",
+      "+10% revolt protection"
+     ]
+    },
+    {
+     "n": "Conscript Spirit II",
+     "fx": [
+      "−20% upgrade cost"
+     ]
+    },
+    {
+     "n": "Conscript Spirit III",
+     "fx": [
+      "aura: inspires adjacent units (+5% morale)"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Infiltration Tactics",
+   "tech": "COMBINED_ARMS",
+   "obsolete": "",
+   "units": [
+    "GUN"
+   ],
+   "why": "Stormtroopers: the offensive answer to Trench War.",
+   "gateway": "Stormtroopers",
+   "line": [
+    {
+     "n": "Infiltrator I",
+     "fx": [
+      "+15% city attack"
+     ]
+    },
+    {
+     "n": "Infiltrator II",
+     "fx": [
+      "+15% withdrawal",
+      "immune to first strikes"
+     ]
+    },
+    {
+     "n": "Infiltrator III",
+     "fx": [
+      "terrifies enemies within 2 tiles (fear)",
+      "+10% city attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Deep Battle",
+   "tech": "INFANTRY_MOBILITY",
+   "obsolete": "",
+   "units": [
+    "ARMOR",
+    "GUN",
+    "SIEGE"
+   ],
+   "why": "Soviet operational art: echeloned armies breaking through in depth.",
+   "gateway": "Deep Operations",
+   "line": [
+    {
+     "n": "Deep Battle I",
+     "fx": [
+      "+15% vs. gun"
+     ]
+    },
+    {
+     "n": "Deep Battle II",
+     "fx": [
+      "uses enemy roads",
+      "+10% withdrawal"
+     ]
+    },
+    {
+     "n": "Deep Battle III",
+     "fx": [
+      "can attack more than once per turn (blitz)"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Urban Operations",
+   "tech": "COMPUTERS",
+   "obsolete": "",
+   "units": [
+    "GUN",
+    "ARMOR"
+   ],
+   "why": "Modern city fighting.",
+   "gateway": "Urban Warfare School",
+   "line": [
+    {
+     "n": "Urban Ops I",
+     "fx": [
+      "+15% city attack"
+     ]
+    },
+    {
+     "n": "Urban Ops II",
+     "fx": [
+      "+15% city defense",
+      "+10% city attack"
+     ]
+    },
+    {
+     "n": "Urban Ops III",
+     "fx": [
+      "+25% collateral protection",
+      "+15% city attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Counter-Insurgency",
+   "tech": "TELEVISION",
+   "obsolete": "",
+   "units": [
+    "GUN",
+    "RECON",
+    "HELICOPTER"
+   ],
+   "why": "The answer to Guerilla Tactics.",
+   "gateway": "COIN Doctrine",
+   "line": [
+    {
+     "n": "Pacifier I",
+     "fx": [
+      "+50% revolt protection"
+     ]
+    },
+    {
+     "n": "Pacifier II",
+     "fx": [
+      "+15% vs. recon",
+      "+1 sight"
+     ]
+    },
+    {
+     "n": "Pacifier III",
+     "fx": [
+      "aura: spots for adjacent units (RI Recon aid)",
+      "+15% forest & jungle attack"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AirLand Battle",
+   "tech": "INFORMATION_NETWORKING",
+   "obsolete": "",
+   "units": [
+    "ARMOR",
+    "HELICOPTER",
+    "GUN"
+   ],
+   "why": "Late-Cold-War combined arms with air support.",
+   "gateway": "AirLand Doctrine",
+   "line": [
+    {
+     "n": "AirLand I",
+     "fx": [
+      "+1 sight",
+      "aura: spots for adjacent units (RI Recon aid)"
+     ]
+    },
+    {
+     "n": "AirLand II",
+     "fx": [
+      "+15% vs. armor"
+     ]
+    },
+    {
+     "n": "AirLand III",
+     "fx": [
+      "aura: combined-arms support to adjacent units (RI aid)",
+      "+15% withdrawal"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Air Assault",
+   "tech": "HELICOPTERS",
+   "obsolete": "",
+   "units": [
+    "HELICOPTER"
+   ],
+   "why": "Napalm Strikes has no promotion line.",
+   "gateway": "Airmobile",
+   "line": [
+    {
+     "n": "Air Cavalry I",
+     "fx": [
+      "+10% withdrawal",
+      "+10% vs. armor"
+     ]
+    },
+    {
+     "n": "Air Cavalry II",
+     "fx": [
+      "+15% vs. armor",
+      "+5 heal everywhere"
+     ]
+    },
+    {
+     "n": "Air Cavalry III",
+     "fx": [
+      "+1 move",
+      "+10% vs. gun"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Big-Gun Navy",
+   "tech": "NAVAL_BALLISTICS",
+   "obsolete": "GUIDED_PROJECTILE",
+   "units": [
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_CRUISER",
+    "NAVAL_DESTROYER"
+   ],
+   "why": "Gap between Superior Seamanship and Power Projection.",
+   "gateway": "Dreadnought Doctrine",
+   "line": [
+    {
+     "n": "Big Guns I",
+     "fx": [
+      "+15% bombard"
+     ]
+    },
+    {
+     "n": "Big Guns II",
+     "fx": [
+      "+1 collateral target",
+      "+10% vs. naval"
+     ]
+    },
+    {
+     "n": "Big Guns III",
+     "fx": [
+      "suppresses enemy units on the shore (RI shore bombardment)",
+      "+15% vs. naval"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wolfpack",
+   "tech": "TORPEDOES",
+   "obsolete": "",
+   "units": [
+    "NAVAL_SUBMARINE",
+    "NAVAL_TORPEDO_BOAT"
+   ],
+   "why": "No doctrine covers submarines.",
+   "gateway": "Wolfpack Tactics",
+   "line": [
+    {
+     "n": "Silent Hunter I",
+     "fx": [
+      "+15% withdrawal"
+     ]
+    },
+    {
+     "n": "Silent Hunter II",
+     "fx": [
+      "+10% vs. naval",
+      "+1 sight"
+     ]
+    },
+    {
+     "n": "Silent Hunter III",
+     "fx": [
+      "can attack more than once per turn (blitz)"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Air Superiority",
+   "tech": "AIR_SUPERIORITY",
+   "obsolete": "",
+   "units": [
+    "AIR"
+   ],
+   "why": "RI has no air doctrine.",
+   "gateway": "Fighter Doctrine",
+   "line": [
+    {
+     "n": "Dogfighter I",
+     "fx": [
+      "+10% intercept"
+     ]
+    },
+    {
+     "n": "Dogfighter II",
+     "fx": [
+      "+10% intercept",
+      "+10% evasion"
+     ]
+    },
+    {
+     "n": "Dogfighter III",
+     "fx": [
+      "+1 air range",
+      "+15% evasion"
+     ]
+    }
+   ]
+  }
+ ],
+ "religion_lines": [
+  {
+   "rel": "Buddhism",
+   "a": {
+    "n": "Warrior Monks",
+    "fx": [
+     "+10% vs. melee",
+     "+5 heal on same tile"
+    ]
+   },
+   "b": {
+    "n": "Mindful Discipline",
+    "fx": [
+     "+15% withdrawal",
+     "+15% revolt protection"
+    ]
+   },
+   "h": "Monastic martial discipline (the Shaolin, Japan's sōhei)."
+  },
+  {
+   "rel": "Christianity",
+   "a": {
+    "n": "Military Orders",
+    "fx": [
+     "+10% city defense",
+     "+10% vs. barbarians"
+    ]
+   },
+   "b": {
+    "n": "Hospitallers",
+    "fx": [
+     "+10 heal to adjacent units"
+    ]
+   },
+   "h": "Monks who fought, and ran hospitals."
+  },
+  {
+   "rel": "Orthodoxy",
+   "a": {
+    "n": "Palace Guard",
+    "fx": [
+     "+20% city defense"
+    ]
+   },
+   "b": {
+    "n": "Icon Bearers",
+    "fx": [
+     "aura: inspires adjacent units (+5% morale)"
+    ]
+   },
+   "h": "Icons carried before the army."
+  },
+  {
+   "rel": "Hinduism",
+   "a": {
+    "n": "Kshatriya Dharma",
+    "fx": [
+     "+15% vs. melee"
+    ]
+   },
+   "b": {
+    "n": "Warrior's Honour",
+    "fx": [
+     "immune to first strikes",
+     "+10% city defense"
+    ]
+   },
+   "h": "The warrior duty of the Bhagavad Gita."
+  },
+  {
+   "rel": "Islam",
+   "a": {
+    "n": "Frontier Warriors",
+    "fx": [
+     "+15% vs. barbarians",
+     "+10% withdrawal"
+    ]
+   },
+   "b": {
+    "n": "Ribat Garrison",
+    "fx": [
+     "+15% city defense",
+     "+5 heal on same tile"
+    ]
+   },
+   "h": "Fortified ribats guarded the frontiers."
+  },
+  {
+   "rel": "Judaism",
+   "a": {
+    "n": "Hill Fighters",
+    "fx": [
+     "+15% hills defense"
+    ]
+   },
+   "b": {
+    "n": "Last Stand",
+    "fx": [
+     "+20% city defense"
+    ]
+   },
+   "h": "Defenders of hill country and of besieged fortresses."
+  },
+  {
+   "rel": "Taoism",
+   "a": {
+    "n": "Wu Wei",
+    "fx": [
+     "+15% withdrawal"
+    ]
+   },
+   "b": {
+    "n": "Inner Alchemy",
+    "fx": [
+     "+10 heal everywhere"
+    ]
+   },
+   "h": "Win without forcing; internal alchemy for health and long life."
+  },
+  {
+   "rel": "Zoroastrianism",
+   "a": {
+    "n": "Guardians of Asha",
+    "fx": [
+     "+15% revolt protection",
+     "+10% vs. barbarians"
+    ]
+   },
+   "b": {
+    "n": "Sacred Fire",
+    "fx": [
+     "+10 heal everywhere"
+    ]
+   },
+   "h": "Defenders of asha (truth and order)."
+  },
+  {
+   "rel": "Solar Cult",
+   "a": {
+    "n": "Sun Warriors",
+    "fx": [
+     "+15% hills defense"
+    ]
+   },
+   "b": {
+    "n": "Zenith",
+    "fx": [
+     "+10% city attack",
+     "+1 first-strike chance"
+    ]
+   },
+   "h": "Warrior societies dedicated to the Sun."
+  }
+ ],
+ "new_infos": [
+  [
+   "DetrimentInfo",
+   "DETRIMENT_RIMOD_TERROR",
+   "The \"fear\" ability: enemies within 2 tiles get a temporary −5% to −10% (like RI's elephant fear, but not limited to horses)."
+  ],
+  [
+   "AidInfo",
+   "AID_RIMOD_INSPIRATION",
+   "Morale auras (+5% to adjacent units, temporary); may reuse RI's AID_INSPIRATION."
+  ],
+  [
+   "PromotionInfo (temporary)",
+   "PROMOTION_RIMOD_TERRIFIED / _INSPIRED",
+   "The temporary promotions those infos apply, flagged bTemporary like RI's own aid promotions."
+  ]
+ ],
+ "new_kinds": [
+  {
+   "k": "Fear on nearby enemies",
+   "tag": "DetrimentType → DetrimentInfos",
+   "ex": "Machine Guns II, Wrath of Zeus, Infiltrator III; elephant fear (RI's own) on Mahouts and Tuskers."
+  },
+  {
+   "k": "Support auras",
+   "tag": "AidType → AidInfos",
+   "ex": "Inspiration (morale), RI's Fort aid (Bunker III, Combat Engineers III), Recon aid (Signals Corps II), Combined Arms aid (Regulars II)."
+  },
+  {
+   "k": "Hazard immunity",
+   "tag": "FeatureDamageImmunities",
+   "ex": "Reef immunity (RI reefs deal 25 damage per turn) for Fisher Crews II and Celestial Navigation II; fallout immunity for Civil Defence and NBC Protection."
+  },
+  {
+   "k": "Shore suppression",
+   "tag": "DetrimentType (RI SHORE)",
+   "ex": "Steel Hulls III and Big Guns III suppress enemy units on the coast."
+  },
+  {
+   "k": "Transport capacity",
+   "tag": "iCargoChange",
+   "ex": "Harbour Crews II, Shipwrights II, Seasoned Timber II, Colossus Crews."
+  },
+  {
+   "k": "Multiple attacks",
+   "tag": "bBlitz",
+   "ex": "Knightly Lances III, Sabre III, Deep Battle III, Silent Hunter III: deep XP tiers only."
+  },
+  {
+   "k": "Terrain-native movement",
+   "tag": "TerrainDoubleMoves / FeatureDoubleMoves / bHillsDoubleMove",
+   "ex": "Bloodlines II (open ground), Coastal Pilots II (coast), Pioneers II (forest), Athletes I (hills)."
+  },
+  {
+   "k": "Learn from barbarians",
+   "tag": "iExtraBarbarianMaxXPValue",
+   "ex": "Old Gods II, Frontiersmen II, Wall Legions, Colonial I."
+  },
+  {
+   "k": "Raiding & foraging",
+   "tag": "iPillageChange",
+   "ex": "Grain Dole II, Tavern Brawlers, River Raiders, Landsknechte."
+  },
+  {
+   "k": "State religion gating",
+   "tag": "StateReligionPrereq",
+   "ex": "The faith lines below: what your army can learn depends on your state religion."
+  }
+ ],
+ "history": {
+  "Stockade": "Timber palisades ringed early towns and every Roman marching camp, and the camp-guards who kept them learned to fight from behind stakes.",
+  "Rampart": "Stone curtain walls, from Jericho to Babylon, made the garrison the backbone of a city's defence.",
+  "Castellan": "A medieval castellan held a castle for his lord; his household troops were masters of arrow-slit and murder-hole.",
+  "Bastion": "The angled bastions of the trace italienne (1500s) were built to survive cannon fire, and to let defenders sweep the walls with crossfire.",
+  "Bunker": "Reinforced concrete of the Maginot and Atlantic Walls kept garrisons alive under artillery and air bombardment.",
+  "Bronze Arms": "Bronze-smiths gave the first professional warriors their leaf-bladed swords and socketed spears.",
+  "Forged Arms": "Cast and forged iron put good blades in the hands of whole armies, not just the elite.",
+  "Wootz Steel": "Crucible (\"wootz\") steel from India and Persia became the legendary Damascus blade, sharp and resilient.",
+  "Quilted Armour": "Tailors' padded gambesons and linothorax soaked up arrows and blows cheaply and were worn by almost every medieval soldier.",
+  "Guild Armour": "Armourers' guilds stamped their mark on mail and plate: proven protection for men holding a wall.",
+  "Proofed Armour": "\"Bulletproof\" breastplates carried the dent of a test shot; armoured men walked through the opening volleys.",
+  "Field Kit": "Steel helmets, greatcoats and webbing (the Brodie helmet of 1915) cut shrapnel casualties and kept armies dug in through winter.",
+  "Drilled": "From the Assyrians to Maurice of Nassau, drill in the barracks yard turned recruits into a formation that held its ground.",
+  "Regulars": "Staff colleges such as Prussia's Kriegsakademie and West Point produced professional officers and the regulars they led.",
+  "Bloodlines": "Selective breeding (Nisean, Arabian, Andalusian) produced warhorses with speed and stamina.",
+  "Knightly Lances": "A medieval \"lance\" was a knight with his own mounted retinue, paid for by the lands of his manor.",
+  "Engine Crews": "Crews of catapults, onagers and trebuchets: the ancient and medieval artillerymen who battered walls from range.",
+  "Sappers": "Masons-turned-soldiers dug saps and mines under walls and bridged rivers; the Assyrians and Romans made them a profession.",
+  "Pioneers": "Vauban's age of siegecraft: brick-lined trenches and saps crept up to a fortress, with pioneers building dikes and pontoon bridges.",
+  "Combat Engineers": "Modern engineers breach concrete with demolitions, bridge rivers under fire and lead amphibious assaults (Normandy, 1944).",
+  "Bombardiers": "Powder mills and arsenals fed the great bombards that brought down Constantinople's walls in 1453.",
+  "Gunnery": "Industrial foundries cast rifled guns, and gunners learned indirect fire from maps and tables.",
+  "Rifled Arms": "Factory-made rifled muskets with interchangeable parts (Minié, Springfield, Enfield) let ordinary infantry hit what they aimed at.",
+  "Machine Guns": "Magazine rifles and the Maxim gun made charging a defended line suicidal: cavalry and massed infantry were mown down.",
+  "Precision Arms": "Modern optics, night sights and precision-machined weapons: the infantryman sees first and shoots first.",
+  "Fisher Crews": "Fishing villages supplied navies with sailors who already knew the sea.",
+  "Coastal Pilots": "Lighthouse keepers and pilots knew every shoal and current along the coast.",
+  "Harbour Crews": "A proper harbour let fleets refit and recover between voyages.",
+  "Naval Gunners": "Medieval naval workshops mounted the first ship-borne artillery, and trained the gunners to use it.",
+  "Shipwrights": "Master shipwrights designed the galleons and ships-of-the-line of the Age of Sail.",
+  "Copper-Bottomed": "Naval engineers sheathed hulls in copper (Royal Navy, 1770s): faster ships that stayed at sea longer.",
+  "Steel Hulls": "Industrial shipyards rolled armour plate for ironclads and dreadnoughts.",
+  "Barnstormers": "Civilian flying schools and air-mail pilots of the 1920s became the first combat aviators.",
+  "Ground Crews": "Military airbases with mechanics, armourers and radar made air power sustainable.",
+  "Hygiene": "Roman baths and aqueducts kept legions healthier than their enemies.",
+  "Barber-Surgeons": "Renaissance barber-surgeons such as Ambroise Paré pioneered battlefield wound care.",
+  "Field Hospital": "Nightingale, then the Red Cross and triage, turned battlefield wounds from death sentences into recoveries.",
+  "Grain Dole": "Stored grain, the Roman annona, fed armies on campaign.",
+  "Salt Rations": "Salted and smoked meat (salt pork, pemmican) let armies and navies carry food for months.",
+  "Tinned Rations": "Napoleon's 1795 prize led to Appert's preserved food: tinned rations fed armies anywhere.",
+  "Lettered": "Literate soldiers can read written orders and maps, so units act on intent and fall back in order instead of breaking.",
+  "Schooled": "Schools spread geometry and arithmetic, and with them gunnery tables, surveying and map-making.",
+  "Learned": "Universities trained surgeons as well as officers; medical faculties turned camp medicine into a science.",
+  "Scientific": "Technical schooling lets soldiers master new weapons quickly, and operations research turned war into a science.",
+  "Victory Stele": "Victory monuments such as Naram-Sin's stele and Trajan's Column celebrated triumphs and steeled the next generation.",
+  "Parade Ground": "Reviews and parades in the city square built pride and loyalty.",
+  "Home Front": "Newspapers and newsreels connected soldiers to the people they fought for.",
+  "War Broadcasts": "Radio (Churchill's speeches, the BBC) kept morale up under bombardment.",
+  "Televised Heroes": "Television made soldiers national heroes, and their example spreads to the men around them.",
+  "Old Gods": "Warriors blessed by ancestral gods fought with ferocity against outsiders.",
+  "Blessed Banners": "Priests blessed standards before battle, binding troops to faith and ruler.",
+  "Chaplains": "Warrior monks and chaplains (Knights Hospitaller, field chaplains) tended the wounded and dying.",
+  "Holy Relics": "Relics carried into battle, such as the Holy Lance or the True Cross, inspired whole armies.",
+  "Arena Veterans": "Gladiatorial schools taught deadly close combat.",
+  "Athletes": "Modern physical training (Turnvereine, Olympic sport) built fitter, faster soldiers.",
+  "Military Justice": "Courts-martial and codes of conduct kept armies disciplined.",
+  "Provost Corps": "Provost marshals policed the army, rounding up deserters, spies and scouts.",
+  "Field Intelligence": "Intelligence services turned reconnaissance into knowledge of the enemy.",
+  "Counter-Intelligence": "Security services hunted enemy agents and kept plans secret.",
+  "Range Practice": "Archery practice was compulsory by law in medieval England; that is where the longbowmen of Crécy came from.",
+  "Mahouts": "Mahouts trained war elephants from birth; their bond with the animal decided battles.",
+  "Caravan Escort": "Caravan guards on the Silk Road knew deserts and bandits.",
+  "Trackers": "Hunters became the scouts and skirmishers of every army.",
+  "Frontiersmen": "Fur-trade outposts bred frontiersmen at home in the deep woods.",
+  "Bowyers": "Master bowyers shaped yew and horn into bows of terrible power.",
+  "Seasoned Timber": "Sawmills supplied seasoned oak for hulls and siege engines that didn't crack or warp.",
+  "Tavern Brawlers": "Recruiting sergeants filled their ranks in taverns, with men who knew how to loot.",
+  "Divine Mandate": "Imperial cults (Rome, Egypt, China) made loyalty to the ruler a sacred duty.",
+  "River Crossing": "River ports bred boatmen who ferried armies across where others were stopped.",
+  "Revenue Cutters": "Customs cutters hunted smugglers and pirates in fast, well-armed ships.",
+  "Celestial Navigation": "Observatories produced the star charts and tables navigators relied on.",
+  "Factory Tuned": "Factory test drivers and engineers knew every tank that left the line.",
+  "Rolled Steel": "Steel mills rolled the armour plate for tanks and warships.",
+  "Fuel Reserves": "Refineries kept the panzers and bombers fuelled.",
+  "Signals Corps": "Radio and electronics gave modern forces their eyes and ears.",
+  "Alloy Airframes": "Aluminium airframes made aircraft faster and harder to hit.",
+  "Rocketry": "From Congreve rockets to the Katyusha, rocket artillery saturates targets.",
+  "Civil Defence": "Shelter drills taught troops and civilians to survive bombardment.",
+  "Shield Wall": "Sumerian and Greek phalanxes and the Saxon shield wall: interlocked shields stopped cavalry cold.",
+  "Steppe Horse Archers": "Scythians, Parthians and Mongols used the feigned retreat and the \"Parthian shot\".",
+  "War Elephants": "From Porus to Hannibal to the Khmer, elephants terrified horses and broke lines.",
+  "Legion Reforms": "Marius's reforms (107 BC) created professional legionaries who built roads and siege works.",
+  "Siege Trains": "Medieval siege trains of trebuchets and engineers, as at Château Gaillard (1204).",
+  "Pike and Shot": "The Spanish tercio (1530s–1640s) combined pikes and arquebuses and dominated European battlefields.",
+  "Hussar Charge": "Polish winged hussars and Napoleonic light cavalry: shock, speed and pursuit.",
+  "Colonial Warfare": "Small professional columns fighting in jungles and deserts far from home.",
+  "Mountain Troops": "Italian Alpini (1872) and German Gebirgsjäger fought where others couldn't climb.",
+  "Mission Command": "Prussian Auftragstaktik: say what to achieve, not how, so every level adapts.",
+  "Levée en Masse": "The French levée en masse (1793) put a whole nation in arms, full of revolutionary fervour.",
+  "Infiltration Tactics": "German stormtroopers (1918) bypassed strongpoints to break the trench deadlock.",
+  "Deep Battle": "Soviet deep operations (Tukhachevsky, Bagration 1944): breakthrough in depth.",
+  "Urban Operations": "Stalingrad to Fallujah: fighting street by street.",
+  "Counter-Insurgency": "Malaya, Algeria and beyond: winning hearts, minds and the jungle.",
+  "AirLand Battle": "The US doctrine of the 1980s: deep strikes combining air and land forces.",
+  "Air Assault": "Vietnam's 1st Cavalry Division (Airmobile) made the helicopter a war-horse.",
+  "Big-Gun Navy": "HMS Dreadnought (1906) began the age of all-big-gun battleships.",
+  "Wolfpack": "Dönitz's U-boat wolfpacks hunted Atlantic convoys in coordinated attacks.",
+  "Air Superiority": "From the aces of the Western Front to the Battle of Britain: control the skies first.",
+  "Seafaring People": "Phoenicians, Polynesians and Norse peoples, for whom the sea was home.",
+  "Steel Navy": "Industrial naval powers whose fleets were the pride of the nation.",
+  "Aviation Pioneers": "Nations that took to the air early and made flying part of their identity."
+ },
+ "keep": {
+  "RED_CROSS": "MEDIC1",
+  "ALAMUT": "COMMANDO",
+  "HOLY_PLACE": "BLESSED"
+ },
+ "civilian_groups": {
+  "WORKERS": [
+   "WORKER",
+   "SLAVE"
+  ],
+  "WORKBOATS": [
+   "WORKBOAT"
+  ],
+  "SETTLERS": [
+   "SETTLER"
+  ],
+  "MISSIONARIES": [
+   "*_MISSIONARY",
+   "*_REPRESENTATIVE"
+  ],
+  "INQUISITORS": [
+   "INQUISITOR_*"
+  ],
+  "SPIES": [
+   "SPY"
+  ],
+  "OFFICIALS": [
+   "GOVERNEMENT_OFFICIAL"
+  ],
+  "MERCHANTS": [
+   "DIASPORA_MERCHANT"
+  ]
+ },
+ "civilians": [
+  {
+   "b": [
+    "CARPENTER"
+   ],
+   "n": "Skilled Labourers",
+   "units": "WORKERS",
+   "fx": [],
+   "job": {
+    "work": 15
+   },
+   "h": "Carpenters' tools and know-how: works 15% faster."
+  },
+  {
+   "b": [
+    "WORKSHOP"
+   ],
+   "n": "Guild Builders",
+   "units": "WORKERS",
+   "fx": [],
+   "job": {
+    "work": 20
+   },
+   "h": "Guild-trained builders: works a further 20% faster."
+  },
+  {
+   "b": [
+    "FACTORY"
+   ],
+   "n": "Mechanised Crews",
+   "units": "WORKERS",
+   "fx": [],
+   "job": {
+    "work": 25
+   },
+   "h": "Steam shovels and powered tools: works a further 25% faster."
+  },
+  {
+   "b": [
+    "LEVEE"
+   ],
+   "n": "Dike Builders",
+   "units": "WORKERS",
+   "fx": [
+    "ignores river penalty"
+   ],
+   "job": null,
+   "h": "Dike and dam builders cross rivers without delay."
+  },
+  {
+   "b": [
+    "HOSPITAL"
+   ],
+   "n": "Stretcher-Bearers",
+   "units": "WORKERS",
+   "fx": [
+    "+10 heal to adjacent units"
+   ],
+   "job": null,
+   "h": "Labour battalions double as stretcher-bearers for nearby troops."
+  },
+  {
+   "b": [
+    "BOMB_SHELTER"
+   ],
+   "n": "Decontamination Crews",
+   "units": "WORKERS",
+   "fx": [
+    "immune to fallout damage"
+   ],
+   "job": null,
+   "h": "Protected crews that can clean up nuclear fallout."
+  },
+  {
+   "b": [
+    "*_TEMPLE"
+   ],
+   "n": "Zealous Preachers",
+   "units": "MISSIONARIES",
+   "fx": [],
+   "job": {
+    "spread": 25
+   },
+   "h": "A failed attempt to spread the faith gets a 25% second chance."
+  },
+  {
+   "b": [
+    "*_CATHEDRAL"
+   ],
+   "n": "Eloquent Preachers",
+   "units": "MISSIONARIES",
+   "fx": [],
+   "job": {
+    "spread": 40
+   },
+   "h": "A failed attempt to spread the faith gets a 40% second chance."
+  },
+  {
+   "b": [
+    "*_MONASTERY"
+   ],
+   "n": "Hospitaller Monks",
+   "units": "MISSIONARIES",
+   "fx": [
+    "+10 heal to adjacent units",
+    "+10 heal on same tile"
+   ],
+   "job": null,
+   "h": "Monks who tend the sick and wounded on their travels."
+  },
+  {
+   "b": [
+    "*_SHRINE"
+   ],
+   "n": "Pilgrim Envoys",
+   "units": "MISSIONARIES",
+   "fx": [
+    "uses enemy roads"
+   ],
+   "job": null,
+   "h": "Pilgrims from the holy city travel freely, even through foreign lands."
+  },
+  {
+   "b": [
+    "GRANARY"
+   ],
+   "n": "Provisioned Colonists",
+   "units": "SETTLERS",
+   "fx": [],
+   "job": {
+    "pop": 1
+   },
+   "h": "The city they found starts with 1 extra population."
+  },
+  {
+   "b": [
+    "SMOKEHOUSE"
+   ],
+   "n": "Stocked Larders",
+   "units": "SETTLERS",
+   "fx": [],
+   "job": {
+    "food": 10
+   },
+   "h": "The city they found starts with 10 food in storage."
+  },
+  {
+   "b": [
+    "PALISSADES"
+   ],
+   "n": "Stockaded Settlement",
+   "units": "SETTLERS",
+   "fx": [],
+   "job": {
+    "building": "PALISSADES"
+   },
+   "h": "The city they found starts with a palisade."
+  },
+  {
+   "b": [
+    "COURTHOUSE"
+   ],
+   "n": "Charter Colonists",
+   "units": "SETTLERS",
+   "fx": [],
+   "job": {
+    "culture": 10
+   },
+   "h": "Colonists with a royal charter: the city they found starts with 10 culture."
+  },
+  {
+   "b": [
+    "CARAVANHOUSE"
+   ],
+   "n": "Pathfinders",
+   "units": "SETTLERS",
+   "fx": [
+    "+1 sight",
+    "double move in forest"
+   ],
+   "job": null,
+   "h": "Guided by caravan scouts who know the land."
+  },
+  {
+   "b": [
+    "DOCK"
+   ],
+   "n": "Pearl Divers",
+   "units": "WORKBOATS",
+   "fx": [
+    "immune to reef damage"
+   ],
+   "job": null,
+   "h": "Crews who know every reef and shoal."
+  },
+  {
+   "b": [
+    "DRYDOCK"
+   ],
+   "n": "Ship's Tenders",
+   "units": "WORKBOATS",
+   "fx": [
+    "+10 heal to adjacent units"
+   ],
+   "job": null,
+   "h": "Tenders that repair and resupply nearby ships."
+  },
+  {
+   "b": [
+    "LIGHTHOUSE"
+   ],
+   "n": "Lookouts",
+   "units": "WORKBOATS",
+   "fx": [
+    "+1 sight"
+   ],
+   "job": null,
+   "h": "Lighthouse-trained lookouts see further."
+  },
+  {
+   "b": [
+    "INTELLIGENCE_AGENCY"
+   ],
+   "n": "Saboteurs",
+   "units": "SPIES",
+   "fx": [
+    "terrifies enemies within 2 tiles (fear)"
+   ],
+   "job": null,
+   "h": "Agents who spread panic among nearby enemy troops."
+  },
+  {
+   "b": [
+    "JAIL"
+   ],
+   "n": "Informants",
+   "units": "SPIES",
+   "fx": [
+    "+25% revolt protection"
+   ],
+   "job": null,
+   "h": "A network of informants helps keep the city they are in loyal."
+  },
+  {
+   "b": [
+    "*_MONASTERY"
+   ],
+   "n": "Holy Office",
+   "units": "INQUISITORS",
+   "fx": [
+    "+50% revolt protection"
+   ],
+   "job": null,
+   "h": "Inquisitors enforce order in the city they are in."
+  },
+  {
+   "b": [
+    "COURTHOUSE"
+   ],
+   "n": "Magistrates",
+   "units": "OFFICIALS",
+   "fx": [
+    "+50% revolt protection"
+   ],
+   "job": null,
+   "h": "Officials who keep the city they are in loyal."
+  },
+  {
+   "b": [
+    "MAYOR"
+   ],
+   "n": "Administrators",
+   "units": "OFFICIALS",
+   "fx": [
+    "aura: inspires adjacent units (+5% morale)"
+   ],
+   "job": null,
+   "h": "Capable administrators lift the spirits of nearby troops."
+  },
+  {
+   "b": [
+    "MARKET"
+   ],
+   "n": "Caravan Masters",
+   "units": "MERCHANTS",
+   "fx": [
+    "+1 move",
+    "uses enemy roads"
+   ],
+   "job": null,
+   "h": "Merchants who know the trade roads, even abroad."
+  }
+ ],
+ "resources": [
+  {
+   "r": [
+    "HORSE"
+   ],
+   "b": [
+    "STABLE"
+   ],
+   "n": "Remount Depot",
+   "units": [
+    "MOUNTED",
+    "MOUNTED_LIGHT"
+   ],
+   "fx": [
+    "always heals, even after moving"
+   ],
+   "h": "Spare horses at the depot: riders swap a blown or wounded mount for a fresh one and keep going."
+  },
+  {
+   "r": [
+    "HORSE"
+   ],
+   "b": [
+    "CARAVANHOUSE"
+   ],
+   "n": "Horse Couriers",
+   "units": [
+    "RECON",
+    "MOUNTED_LIGHT"
+   ],
+   "fx": [
+    "+1 sight",
+    "+10% withdrawal"
+   ],
+   "h": "Relay riders on fresh caravan horses, like the Mongol yam: news and scouts move faster than the enemy."
+  },
+  {
+   "r": [
+    "IRON"
+   ],
+   "b": [
+    "STABLE"
+   ],
+   "n": "Shod Horses",
+   "units": [
+    "MOUNTED",
+    "MOUNTED_LIGHT"
+   ],
+   "fx": [
+    "double move on hills"
+   ],
+   "h": "Iron horseshoes let cavalry cross stony, hilly ground without laming their mounts."
+  },
+  {
+   "r": [
+    "BRONZE"
+   ],
+   "b": [
+    "BARRACKS"
+   ],
+   "n": "Bronze Panoply",
+   "units": [
+    "MELEE",
+    "ARCHER",
+    "GUN"
+   ],
+   "fx": [
+    "+10% city defense",
+    "+10% hills defense"
+   ],
+   "h": "The hoplite's bronze helmet, cuirass and greaves: heavy, but a wall of bronze held its ground."
+  },
+  {
+   "r": [
+    "STEEL"
+   ],
+   "b": [
+    "FORGE"
+   ],
+   "n": "Tempered Blades",
+   "units": [
+    "MELEE",
+    "MOUNTED"
+   ],
+   "fx": [
+    "+1 first-strike chance"
+   ],
+   "h": "Quench-hardened steel keeps its edge through a long fight."
+  },
+  {
+   "r": [
+    "GUNPOWDER"
+   ],
+   "b": [
+    "ARSENAL"
+   ],
+   "n": "Grenadiers",
+   "units": [
+    "MELEE",
+    "GUN"
+   ],
+   "fx": [
+    "+15% city attack",
+    "+10% hills attack"
+   ],
+   "h": "Picked men who hurled grenades over breaches and into trenches (17th-18th century)."
+  },
+  {
+   "r": [
+    "GUNPOWDER"
+   ],
+   "b": [
+    "FORTIFICATION",
+    "CASTLE"
+   ],
+   "n": "Powder Magazine",
+   "units": [
+    "GUN",
+    "SIEGE"
+   ],
+   "fx": [
+    "+15% city defense",
+    "+10% collateral damage"
+   ],
+   "h": "A well-stocked magazine keeps the fortress guns firing through a siege."
+  },
+  {
+   "r": [
+    "FIREARMS",
+    "FIREARMS2",
+    "FIREARMS3"
+   ],
+   "b": [
+    "TRADING_POST"
+   ],
+   "n": "Hunting Rifles",
+   "units": [
+    "RECON"
+   ],
+   "fx": [
+    "+15% forest & jungle attack"
+   ],
+   "h": "Frontier scouts with long rifles, deadly from cover in the woods."
+  },
+  {
+   "r": [
+    "ARTILLERY"
+   ],
+   "b": [
+    "FORTIFICATION",
+    "BUNKER"
+   ],
+   "n": "Coastal Batteries",
+   "units": [
+    "SIEGE"
+   ],
+   "fx": [
+    "+20% vs. naval",
+    "+10% city defense"
+   ],
+   "h": "Heavy guns sited to command the harbour approaches."
+  },
+  {
+   "r": [
+    "MASONRY"
+   ],
+   "b": [
+    "WALLS",
+    "CASTLE"
+   ],
+   "n": "Dressed Stone",
+   "units": [
+    "ARCHER",
+    "MELEE",
+    "GUN",
+    "SIEGE"
+   ],
+   "fx": [
+    "+10% city defense",
+    "+10% collateral protection"
+   ],
+   "h": "Cut and fitted stone instead of rubble: walls that shrug off rams and bombardment."
+  },
+  {
+   "r": [
+    "CEMENT"
+   ],
+   "b": [
+    "BUNKER"
+   ],
+   "n": "Reinforced Concrete",
+   "units": [
+    "ARCHER",
+    "MELEE",
+    "GUN",
+    "SIEGE"
+   ],
+   "fx": [
+    "+20% collateral protection",
+    "+10% city defense"
+   ],
+   "h": "Concrete pillboxes and shelters that survive the heaviest shelling."
+  },
+  {
+   "r": [
+    "TIMBER"
+   ],
+   "b": [
+    "CARPENTER"
+   ],
+   "n": "Siege Carpentry",
+   "units": [
+    "SIEGE"
+   ],
+   "fx": [
+    "+10% city attack",
+    "+10% bombard"
+   ],
+   "h": "Good timber and carpenters to build towers, rams and engines on the spot."
+  },
+  {
+   "r": [
+    "FUR"
+   ],
+   "b": [
+    "TAILOR"
+   ],
+   "n": "Fur-Lined Coats",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "double move on tundra & snow",
+    "+15% tundra & snow attack"
+   ],
+   "h": "Winter clothing: armies without it froze in the Russian winter of 1812."
+  },
+  {
+   "r": [
+    "SILK"
+   ],
+   "b": [
+    "TAILOR"
+   ],
+   "n": "Silk Undershirts",
+   "units": [
+    "MELEE",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT"
+   ],
+   "fx": [
+    "+15% collateral protection",
+    "+5 heal in enemy territory"
+   ],
+   "h": "Mongol riders wore silk under armour: an arrow drove the silk into the wound and it could be drawn out cleanly."
+  },
+  {
+   "r": [
+    "FABRIC"
+   ],
+   "b": [
+    "TAILOR"
+   ],
+   "n": "Uniformed Regiments",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "GUN"
+   ],
+   "fx": [
+    "+10% XP gain",
+    "+10% revolt protection"
+   ],
+   "h": "Standard uniforms: men who look like an army drill and behave like one."
+  },
+  {
+   "r": [
+    "DYE"
+   ],
+   "b": [
+    "CLOTHING"
+   ],
+   "n": "Khaki Drab",
+   "units": [
+    "GUN",
+    "RECON"
+   ],
+   "fx": [
+    "+10% withdrawal",
+    "+10% defense on forest & jungle"
+   ],
+   "h": "Dull khaki replaced bright coats around 1900: hard to see, hard to hit."
+  },
+  {
+   "r": [
+    "PLASTIC"
+   ],
+   "b": [
+    "CLOTHING"
+   ],
+   "n": "Kevlar Vests",
+   "units": [
+    "GUN"
+   ],
+   "fx": [
+    "+20% collateral protection"
+   ],
+   "h": "Synthetic body armour that stops shell splinters."
+  },
+  {
+   "r": [
+    "WHEAT",
+    "CORN",
+    "RICE",
+    "POTATO"
+   ],
+   "b": [
+    "GRANARY"
+   ],
+   "n": "Field Bakeries",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+10 heal in neutral territory"
+   ],
+   "h": "Bread baked behind the lines: the Roman army and Frederick the Great both marched on it."
+  },
+  {
+   "r": [
+    "COW",
+    "PIG",
+    "SHEEP",
+    "DEER"
+   ],
+   "b": [
+    "SMOKEHOUSE"
+   ],
+   "n": "Dried-Meat Rations",
+   "units": [
+    "RECON",
+    "MOUNTED",
+    "MOUNTED_LIGHT"
+   ],
+   "fx": [
+    "+10 heal in enemy territory"
+   ],
+   "h": "Borts, jerky, pemmican: light, lasting meat that fed riders deep in enemy land."
+  },
+  {
+   "r": [
+    "SALT"
+   ],
+   "b": [
+    "GRANARY"
+   ],
+   "n": "Siege Stores",
+   "units": [
+    "ARCHER",
+    "MELEE",
+    "GUN",
+    "SIEGE"
+   ],
+   "fx": [
+    "+10% city defense",
+    "+5 heal in friendly territory"
+   ],
+   "h": "Salted stores in the granary let a garrison outlast a siege."
+  },
+  {
+   "r": [
+    "LEMON"
+   ],
+   "b": [
+    "GROCER"
+   ],
+   "n": "Lime Juice",
+   "units": [
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+10 heal in neutral territory",
+    "+10 heal in enemy territory"
+   ],
+   "h": "Citrus against scurvy (Royal Navy, 1795): crews stayed healthy on long voyages."
+  },
+  {
+   "r": [
+    "WINE"
+   ],
+   "b": [
+    "TAVERN"
+   ],
+   "n": "Posca",
+   "units": [
+    "MELEE",
+    "ARCHER"
+   ],
+   "fx": [
+    "+10 heal in enemy territory"
+   ],
+   "h": "Roman soldiers' sour wine and water: safe to drink anywhere and it cleaned wounds."
+  },
+  {
+   "r": [
+    "BOOK"
+   ],
+   "b": [
+    "TAVERN"
+   ],
+   "n": "Dutch Courage",
+   "units": [
+    "MELEE",
+    "GUN"
+   ],
+   "fx": [
+    "+10% city attack",
+    "+10% vs. gun"
+   ],
+   "h": "A tot of gin before the assault (the English name dates from the Thirty Years' War)."
+  },
+  {
+   "r": [
+    "COFFEE"
+   ],
+   "b": [
+    "TRADING_POST"
+   ],
+   "n": "Night Watch",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "GUN"
+   ],
+   "fx": [
+    "+1 sight",
+    "+10% city defense"
+   ],
+   "h": "Coffee kept sentries awake through the night watch."
+  },
+  {
+   "r": [
+    "INCENSE"
+   ],
+   "b": [
+    "*_TEMPLE"
+   ],
+   "n": "Frankincense Balm",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "+10 heal in friendly territory"
+   ],
+   "h": "Frankincense and myrrh were wound dressings long before they were gifts."
+  },
+  {
+   "r": [
+    "NAVAL"
+   ],
+   "b": [
+    "HARBOR"
+   ],
+   "n": "Naval Stores",
+   "units": [
+    "NAVAL",
+    "NAVAL_SAILING_SHIP"
+   ],
+   "fx": [
+    "+10% withdrawal",
+    "+10 heal in neutral territory"
+   ],
+   "h": "Tar, pitch, hemp and canvas: a ship that can repair its rigging at sea gets away."
+  },
+  {
+   "r": [
+    "COAL"
+   ],
+   "b": [
+    "HARBOR"
+   ],
+   "n": "Coaling Station",
+   "units": [
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+1 move"
+   ],
+   "h": "Steamships ranged only as far as their coal: a coaling station extends every voyage."
+  },
+  {
+   "r": [
+    "FISH",
+    "CRAB",
+    "CLAM"
+   ],
+   "b": [
+    "HARBOR"
+   ],
+   "n": "Fisherfolk Crews",
+   "units": [
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+10% XP gain"
+   ],
+   "h": "Navies manned their ships with fishermen: men who already knew the sea."
+  },
+  {
+   "r": [
+    "WHALE"
+   ],
+   "b": [
+    "HARBOR"
+   ],
+   "n": "Whalers",
+   "units": [
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+10% vs. naval",
+    "+1 sight"
+   ],
+   "h": "Whalers' lookouts and harpooners, used to hunting at sea."
+  },
+  {
+   "r": [
+    "GLASSWARE"
+   ],
+   "b": [
+    "LIGHTHOUSE"
+   ],
+   "n": "Spyglasses",
+   "units": [
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+1 sight"
+   ],
+   "h": "Ground lenses: the telescope gave navies the first sighting."
+  },
+  {
+   "r": [
+    "NUCLEAR_FUEL"
+   ],
+   "b": [
+    "INDUSTRIAL_SHIPYARD"
+   ],
+   "n": "Nuclear Propulsion",
+   "units": [
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+1 move"
+   ],
+   "h": "Reactors that never need refuelling (USS Nautilus, 1955)."
+  },
+  {
+   "r": [
+    "GOLD",
+    "SILVER"
+   ],
+   "b": [
+    "BANK"
+   ],
+   "n": "Paymaster's Chest",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "GUN",
+    "MOUNTED",
+    "MOUNTED_LIGHT"
+   ],
+   "fx": [
+    "+20% revolt protection",
+    "+15% pillage gold"
+   ],
+   "h": "Paid troops stay loyal; unpaid ones mutiny."
+  },
+  {
+   "r": [
+    "GEMS"
+   ],
+   "b": [
+    "JEWEL"
+   ],
+   "n": "Order of Merit",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "aura: inspires adjacent units (+5% morale)"
+   ],
+   "h": "Jewelled orders and decorations: an honoured veteran steadies the men around him."
+  },
+  {
+   "r": [
+    "FUEL"
+   ],
+   "b": [
+    "TANK_FACTORY"
+   ],
+   "n": "Fuel Convoys",
+   "units": [
+    "ARMOR"
+   ],
+   "fx": [
+    "+1 move"
+   ],
+   "h": "Tanks go as far as their fuel trucks: the 1940 breakthroughs ran on them."
+  },
+  {
+   "r": [
+    "CARS"
+   ],
+   "b": [
+    "RAILSTATION"
+   ],
+   "n": "Motor Transport",
+   "units": [
+    "GUN",
+    "SIEGE"
+   ],
+   "fx": [
+    "double move on grassland & plains"
+   ],
+   "h": "Lorried infantry and towed guns moving at road speed."
+  },
+  {
+   "r": [
+    "ELECTRIC_GEAR"
+   ],
+   "b": [
+    "MILITARY_ACADEMY"
+   ],
+   "n": "Field Radios",
+   "units": [
+    "GUN",
+    "ARMOR"
+   ],
+   "fx": [
+    "aura: combined-arms support to adjacent units (RI aid)"
+   ],
+   "h": "Radio sets that tie infantry, tanks and guns together."
+  },
+  {
+   "r": [
+    "PILLS"
+   ],
+   "b": [
+    "HOSPITAL"
+   ],
+   "n": "Antibiotics",
+   "units": [
+    "MELEE",
+    "RECON",
+    "ARCHER",
+    "MOUNTED",
+    "MOUNTED_LIGHT",
+    "SIEGE",
+    "GUN",
+    "ARMOR",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_DESTROYER",
+    "NAVAL_CRUISER",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "fx": [
+    "+10 heal everywhere"
+   ],
+   "h": "Penicillin (1940s): wounds that used to kill now heal."
+  },
+  {
+   "r": [
+    "ALUM"
+   ],
+   "b": [
+    "AIRPORT"
+   ],
+   "n": "Alloy Airframes",
+   "units": [
+    "AIR",
+    "HELICOPTER"
+   ],
+   "fx": [
+    "+10% evasion",
+    "+1 air range"
+   ],
+   "h": "Light aluminium alloys: faster, longer-ranged aircraft."
+  },
+  {
+   "r": [
+    "MISSILES"
+   ],
+   "b": [
+    "MILITARY_AIRPORT"
+   ],
+   "n": "Air-to-Air Missiles",
+   "units": [
+    "AIR",
+    "HELICOPTER"
+   ],
+   "fx": [
+    "+20% intercept"
+   ],
+   "h": "Guided missiles that reach beyond gun range."
+  },
+  {
+   "r": [
+    "MICROCHIPS"
+   ],
+   "b": [
+    "ROCKET_ASSEMBLY_PLANT"
+   ],
+   "n": "Precision Guidance",
+   "units": [
+    "SIEGE",
+    "AIR"
+   ],
+   "fx": [
+    "+15% city attack",
+    "+10% bombard"
+   ],
+   "h": "Guided munitions: one strike where ten used to be needed."
+  }
+ ]
+}

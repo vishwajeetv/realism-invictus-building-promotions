@@ -1,0 +1,1498 @@
+[
+ {
+  "key": "ARCHER_TRADITION",
+  "kind": "tradition",
+  "name": "Archery Culture",
+  "effectName": "Famous Archers",
+  "techs": [
+   "Archery"
+  ],
+  "obsolete": "Flintlock",
+  "extras": [],
+  "gateway": {
+   "type": "PROMOTION_ARCHER_TRADITION",
+   "name": "Sharpshooter",
+   "effects": [
+    "+1 first strike",
+    "+5% strength"
+   ],
+   "units": [
+    "ARCHER"
+   ],
+   "special": true,
+   "icon": "icons/trad_archer.png"
+  },
+  "line": [],
+  "pedia": "This nation has cultivated a particular style of archery. Even many peasants can efficiently wield a bow, and boys learn to handle this weapon long before they grow up. Thus, the archers of this nation are universally accepted to be among the best in the world."
+ },
+ {
+  "key": "MELEE_TRADITION",
+  "kind": "tradition",
+  "name": "Melee Tradition",
+  "effectName": "Fierce Warriors",
+  "techs": [],
+  "obsolete": "Mass Conscription",
+  "extras": [],
+  "gateway": {
+   "type": "PROMOTION_MELEE_TRADITION",
+   "name": "Fierce",
+   "effects": [
+    "+10% strength"
+   ],
+   "units": [
+    "MELEE"
+   ],
+   "special": true,
+   "icon": "icons/trad_melee.png"
+  },
+  "line": [],
+  "pedia": "The warriors of this nation have earned their fame as being especially brutal in melee. From their young age, citizens are trained to wield blades, and warriors' glory is the thing they take pride in most."
+ },
+ {
+  "key": "GUNPOWDER_TRADITION",
+  "kind": "tradition",
+  "name": "Military Drill",
+  "effectName": "Quality Recruits",
+  "techs": [
+   "Arquebus"
+  ],
+  "obsolete": "",
+  "extras": [
+   "conquest prob: 100"
+  ],
+  "gateway": {
+   "type": "PROMOTION_GUNPOWDER_TRADITION",
+   "name": "Strict Soldiering",
+   "effects": [
+    "+1 first-strike chance",
+    "+10% strength"
+   ],
+   "units": [
+    "GUN"
+   ],
+   "special": true,
+   "icon": "icons/trad_gunpowder.png"
+  },
+  "line": [],
+  "pedia": "They say that military drill is in the blood of this nation's soldiers. Their discipline is unmatched, and the obey orders with eagerness rarely observed elsewhere."
+ },
+ {
+  "key": "MOUNTED_TRADITION",
+  "kind": "tradition",
+  "name": "Nomadic Lifestyle",
+  "effectName": "Horsemanship Tradition",
+  "techs": [
+   "Horseback Riding"
+  ],
+  "obsolete": "Armoured Vehicles",
+  "extras": [
+   "conquest prob: 100"
+  ],
+  "gateway": {
+   "type": "PROMOTION_MOUNTED_TRADITION",
+   "name": "Born in Saddle",
+   "effects": [
+    "+5% withdrawal",
+    "+5% strength"
+   ],
+   "units": [
+    "MOUNTED",
+    "MOUNTED_LIGHT"
+   ],
+   "special": true,
+   "icon": "icons/trad_mounted.png"
+  },
+  "line": [],
+  "pedia": "Nomadic peoples live all their lives on horseback, and their people are often less comfortable on the ground than in saddle. Of course, this makes for excellent cavalrymen, as even men without special training can display remarkable riding skills."
+ },
+ {
+  "key": "SIEGE_TRADITION",
+  "kind": "tradition",
+  "name": "Poliorcetica Techniques",
+  "effectName": "Ingenious Engineers",
+  "techs": [
+   "Siege Craft"
+  ],
+  "obsolete": "",
+  "extras": [
+   "conquest prob: 100"
+  ],
+  "gateway": {
+   "type": "PROMOTION_SIEGE_TRADITION",
+   "name": "Engineering Tradition",
+   "effects": [
+    "+5% bombard",
+    "+5% strength"
+   ],
+   "units": [
+    "SIEGE"
+   ],
+   "special": true,
+   "icon": "icons/trad_siege.png"
+  },
+  "line": [],
+  "pedia": "This nation's engineers are universally known to devise clever ways of breaching enemies' defences with the most basic of equipment, as well as to create really fearsome contraptions unmatched elsewhere."
+ },
+ {
+  "key": "RECON_TRADITION",
+  "kind": "tradition",
+  "name": "Recon Tradition",
+  "effectName": "Skirmisher Warriors",
+  "techs": [],
+  "obsolete": "",
+  "extras": [],
+  "gateway": {
+   "type": "PROMOTION_RECON_TRADITION",
+   "name": "Skirmisher",
+   "effects": [
+    "+1 first-strike chance",
+    "+5% strength"
+   ],
+   "units": [
+    "RECON"
+   ],
+   "special": true,
+   "icon": "icons/tradition_recon.png"
+  },
+  "line": [],
+  "pedia": "The warriors of this nation have earned their fame as being especially efficient in harassing enemies, striking hard and fleeding when needed. From their young age, citizens are trained to run ahead the main front line, releasing a volley of darts, javelins and arrows and then retreating behind the main battle line before the main clash."
+ },
+ {
+  "key": "ARMORED_TRADITION",
+  "kind": "tradition",
+  "name": "Superior Tank Design",
+  "effectName": "Design Bureau",
+  "techs": [
+   "Assembly Line"
+  ],
+  "obsolete": "",
+  "extras": [
+   "conquest prob: 100"
+  ],
+  "gateway": {
+   "type": "PROMOTION_ARMORED_TRADITION",
+   "name": "Superior Design",
+   "effects": [
+    "+10% strength"
+   ],
+   "units": [
+    "ARMOR"
+   ],
+   "special": true,
+   "icon": "icons/trad_armored.png"
+  },
+  "line": [],
+  "pedia": "This nation's design bureaus know what it takes to design a quality tank. Their creations usually wield more protection and firepower than their counterparts elsewhere; their designs are often copied, but the results are generally inferior."
+ },
+ {
+  "key": "ARTOFWAR",
+  "kind": "doctrine",
+  "name": "Doctrine - Art of War",
+  "effectName": "",
+  "techs": [
+   "Philosophy"
+  ],
+  "obsolete": "Cavalry Tactics",
+  "extras": [
+   "inside city congestion threshold change: 1",
+   "outside city congestion threshold change: 1",
+   "global experience: 1"
+  ],
+  "gateway": null,
+  "line": [],
+  "pedia": "The Art of War is an ancient Chinese military treatise dating from the late Spring and Autumn period (roughly 5th century BC). The work, which is attributed to the ancient Chinese military strategist Sun Tzu (\"Master Sun\"), is composed of 13 chapters. Each one is devoted to a different set of skills or art related to warfare and how it applies to military strategy and tactics. For almost 1,500 years, it was the lead "
+ },
+ {
+  "key": "ARTILLERY",
+  "kind": "doctrine",
+  "name": "Doctrine - Artillery Schools",
+  "effectName": "Artillery School",
+  "techs": [
+   "Ballistics"
+  ],
+  "obsolete": "",
+  "extras": [],
+  "gateway": {
+   "type": "PROMOTION_ARTILLERY0",
+   "name": "Artillery Support",
+   "effects": [],
+   "units": [
+    "SIEGE"
+   ],
+   "special": true,
+   "icon": "icons/artillery0.png"
+  },
+  "line": [
+   {
+    "type": "PROMOTION_ARTILLERY_ENTRENCHED",
+    "name": "Entrenched Batteries",
+    "effects": [
+     "immune to first strikes",
+     "+5% strength",
+     "+75% collateral protection"
+    ],
+    "units": [
+     "SIEGE"
+    ],
+    "special": false,
+    "icon": "icons/artillerycounter.png"
+   },
+   {
+    "type": "PROMOTION_ARTILLERY_MOBILE",
+    "name": "Mobile Artillery",
+    "effects": [
+     "uses enemy roads",
+     "+5% strength"
+    ],
+    "units": [
+     "SIEGE"
+    ],
+    "special": false,
+    "icon": "icons/artilleryap.png"
+   },
+   {
+    "type": "PROMOTION_ARTILLERY_SUPP",
+    "name": "Suppression Fire",
+    "effects": [
+     "+3 first-strike chance",
+     "+5% strength"
+    ],
+    "units": [
+     "SIEGE"
+    ],
+    "special": false,
+    "icon": "icons/artillerysupp.png"
+   }
+  ],
+  "pedia": "The mission of the field artillery is to destroy, neutralize, or suppress the enemy by cannon, rocket and missile fire and to help integrate all fire support assets into combined arms operations. To accomplish the field artillery mission, Training Command must train field artillery Soldiers and Marines in tactics, techniques, and procedures for the employment of fire support systems in support of the manoeuvre comman"
+ },
+ {
+  "key": "BLITZKRIEG",
+  "kind": "doctrine",
+  "name": "Doctrine - Blitzkrieg",
+  "effectName": "Panzercorps",
+  "techs": [
+   "Mechanized Warfare"
+  ],
+  "obsolete": "Guided Missiles",
+  "extras": [],
+  "gateway": {
+   "type": "PROMOTION_BLITZKRIEG0",
+   "name": "Blitzkrieg",
+   "effects": [],
+   "units": [
+    "ARMOR"
+   ],
+   "special": true,
+   "icon": "icons/blitzkrieg0.png"
+  },
+  "line": [
+   {
+    "type": "PROMOTION_BLITZKRIEG1",
+    "name": "Blitzkrieg I",
+    "effects": [
+     "ignore collateral",
+     "blitz",
+     "+25% collateral",
+     "unit combat mods: GUN 10"
+    ],
+    "units": [
+     "ARMOR"
+    ],
+    "special": false,
+    "icon": "icons/blitzkrieg1.png"
+   },
+   {
+    "type": "PROMOTION_BLITZKRIEG2",
+    "name": "Blitzkrieg II",
+    "effects": [
+     "ignore collateral",
+     "move discount change: 1",
+     "+25% collateral",
+     "unit combat mods: GUN 15"
+    ],
+    "units": [
+     "ARMOR"
+    ],
+    "special": false,
+    "icon": "icons/blitzkrieg2.png"
+   },
+   {
+    "type": "PROMOTION_BLITZKRIEG3",
+    "name": "Blitzkrieg III",
+    "effects": [
+     "ignore collateral",
+     "+1 move",
+     "+50% collateral",
+     "unit combat mods: GUN 25"
+    ],
+    "units": [
+     "ARMOR"
+    ],
+    "special": false,
+    "icon": "icons/blitzkrieg3.png"
+   }
+  ],
+  "pedia": "Blitzkrieg is a popular name for an offensive operational-level military doctrine which involves an initial bombardment followed by the employment of mobile forces attacking with speed and surprise to prevent an enemy from implementing a coherent defense. The founding principles of these types of operations were developed in the 19th Century by various nations, and adapted in the years after World War I, largely by t"
+ },
+ {
+  "key": "CHIVALRY",
+  "kind": "doctrine",
+  "name": "Doctrine - Chivalry",
+  "effectName": "Chivalrous Nobility",
+  "techs": [
+   "Heraldry"
+  ],
+  "obsolete": "Cavalry Tactics",
+  "extras": [],
+  "gateway": {
+   "type": "PROMOTION_CHIVALRY0",
+   "name": "Code of Honor",
+   "effects": [],
+   "units": [
+    "MOUNTED"
+   ],
+   "special": true,
+   "icon": "icons/chivalry0.png"
+  },
+  "line": [
+   {
+    "type": "PROMOTION_CHIVALRY1",
+    "name": "Chivalry I",
+    "effects": [
+     "+15% withdrawal",
+     "+10 heal in enemy land"
+    ],
+    "units": [
+     "MOUNTED"
+    ],
+    "special": false,
+    "icon": "icons/chivalry1.png"
+   },
+   {
+    "type": "PROMOTION_CHIVALRY2",
+    "name": "Chivalry II",
+    "effects": [
+     "uses enemy roads",
+     "+15% withdrawal",
+     "+10 heal in enemy land"
+    ],
+    "units": [
+     "MOUNTED"
+    ],
+    "special": false,
+    "icon": "icons/chivalry2.png"
+   },
+   {
+    "type": "PROMOTION_CHIVALRY3",
+    "name": "Chivalry III",
+    "effects": [
+     "immune to first strikes",
+     "+20% withdrawal",
+     "+10 heal in enemy land"
+    ],
+    "units": [
+     "MOUNTED"
+    ],
+    "special": false,
+    "icon": "icons/chivalry3.png"
+   }
+  ],
+  "pedia": "Chivalry is a term related to the medieval institution of knighthood. It is usually associated with ideals of knightly virtues, honour and courtly love. The word comes from the French word chevalier which means knight. Between the 11th century and 15th centuries Medieval writers often used the word chivalry, but its definition was never consistent between authors, and its meaning would change on a regional basis, and"
+ },
+ {
+  "key": "COASTAL",
+  "kind": "doctrine",
+  "name": "Doctrine - Coastal Raiding",
+  "effectName": "Seaborne People",
+  "techs": [
+   "Sailing"
+  ],
+  "obsolete": "Optics",
+  "extras": [],
+  "gateway": {
+   "type": "PROMOTION_COASTAL0",
+   "name": "Coastal",
+   "effects": [],
+   "units": [
+    "NAVAL_SAILING_SHIP"
+   ],
+   "special": true,
+   "icon": "icons/coastal0.png"
+  },
+  "line": [
+   {
+    "type": "PROMOTION_COASTAL1",
+    "name": "Pirate I",
+    "effects": [
+     "+15% withdrawal",
+     "extra barbarian combat modifier: 10",
+     "terrain attacks: COAST 20",
+     "feature attacks: ISLAND 20, ISLAND_NORTH 20"
+    ],
+    "units": [
+     "NAVAL_SAILING_SHIP"
+    ],
+    "special": false,
+    "icon": "icons/coastal1.png"
+   },
+   {
+    "type": "PROMOTION_COASTAL2",
+    "name": "Pirate II",
+    "effects": [
+     "+1 sight",
+     "extra barbarian combat modifier: 15",
+     "terrain attacks: COAST 20",
+     "feature attacks: ISLAND 20, ISLAND_NORTH 20"
+    ],
+    "units": [
+     "NAVAL_SAILING_SHIP"
+    ],
+    "special": false,
+    "icon": "icons/coastal2.png"
+   },
+   {
+    "type": "PROMOTION_COASTAL3",
+    "name": "Pirate III",
+    "effects": [
+     "+1 move",
+     "terrain attacks: COAST 20",
+     "feature attacks: ISLAND 20, ISLAND_NORTH 20",
+     "feature double moves: REEF 1",
+     "feature damage immunities: REEF 1"
+    ],
+    "units": [
+     "NAVAL_SAILING_SHIP"
+    ],
+    "special": false,
+    "icon": "icons/coastal3.png"
+   }
+  ],
+  "pedia": "The earliest documented incidence of piracy are the exploits of the Sea Peoples who threatened the Aegean in the 13th century BCE. In Classical Antiquity, the Tyrrhenians and Thracians were known as pirates. The island of Lemnos long resisted Greek influence and remained a haven for Thracian pirates. The Latin term pirata, from which the English \"pirate\" is derived, derives ultimately from Greek peira \"attempt, exper"
+ },
+ {
+  "key": "ENGINEERCORPS",
+  "kind": "doctrine",
+  "name": "Doctrine - Engineer Corps",
+  "effectName": "Engineering School",
+  "techs": [
+   "Gunpowder"
+  ],
+  "obsolete": "Machine Guns",
+  "extras": [],
+  "gateway": {
+   "type": "PROMOTION_ENGINEERCORPS0",
+   "name": "Engineer Corps",
+   "effects": [],
+   "units": [
+    "SIEGE"
+   ],
+   "special": true,
+   "icon": "icons/engineercorps0.png"
+  },
+  "line": [
+   {
+    "type": "PROMOTION_ENGINEERCORPS1",
+    "name": "Siege Engineering I",
+    "effects": [
+     "+5% bombard",
+     "+50% XP gain"
+    ],
+    "units": [
+     "SIEGE"
+    ],
+    "special": false,
+    "icon": "icons/engineercorps1.png"
+   },
+   {
+    "type": "PROMOTION_ENGINEERCORPS2",
+    "name": "Siege Engineering II",
+    "effects": [
+     "+7% bombard",
+     "+50% XP gain"
+    ],
+    "units": [
+     "SIEGE"
+    ],
+    "special": false,
+    "icon": "icons/engineercorps2.png"
+   },
+   {
+    "type": "PROMOTION_ENGINEERCORPS3",
+    "name": "Siege Engineering III",
+    "effects": [
+     "+1 move",
+     "+8% bombard"
+    ],
+    "units": [
+     "SIEGE"
+    ],
+    "special": false,
+    "icon": "icons/engineercorps3.png"
+   }
+  ],
+  "pedia": "At the end of the 17th century, two influential military engineers, the French Marshal Vauban and the Dutch military engineer Menno van Coehoorn, developed modern fortification to its pinnacle, refining siege warfare without fundamentally altering it: ditches would be dug; walls would be protected by glacis; and bastions would enfilade an attacker. Both engineers developed their ideas independently, but came to simil"
+ },
+ {
+  "key": "GREEKFIRE",
+  "kind": "doctrine",
+  "name": "Doctrine - Fireships",
+  "effectName": "Fire Compound Production",
+  "techs": [
+   "Rudder"
+  ],
+  "obsolete": "Shipyards",
+  "extras": [],
+  "gateway": {
+   "type": "PROMOTION_GREEKFIRE0",
+   "name": "Greek Fire",
+   "effects": [],
+   "units": [
+    "NAVAL_SAILING_SHIP"
+   ],
+   "special": true,
+   "icon": "icons/greekfire0.png"
+  },
+  "line": [
+   {
+    "type": "PROMOTION_GREEKFIRE1",
+    "name": "Fire I",
+    "effects": [
+     "+1 first strike",
+     "+2 first-strike chance",
+     "unit combat mods: NAVAL_SAILING_SHIP 15"
+    ],
+    "units": [
+     "NAVAL_SAILING_SHIP"
+    ],
+    "special": false,
+    "icon": "icons/greekfire1.png"
+   },
+   {
+    "type": "PROMOTION_GREEKFIRE2",
+    "name": "Fire II",
+    "effects": [
+     "+2 first strike",
+     "unit combat mods: NAVAL_SAILING_SHIP 20"
+    ],
+    "units": [
+     "NAVAL_SAILING_SHIP"
+    ],
+    "special": false,
+    "icon": "icons/greekfire2.png"
+   },
+   {
+    "type": "PROMOTION_GREEKFIRE3",
+    "name": "Fire III",
+    "effects": [
+     "+20% bombard",
+     "+1 first strike",
+     "unit combat mods: NAVAL_SAILING_SHIP 25"
+    ],
+    "units": [
+     "NAVAL_SAILING_SHIP"
+    ],
+    "special": false,
+    "icon": "icons/greekfire3.png"
+   }
+  ],
+  "pedia": "Greek fire was a burning-liquid weapon used by the Byzantine Greeks, typically in naval battles to great effect as it could continue burning even on water. \"Byzantine fire\" was largely responsible for many Byzantine military victories, and partly the reason for the Byzantine Empire surviving as long as it did. The formula was a secret and remains a mystery to this day. As one contemporary victim of Greek fire advised"
+ },
+ {
+  "key": "GUERILLAWAR",
+  "kind": "doctrine",
+  "name": "Doctrine - Guerilla Tactics",
+  "effectName": "Guerilla Camp",
+  "techs": [
+   "Liquid-Fuelled Rocket"
+  ],
+  "obsolete": "",
+  "extras": [],
+  "gateway": {
+   "type": "PROMOTION_GUERILLAWAR0",
+   "name": "Guerilla Tactics",
+   "effects": [],
+   "units": [
+    "GUN",
+    "RECON"
+   ],
+   "special": true,
+   "icon": "icons/guerillawar0.png"
+  },
+  "line": [
+   {
+    "type": "PROMOTION_GUERILLAWAR1",
+    "name": "Partisan I",
+    "effects": [
+     "+1 sight",
+     "unit combat mods: ARMOR 25, HELICOPTER 13"
+    ],
+    "units": [
+     "GUN",
+     "RECON"
+    ],
+    "special": false,
+    "icon": "icons/guerillawar1.png"
+   },
+   {
+    "type": "PROMOTION_GUERILLAWAR2",
+    "name": "Partisan II",
+    "effects": [
+     "+1 move",
+     "unit combat mods: ARMOR 32, HELICOPTER 16"
+    ],
+    "units": [
+     "GUN",
+     "RECON"
+    ],
+    "special": false,
+    "icon": "icons/guerillawar2.png"
+   },
+   {
+    "type": "PROMOTION_GUERILLAWAR3",
+    "name": "Partisan III",
+    "effects": [
+     "move discount change: 1",
+     "unit combat mods: ARMOR 43, HELICOPTER 21"
+    ],
+    "units": [
+     "GUN",
+     "RECON"
+    ],
+    "special": false,
+    "icon": "icons/guerillawar3.png"
+   }
+  ],
+  "pedia": "Guerrilla warfare (also spelled guerilla) is a method of unconventional combat by which small groups of combatants attempt to use mobile and surprise tactics (ambushes, raids, etc) to defeat a foe, often a larger, less mobile, army. Typically the smaller guerrilla army will either use its defensive status to draw its opponent into terrain which is better suited to the former or take advantage of its greater mobility "
+ },
+ {
+  "key": "HOLYWAR",
+  "kind": "doctrine",
+  "name": "Doctrine - Holy War",
+  "effectName": "Fervent Population",
+  "techs": [
+   "Divine Right"
+  ],
+  "obsolete": "Enlightenment Philosophy",
+  "extras": [],
+  "gateway": {
+   "type": "PROMOTION_HOLYWAR0",
+   "name": "Religious",
+   "effects": [],
+   "units": [
+    "MELEE"
+   ],
+   "special": true,
+   "icon": "icons/holywar0.png"
+  },
+  "line": [
+   {
+    "type": "PROMOTION_HOLYWAR1",
+    "name": "Fervor I",
+    "effects": [
+     "+20% strength",
+     "+10% city attack",
+     "terrain defenses: GRASS -60, PLAINS -60, SNOW -60, TUNDRA -60, DESERT -60",
+     "feature defenses: FLOOD_PLAINS -60, JUNGLE -60, FOREST -60"
+    ],
+    "units": [
+     "MELEE"
+    ],
+    "special": false,
+    "icon": "icons/holywar1.png"
+   },
+   {
+    "type": "PROMOTION_HOLYWAR2",
+    "name": "Fervor II",
+    "effects": [
+     "+10 heal in enemy land",
+     "+10 heal in neutral land",
+     "+30% strength",
+     "terrain defenses: GRASS -60, PLAINS -60, SNOW -60, TUNDRA -60, DESERT -60",
+     "feature defenses: FLOOD_PLAINS -60, JUNGLE -60, FOREST -60"
+    ],
+    "units": [
+     "MELEE"
+    ],
+    "special": false,
+    "icon": "icons/holywar2.png"
+   },
+   {
+    "type": "PROMOTION_HOLYWAR3",
+    "name": "Fervor III",
+    "effects": [
+     "always heals",
+     "+40% strength",
+     "terrain defenses: GRASS -60, PLAINS -60, SNOW -60, TUNDRA -60, DESERT -60",
+     "feature defenses: FLOOD_PLAINS -60, JUNGLE -60, FOREST -60"
+    ],
+    "units": [
+     "MELEE"
+    ],
+    "special": false,
+    "icon": "icons/holywar3.png"
+   }
+  ],
+  "pedia": "A religious war is a war justified by religious differences. It can be the legitimate forces of one state that has an established religion against those of another state with either a quite different religion or a different sect within the same religion, or, at the level below a state, it can be a faction motivated by religion attempting to spread its faith by violence either within the state or elsewhere. The French"
+ },
+ {
+  "key": "IMPERIAL",
+  "kind": "doctrine",
+  "name": "Doctrine - Imperial Glory",
+  "effectName": "Army Prestige",
+  "techs": [
+   "Politics"
+  ],
+  "obsolete": "Divine Right",
+  "extras": [],
+  "gateway": {
+   "type": "PROMOTION_IMPERIAL0",
+   "name": "Imperial Glory",
+   "effects": [],
+   "units": [
+    "MELEE"
+   ],
+   "special": true,
+   "icon": "icons/imperial0.png"
+  },
+  "line": [
+   {
+    "type": "PROMOTION_IMPERIAL1",
+    "name": "Glorious I",
+    "effects": [
+     "+10 heal in friendly land",
+     "extra barbarian combat modifier: 10",
+     "domain mods: LAND 5"
+    ],
+    "units": [
+     "MELEE"
+    ],
+    "special": false,
+    "icon": "icons/imperial1.png"
+   },
+   {
+    "type": "PROMOTION_IMPERIAL2",
+    "name": "Glorious II",
+    "effects": [
+     "+10 heal in neutral land",
+     "extra barbarian combat modifier: 15",
+     "domain mods: LAND 10"
+    ],
+    "units": [
+     "MELEE"
+    ],
+    "special": false,
+    "icon": "icons/imperial2.png"
+   },
+   {
+    "type": "PROMOTION_IMPERIAL3",
+    "name": "Glorious III",
+    "effects": [
+     "+10 heal in enemy land",
+     "+50% XP gain",
+     "domain mods: LAND 10"
+    ],
+    "units": [
+     "MELEE"
+    ],
+    "special": false,
+    "icon": "icons/imperial3.png"
+   }
+  ],
+  "pedia": "Empires, such as Roman, would often create a cult of military service. Only men who served in military could attain important government positions and pursue a political career. Joining military was also a way of attaining full citizenship for non-citizens. This would create a powerful influx of volunteers into military, helping to improve average recruit quality and replenish military losses quickly."
+ },
+ {
+  "key": "MANOUEVER",
+  "kind": "doctrine",
+  "name": "Doctrine - Manoeuvre Warfare",
+  "effectName": "Clausewitzian Schooling",
+  "techs": [
+   "Military Science"
+  ],
+  "obsolete": "Machine Guns",
+  "extras": [],
+  "gateway": {
+   "type": "PROMOTION_MANOUEVER0",
+   "name": "Manoeuvre Training",
+   "effects": [],
+   "units": [
+    "GUN"
+   ],
+   "special": true,
+   "icon": "icons/manouever0.png"
+  },
+  "line": [
+   {
+    "type": "PROMOTION_MANOUEVER1",
+    "name": "Manoeuvre I",
+    "effects": [
+     "+1 first strike",
+     "+10% strength",
+     "unit combat mods: SIEGE 15"
+    ],
+    "units": [
+     "GUN"
+    ],
+    "special": false,
+    "icon": "icons/manouever1.png"
+   },
+   {
+    "type": "PROMOTION_MANOUEVER2",
+    "name": "Manoeuvre II",
+    "effects": [
+     "+1 move",
+     "+15% strength",
+     "unit combat mods: SIEGE 25"
+    ],
+    "units": [
+     "GUN"
+    ],
+    "special": false,
+    "icon": "icons/manouever2.png"
+   },
+   {
+    "type": "PROMOTION_MANOUEVER3",
+    "name": "Manoeuvre III",
+    "effects": [
+     "move discount change: 1",
+     "+25% strength",
+     "unit combat mods: SIEGE 30"
+    ],
+    "units": [
+     "GUN"
+    ],
+    "special": false,
+    "icon": "icons/manouever3.png"
+   }
+  ],
+  "pedia": "Military orthodoxy believes that with some exceptions, most battles between established armies have historically been fought based on an attrition warfare strategy. Closer examination, however, reveals that the view is not universally held, and many military doctrines and cultures are based on replete historical examples of maneuver warfare. The attritionalists' view of warfare involves moving masses of men and mater"
+ },
+ {
+  "key": "MASSPRODUCTION",
+  "kind": "doctrine",
+  "name": "Doctrine - Mass Production",
+  "effectName": "Industrial Know-Hows",
+  "techs": [
+   "Assembly Line"
+  ],
+  "obsolete": "",
+  "extras": [
+   "military production modifier: 10"
+  ],
+  "gateway": {
+   "type": "PROMOTION_MASSPRODUCTION",
+   "name": "Mass Produced",
+   "effects": [
+    "+10 heal in friendly land",
+    "+50% upgrade discount"
+   ],
+   "units": [
+    "ARMOR",
+    "SIEGE",
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_CRUISER",
+    "NAVAL_DESTROYER",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "special": true,
+   "icon": "icons/massproduction.png"
+  },
+  "line": [],
+  "pedia": "Military production during World War II includes the arms, ammunitions, personnel and financing which were mobilized for the war. Military production, in this article, means everything produced by the belligerents from the occupation of Austria in early 1938 to the surrender and occupation of Japan in late 1945. The mobilization of funds, people, natural resources and matériel for the production and supply of militar"
+ },
+ {
+  "key": "NAPALM",
+  "kind": "doctrine",
+  "name": "Doctrine - Napalm Strikes",
+  "effectName": "Napalm Production",
+  "techs": [
+   "Plastics"
+  ],
+  "obsolete": "",
+  "extras": [],
+  "gateway": {
+   "type": "PROMOTION_NAPALM",
+   "name": "Napalm",
+   "effects": [
+    "feature attacks: JUNGLE 50, FOREST 50",
+    "unit combat mods: GUN 100, ARMOR 20"
+   ],
+   "units": [
+    "HELICOPTER"
+   ],
+   "special": true,
+   "icon": "icons/napalm.png"
+  },
+  "line": [],
+  "pedia": "Philip Jones Griffiths describes its use in Vietnam: \"NAPALM. The most effective \"anti-personnel\" weapon, it is euphemistically described as \"unfamiliar cooking fluid\" by those apologists for American military methods. They automatically attribute all napalm cases to domestic accidents caused by the people using gasoline instead of kerosene in their cooking stoves. Kerosene is far too expensive for the peasants, who "
+ },
+ {
+  "key": "PATRIOTIC",
+  "kind": "doctrine",
+  "name": "Doctrine - Patriotic War",
+  "effectName": "Motherland",
+  "techs": [
+   "Nationalism"
+  ],
+  "obsolete": "Propaganda",
+  "extras": [],
+  "gateway": {
+   "type": "PROMOTION_PATRIOTIC0",
+   "name": "Patriotism",
+   "effects": [],
+   "units": [
+    "GUN",
+    "MOUNTED",
+    "MOUNTED_LIGHT"
+   ],
+   "special": true,
+   "icon": "icons/patriotic0.png"
+  },
+  "line": [
+   {
+    "type": "PROMOTION_PATRIOTIC1",
+    "name": "Motherland I",
+    "effects": [
+     "+10 heal in friendly land",
+     "+10% city defense",
+     "unit combat mods: GUN 10, MOUNTED 10, MOUNTED_LIGHT 10"
+    ],
+    "units": [
+     "GUN",
+     "MOUNTED",
+     "MOUNTED_LIGHT"
+    ],
+    "special": false,
+    "icon": "icons/patriotic1.png"
+   },
+   {
+    "type": "PROMOTION_PATRIOTIC2",
+    "name": "Motherland II",
+    "effects": [
+     "double move on hills",
+     "+15 heal in friendly land",
+     "+15% city defense",
+     "unit combat mods: GUN 15, MOUNTED 15, MOUNTED_LIGHT 15",
+     "feature double moves: JUNGLE 1, FOREST 1"
+    ],
+    "units": [
+     "GUN",
+     "MOUNTED",
+     "MOUNTED_LIGHT"
+    ],
+    "special": false,
+    "icon": "icons/patriotic2.png"
+   },
+   {
+    "type": "PROMOTION_PATRIOTIC3",
+    "name": "Motherland III",
+    "effects": [
+     "+25 heal in friendly land",
+     "+25% city defense",
+     "unit combat mods: GUN 25, MOUNTED 25, MOUNTED_LIGHT 25",
+     "terrain double moves: DESERT 1, SNOW 1"
+    ],
+    "units": [
+     "GUN",
+     "MOUNTED",
+     "MOUNTED_LIGHT"
+    ],
+    "special": false,
+    "icon": "icons/patriotic3.png"
+   }
+  ],
+  "pedia": "French nationalism emerged from its numerous wars with England, which involved the reconquest of the territories that made up France. The wars produced a great icon of French nationalism, Joan of Arc. The Catholic religion also played a major role after the Protestant Reformation. French nationalism became a powerful movement after the French Revolution in 1789. Napoleon Bonaparte promoted French nationalism based up"
+ },
+ {
+  "key": "PROJECTION",
+  "kind": "doctrine",
+  "name": "Doctrine - Power Projection",
+  "effectName": "Global Infrastructure",
+  "techs": [
+   "Globalization"
+  ],
+  "obsolete": "",
+  "extras": [],
+  "gateway": {
+   "type": "PROMOTION_PROJECTION0",
+   "name": "Military Power Projection",
+   "effects": [],
+   "units": [
+    "NAVAL",
+    "NAVAL_SAILING_SHIP",
+    "NAVAL_CRUISER",
+    "NAVAL_DESTROYER",
+    "NAVAL_TORPEDO_BOAT",
+    "NAVAL_CAPITAL_SHIP",
+    "NAVAL_SUBMARINE",
+    "NAVAL_CARRIER"
+   ],
+   "special": true,
+   "icon": "icons/projection0.png"
+  },
+  "line": [
+   {
+    "type": "PROMOTION_PROJECTION1",
+    "name": "Global Operations I",
+    "effects": [
+     "+1 sight",
+     "+1 move",
+     "+5% bombard"
+    ],
+    "units": [
+     "NAVAL",
+     "NAVAL_SAILING_SHIP",
+     "NAVAL_CRUISER",
+     "NAVAL_DESTROYER",
+     "NAVAL_TORPEDO_BOAT",
+     "NAVAL_CAPITAL_SHIP",
+     "NAVAL_SUBMARINE",
+     "NAVAL_CARRIER"
+    ],
+    "special": false,
+    "icon": "icons/projection1.png"
+   },
+   {
+    "type": "PROMOTION_PROJECTION2",
+    "name": "Global Operations II",
+    "effects": [
+     "immune to first strikes",
+     "+1 sight",
+     "+7% bombard"
+    ],
+    "units": [
+     "NAVAL",
+     "NAVAL_SAILING_SHIP",
+     "NAVAL_CRUISER",
+     "NAVAL_DESTROYER",
+     "NAVAL_TORPEDO_BOAT",
+     "NAVAL_CAPITAL_SHIP",
+     "NAVAL_SUBMARINE",
+     "NAVAL_CARRIER"
+    ],
+    "special": false,
+    "icon": "icons/projection2.png"
+   },
+   {
+    "type": "PROMOTION_PROJECTION3",
+    "name": "Global Operations III",
+    "effects": [
+     "+1 sight",
+     "+8% bombard",
+     "+2 first strike"
+    ],
+    "units": [
+     "NAVAL",
+     "NAVAL_SAILING_SHIP",
+     "NAVAL_CRUISER",
+     "NAVAL_DESTROYER",
+     "NAVAL_TORPEDO_BOAT",
+     "NAVAL_CAPITAL_SHIP",
+     "NAVAL_SUBMARINE",
+     "NAVAL_CARRIER"
+    ],
+    "special": false,
+    "icon": "icons/projection3.png"
+   }
+  ],
+  "pedia": "Power projection (or force projection) is a term used in military and political science to refer to the capacity of a state to implement policy by means of force, or the threat thereof, in an area distant from its own territory. The United States Department of Defense further defines power projection as \"The ability of a nation to apply all or some of its elements of national power - political, economic, informationa"
+ },
+ {
+  "key": "FLAMING",
+  "kind": "doctrine",
+  "name": "Doctrine - Rite of Passage",
+  "effectName": "Rite of Passage",
+  "techs": [
+   "Archery"
+  ],
+  "obsolete": "Fortification",
+  "extras": [],
+  "gateway": {
+   "type": "PROMOTION_FLAMING0",
+   "name": "Rite of Passage",
+   "effects": [],
+   "units": [
+    "ARCHER",
+    "RECON"
+   ],
+   "special": true,
+   "icon": "icons/passage0.png"
+  },
+  "line": [
+   {
+    "type": "PROMOTION_FLAMING1",
+    "name": "Ways of the Land I",
+    "effects": [
+     "hills attack: 10",
+     "hills defense: 10",
+     "extra barbarian combat modifier: 10",
+     "feature attacks: FOREST 10, JUNGLE 10, SAVANNA 10, SWAMP 10",
+     "feature defenses: FOREST 10, JUNGLE 10, SAVANNA 10, SWAMP 10"
+    ],
+    "units": [
+     "ARCHER",
+     "RECON"
+    ],
+    "special": false,
+    "icon": "icons/passage1.png"
+   },
+   {
+    "type": "PROMOTION_FLAMING2",
+    "name": "Ways of the Land II",
+    "effects": [
+     "hills attack: 15",
+     "hills defense: 15",
+     "extra barbarian max x p value: 25",
+     "extra barbarian combat modifier: 15",
+     "feature attacks: FOREST 15, JUNGLE 15, SAVANNA 15, SWAMP 15",
+     "feature defenses: FOREST 15, JUNGLE 15, SAVANNA 15, SWAMP 15"
+    ],
+    "units": [
+     "ARCHER",
+     "RECON"
+    ],
+    "special": false,
+    "icon": "icons/passage2.png"
+   },
+   {
+    "type": "PROMOTION_FLAMING3",
+    "name": "Ways of the Land III",
+    "effects": [
+     "+10 heal in enemy land",
+     "+10 heal in neutral land",
+     "+10 heal in friendly land",
+     "hills attack: 25",
+     "hills defense: 25",
+     "extra barbarian combat modifier: 25",
+     "feature attacks: FOREST 25, JUNGLE 25, SAVANNA 25, SWAMP 25",
+     "feature defenses: FOREST 25, JUNGLE 25, SAVANNA 25, SWAMP 25"
+    ],
+    "units": [
+     "ARCHER",
+     "RECON"
+    ],
+    "special": false,
+    "icon": "icons/passage3.png"
+   }
+  ],
+  "pedia": "A rite of passage is a ritual event that marks a person's transition from one status to another. Milestones include transitions from puberty, year 7 to high school, coming of age, marriage and death. Initiation ceremonies such as baptism, akika, confirmation and Bar or Bat Mitzvah are considered important rites of passage for people of their respective religions. Rites of passage show anthropologists what social hier"
+ },
+ {
+  "key": "SPECOPS",
+  "kind": "doctrine",
+  "name": "Doctrine - Spec Ops",
+  "effectName": "Spec Ops Training",
+  "techs": [
+   "Special Operations"
+  ],
+  "obsolete": "",
+  "extras": [],
+  "gateway": {
+   "type": "PROMOTION_SPECOPS",
+   "name": "Spec Ops",
+   "effects": [
+    "no river penalty",
+    "+5 heal in enemy land",
+    "+5 heal in neutral land",
+    "+5 heal in friendly land",
+    "+5% city attack",
+    "+5% city defense",
+    "hills attack: 5",
+    "hills defense: 5",
+    "domain mods: LAND 15"
+   ],
+   "units": [
+    "GUN",
+    "RECON"
+   ],
+   "special": true,
+   "icon": "icons/specops0.png"
+  },
+  "line": [],
+  "pedia": "Throughout the later half of the 20th century and into the 21st century, special forces have come to higher prominence, as governments have found objectives can sometimes be better achieved by a small team of anonymous specialists than a larger and much more politically controversial conventional deployment. In both Kosovo and Afghanistan, Special Forces were used to co-ordinate activities between local guerrilla fig"
+ },
+ {
+  "key": "SEAMANSHIP",
+  "kind": "doctrine",
+  "name": "Doctrine - Superior Seamanship",
+  "effectName": "Sea Wolves",
+  "techs": [
+   "Sextant"
+  ],
+  "obsolete": "Steel Hull",
+  "extras": [],
+  "gateway": {
+   "type": "PROMOTION_SEAMANSHIP0",
+   "name": "Shipwrights",
+   "effects": [],
+   "units": [
+    "NAVAL_SAILING_SHIP"
+   ],
+   "special": true,
+   "icon": "icons/seamanship0.png"
+  },
+  "line": [
+   {
+    "type": "PROMOTION_SEAMANSHIP1",
+    "name": "Seamanship I",
+    "effects": [
+     "+1 sight",
+     "+10% withdrawal",
+     "terrain attacks: OCEAN 10, COAST 25",
+     "terrain defenses: OCEAN 10, COAST 25"
+    ],
+    "units": [
+     "NAVAL_SAILING_SHIP"
+    ],
+    "special": false,
+    "icon": "icons/seamanship1.png"
+   },
+   {
+    "type": "PROMOTION_SEAMANSHIP2",
+    "name": "Seamanship II",
+    "effects": [
+     "+10% withdrawal",
+     "terrain attacks: OCEAN 15, COAST 25",
+     "terrain defenses: OCEAN 15, COAST 25",
+     "feature damage immunities: REEF 1"
+    ],
+    "units": [
+     "NAVAL_SAILING_SHIP"
+    ],
+    "special": false,
+    "icon": "icons/seamanship2.png"
+   },
+   {
+    "type": "PROMOTION_SEAMANSHIP3",
+    "name": "Seamanship III",
+    "effects": [
+     "+10% withdrawal",
+     "terrain attacks: OCEAN 25",
+     "terrain defenses: OCEAN 25",
+     "terrain double moves: OCEAN 1"
+    ],
+    "units": [
+     "NAVAL_SAILING_SHIP"
+    ],
+    "special": false,
+    "icon": "icons/seamanship3.png"
+   }
+  ],
+  "pedia": "The development of large capacity, sail powered ships carrying cannon led to a rapid expansion of European navies, especially the Spanish and Portuguese navies which dominated in the Sixteenth and early Seventeenth Centuries, and ultimately helped propel the age of exploration and colonialism. The repulsion of the Spanish Armada (1588) by the Anglo-Dutch fleets revolutionised naval warfare by the success of a guns on"
+ },
+ {
+  "key": "MARKSMAN",
+  "kind": "doctrine",
+  "name": "Doctrine - Trained Archers",
+  "effectName": "Archer Guild",
+  "techs": [
+   "Archery Training"
+  ],
+  "obsolete": "Flintlock",
+  "extras": [],
+  "gateway": {
+   "type": "PROMOTION_MARKSMAN0",
+   "name": "Archer Training",
+   "effects": [],
+   "units": [
+    "ARCHER",
+    "MOUNTED_LIGHT"
+   ],
+   "special": true,
+   "icon": "icons/marksman0.png"
+  },
+  "line": [
+   {
+    "type": "PROMOTION_MARKSMAN1",
+    "name": "Marksmanship I",
+    "effects": [
+     "+2 first-strike chance",
+     "unit combat mods: MOUNTED 15"
+    ],
+    "units": [
+     "ARCHER",
+     "MOUNTED_LIGHT"
+    ],
+    "special": false,
+    "icon": "icons/marksman1.png"
+   },
+   {
+    "type": "PROMOTION_MARKSMAN2",
+    "name": "Marksmanship II",
+    "effects": [
+     "+2 first strike",
+     "+5% strength",
+     "unit combat mods: MOUNTED 20"
+    ],
+    "units": [
+     "ARCHER",
+     "MOUNTED_LIGHT"
+    ],
+    "special": false,
+    "icon": "icons/marksman2.png"
+   },
+   {
+    "type": "PROMOTION_MARKSMAN3",
+    "name": "Marksmanship III",
+    "effects": [
+     "+10% strength",
+     "+25% collateral protection",
+     "unit combat mods: MOUNTED 25"
+    ],
+    "units": [
+     "ARCHER",
+     "MOUNTED_LIGHT"
+    ],
+    "special": false,
+    "icon": "icons/marksman3.png"
+   }
+  ],
+  "pedia": "The longbow decided a number of medieval battles fought by the English, the most significant of which were the Battle of Crecy (1346) and the Battle of Agincourt (1415), during the Hundred Years' War and followed earlier successes, notably at the Battle of Halidon Hill (1333) during the Scottish wars. The longbow corps saw particularly heavy casualties at the Battle of Patay and this loss contributed to England's eve"
+ },
+ {
+  "key": "TRENCH",
+  "kind": "doctrine",
+  "name": "Doctrine - Trench War",
+  "effectName": "Fortified Region",
+  "techs": [
+   "Machine Guns"
+  ],
+  "obsolete": "Troop Mobility",
+  "extras": [
+   "all city defense: 10"
+  ],
+  "gateway": {
+   "type": "PROMOTION_TRENCH0",
+   "name": "Trench Warfare",
+   "effects": [],
+   "units": [
+    "GUN"
+   ],
+   "special": true,
+   "icon": "icons/trench0.png"
+  },
+  "line": [
+   {
+    "type": "PROMOTION_TRENCH1",
+    "name": "Entrenchment I",
+    "effects": [
+     "+10 heal in friendly land",
+     "+25% collateral protection",
+     "terrain defenses: GRASS 20, PLAINS 20, SNOW 20, TUNDRA 20, DESERT 20",
+     "feature defenses: FLOOD_PLAINS 20, JUNGLE 20, FOREST 20, SWAMP 20"
+    ],
+    "units": [
+     "GUN"
+    ],
+    "special": false,
+    "icon": "icons/trench1.png"
+   },
+   {
+    "type": "PROMOTION_TRENCH2",
+    "name": "Entrenchment II",
+    "effects": [
+     "immune to first strikes",
+     "+10 heal in neutral land",
+     "+25% collateral protection",
+     "terrain defenses: GRASS 30, PLAINS 30, SNOW 30, TUNDRA 30, DESERT 30",
+     "feature defenses: FLOOD_PLAINS 30, JUNGLE 30, FOREST 30, SWAMP 30"
+    ],
+    "units": [
+     "GUN"
+    ],
+    "special": false,
+    "icon": "icons/trench2.png"
+   },
+   {
+    "type": "PROMOTION_TRENCH3",
+    "name": "Entrenchment III",
+    "effects": [
+     "+10 heal in enemy land",
+     "+25% collateral protection",
+     "terrain defenses: GRASS 50, PLAINS 50, SNOW 50, TUNDRA 50, DESERT 50",
+     "feature defenses: FLOOD_PLAINS 50, JUNGLE 50, FOREST 50, SWAMP 50"
+    ],
+    "units": [
+     "GUN"
+    ],
+    "special": false,
+    "icon": "icons/trench3.png"
+   }
+  ],
+  "pedia": "Trench warfare is a form of war in which both opposing armies have static lines of defense. Trench warfare arose when there was a revolution in firepower without similar advances in mobility and communications. Periods of trench warfare occurred during the American Civil War (1861-65) and the Russo-Japanese War of 1904-05, and reached peak brutality and bloodshed on the Western Front in the First World War. (from Wik"
+ },
+ {
+  "key": "ATTRITION",
+  "kind": "doctrine",
+  "name": "Doctrine - War of Attrition",
+  "effectName": "Skilled Raiders",
+  "techs": [
+   "Stirrup"
+  ],
+  "obsolete": "Plate Armor",
+  "extras": [],
+  "gateway": {
+   "type": "PROMOTION_ATTRITION0",
+   "name": "Attrition Tactics",
+   "effects": [],
+   "units": [
+    "MOUNTED",
+    "MOUNTED_LIGHT"
+   ],
+   "special": true,
+   "icon": "icons/attrition0.png"
+  },
+  "line": [
+   {
+    "type": "PROMOTION_ATTRITION1",
+    "name": "Raider I",
+    "effects": [
+     "+5% withdrawal",
+     "+1 first-strike chance",
+     "unit combat mods: MELEE 10"
+    ],
+    "units": [
+     "MOUNTED",
+     "MOUNTED_LIGHT"
+    ],
+    "special": false,
+    "icon": "icons/attrition1.png"
+   },
+   {
+    "type": "PROMOTION_ATTRITION2",
+    "name": "Raider II",
+    "effects": [
+     "+10% withdrawal",
+     "+1 first strike",
+     "unit combat mods: MELEE 15"
+    ],
+    "units": [
+     "MOUNTED",
+     "MOUNTED_LIGHT"
+    ],
+    "special": false,
+    "icon": "icons/attrition2.png"
+   },
+   {
+    "type": "PROMOTION_ATTRITION3",
+    "name": "Raider III",
+    "effects": [
+     "blitz",
+     "+15% withdrawal",
+     "unit combat mods: MELEE 25"
+    ],
+    "units": [
+     "MOUNTED",
+     "MOUNTED_LIGHT"
+    ],
+    "special": false,
+    "icon": "icons/attrition3.png"
+   }
+  ],
+  "pedia": "The Parthian army, under the leadership of General Surena, was outnumbered, but used 1,000 heavily armed and armoured horsemen, called \"cataphracts\", in conjunction with 9,000 horse archers to defeat the Roman heavy infantry. The horse archers shot repeated volleys of arrows into the densely packed formation of the Roman legionaries. To sustain their barrage, the Parthians employed camels to carry additional arrow lo"
+ }
+]

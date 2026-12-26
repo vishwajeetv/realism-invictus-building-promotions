@@ -1,0 +1,18 @@
+# This folder is both the git repo and the playable mod. Everything the build copies from
+# Realism Invictus or generates is ignored; only our own sources are tracked.
+/*
+!/.gitignore
+!/README.md
+!/index.html
+!/.nojekyll
+!/RI_REVISION.txt
+!/src/
+!/tools/
+!/docs/
+
+# RI's own icons converted for the plan page are RI's art: keep them local only.
+/docs/plan/icons/
+
+# Python caches
+__pycache__/
+*.pyc
