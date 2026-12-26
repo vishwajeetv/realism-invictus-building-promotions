@@ -15,6 +15,8 @@ No changes to RI's game code (DLL). Almost everything is data files; civilian an
 Python event hooks (unit built, worker build step, missionary spread attempt, city founded), with nothing that runs
 every turn.
 
+Inspired by the building promotions in **Caveman2Cosmos**, with its own promotions, chains and icons.
+
 ## How it works
 
 - **Stage chains.** Each building in a family (e.g. Bronze Smith → Forge → Blast Furnace) seeds its own stage of a chain.
@@ -85,4 +87,4 @@ Built with [Claude Code](https://claude.com/claude-code), based on ideas from Vi
 
 [Realism Invictus](https://www.moddb.com/mods/realism-invictus) is the work of its own team; this submod needs it and
 builds on it. The download includes patched copies of a few Realism Invictus data files, which remain their work.
-The idea of buildings granting promotions was inspired by Caveman2Cosmos.
+The idea of buildings granting promotions comes from Caveman2Cosmos, another Beyond the Sword mod.
