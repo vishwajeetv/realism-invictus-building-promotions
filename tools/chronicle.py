@@ -129,24 +129,12 @@ def page(title, desc, body, css="", script=""):
 
 # ---------------------------------------------------------------------------------------------------- main page
 CSS = """
-.hero { padding-top: var(--s3); padding-bottom: var(--s5); overflow: clip; }
+.hero { padding-top: var(--s3); padding-bottom: var(--s4); }
 .notice { font-size: var(--t-small); color: var(--ink-2); max-width: 1240px; }
-.hero h1 { max-width: 15ch; margin-top: clamp(28px, 5vw, 64px); }
-.hero .lede { margin-top: var(--s2); max-width: 46ch; }
+.hero h1 { margin-top: clamp(20px, 2.5vw, 36px); }
+.hero .lede { margin-top: var(--s2); max-width: 68ch; }
 .hero .row { margin-top: var(--s3); }
-.ages { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(6px, 2vw, 30px); align-items: end; margin-top: clamp(20px, 3vw, 40px); }
-.ages li { position: relative; }
-.ages .tile { --size: 100%; --bevel: clamp(3px, .6vw, 8px); }
-.ages li:not(:last-child)::after { content: ""; position: absolute; left: 97%; width: calc(6% + clamp(6px, 2vw, 30px)); top: 34%; height: 9px; z-index: 1;
-  background: repeating-linear-gradient(90deg, var(--iron) 0 2px, var(--steel-2) 2px 11px, var(--iron) 11px 13px); border-radius: 5px; }
-.ages b { display: block; font: 600 clamp(.82rem, 1.9vw, 1.5rem)/1.1 var(--display); margin-top: 12px; }
-.ages span.w { font-size: clamp(.8rem, 1.2vw, 1rem); color: var(--ink-2); line-height: 1.25; display: block; }
-@media (min-width: 900px) {
-  .hero h1 { margin-top: 40px; font-size: clamp(2.6rem, 5vw, 4.6rem); max-width: 9ch; } .hero .lede { max-width: min(46ch, 35vw); }
-  .ages { margin-top: -150px; } .ages li:nth-child(1) { margin-bottom: 0; } .ages li:nth-child(2) { margin-bottom: 44px; } .ages li:nth-child(3) { margin-bottom: 104px; }
-  .ages li:nth-child(4) { margin-bottom: 176px; } .ages li:nth-child(5) { margin-bottom: 256px; }
-  .ages li:not(:last-child)::after { rotate: -17deg; top: 20%; }
-}
+.painting { width: 100%; height: auto; min-height: 300px; object-fit: cover; }
 .ideas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: var(--s4) var(--s5); margin-top: var(--s4); }
 .ideas h3 { font-size: 1.6rem; margin-bottom: var(--s1); }
 .drill { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--s4) var(--s5); align-items: start; margin-top: var(--s4); }
@@ -180,12 +168,6 @@ function draw(){
 document.querySelectorAll('.pick button').forEach((b,i)=>b.onclick=()=>{from=at=starts[i];draw()});
 $('#up').onclick=()=>{at++;draw()}; draw();
 }"""
-
-
-def ages():
-    fam = D["families"][0]
-    short = {"Stockade": "Palisade", "Rampart": "Walls", "Castellan": "Castle", "Bastion": "Fortification", "Bunker": "Bunker"}
-    return "".join(f'<li>{tile(s["name"])}<b>{e(short[s["name"]])}</b><span class="w">{e(text.FAMILIES["BASTION"][2][s["name"]][0])}</span></li>' for s in fam["stages"])
 
 
 def ideas():
@@ -234,9 +216,9 @@ def main():
 <p class="notice">Unofficial fan submod for Realism Invictus (Civilization IV: Beyond the Sword). Not made, endorsed or supported by the Realism Invictus team.</p>
 <div><h1>Cities make their soldiers</h1>
 <p class="lede">RI Building Promotions gives every barracks, forge, harbour and temple a hand in training your army. This is the thinking behind it, and the history behind every chain.</p>
-<div class="row"><a class="btn go" href="{GITHUB}/releases/latest">Download the submod</a><a class="btn" href="../plan/">See every promotion</a></div></div>
-<ol class="ages" aria-label="The Fortification chain, from palisade to bunker">{ages()}</ol>
+<div class="row"><a class="btn go" href="{GITHUB}/releases/latest">Download the submod</a></div></div>
 </header>
+<img class="painting" src="cover-art.jpg" width="2000" height="1125" alt="A painted city running from an ancient palisade to a modern airbase. Soldiers of every age rise from the buildings that equipped them, among wonders such as the Great Wall, the Colosseum, Notre-Dame and the Taj Mahal.">
 <main>
 <section class="band steel" id="philosophy"><h2>What the submod believes</h2><div class="ideas">{ideas()}</div></section>
 <section class="band deep" id="how"><h2>Train a soldier</h2>
@@ -253,7 +235,7 @@ def main():
 </main>
 <footer class="band deep"><p>Built with <a href="https://claude.com/claude-code">Claude Code</a>, based on ideas from Vishwajeet (<a href="https://github.com/vishwajeetv">@vishwajeetv</a>). Inspired by the building promotions in Caveman2Cosmos.</p>
 <p>Realism Invictus belongs to its own team. You need <a href="https://www.moddb.com/mods/realism-invictus">Realism Invictus</a> to play this submod. Please report problems with the submod <a href="{GITHUB}/issues">on GitHub</a>, not to them.</p>
-<p class="quiet">The gold emblems and the cover were painted with an AI image model. <a href="../plan/">Full list of promotions</a>, <a href="{GITHUB}">source code</a>, <a href="design-system.html">design system</a>.</p></footer>"""
+<p class="quiet">The gold emblems and the cover were painted with an AI image model. <a href="{GITHUB}">Source code</a>, <a href="design-system.html">design system</a>.</p></footer>"""
     if len(singles) != 19 or len(D["combos"]) != 5:
         raise SystemExit("update the counts in the headings")
     (OUT / "index.html").write_bytes(page("Cities make their soldiers", "The philosophy of RI Building Promotions, an unofficial Realism Invictus submod, and the history behind every building chain.",
